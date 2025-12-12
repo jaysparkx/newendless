@@ -1,0 +1,408 @@
+{
+  "Nav": {
+    "home": "Home",
+    "services": "Services & Solutions",
+    "company": "Company",
+    "partners": "Partners",
+"dropdownLinks": [
+  { "name": "Oil & Gas", "href": "/oil" },
+  { "name": "Technology", "href": "/services/technology" },
+  { "name": "Finance", "href": "/services/finance" },
+  { "name": "Electricity & Energy", "href": "/services/electricity-energy" },
+  { "name": "Education & Training", "href": "/services/education-training" },
+  { "name": "Telecommunications", "href": "/services/telecommunications" },
+  { "name": "Agriculture & Food Processing", "href": "/services/agriculture-food" },
+  { "name": "Water Resources & Infrastructure", "href": "/services/water-infrastructure" },
+  { "name": "Civil Construction & Infrastructure", "href": "/services/civil-infrastructure" },
+  { "name": "Real Estate & Urban Development", "href": "/services/real-estate" },
+  { "name": "Industrial Manufacturing & Logistics", "href": "/services/industrial-logistics" },
+  { "name": "Healthcare & Medical Infrastructure", "href": "/services/healthcare" }
+],
+    "language": "Language"
+  },
+  "Hero": {
+        "subheading": "Innovating Every Industry",
+    "heading": "Powering Progress, Shaping the Future",
+    "paragraph": "At Endless Building Solutions, we empower industries with advanced technology and expertise driving innovation and growth across construction, technology, healthcare, finance, and beyond.",
+    "button": "Learn More"
+  },
+    "About": {
+    "subheading": "About Endlessbuilding",
+    "title1": "Leading",
+    "highlight1": "Industrial AI",
+    "title2": "To",
+    "highlight2": "Sustainable Growth",
+    "button": "Learn More",
+    "stats": [
+      { "to": 7, "suffix": "+", "label": "Countries & Regions" , "mesger": ""},
+      { "to": 3, "suffix": "k+", "label": "Global Customers" , "mesger": ""},
+      { "to": 10, "suffix": "k", "label": "Deployments" , "mesger": ""},
+      { "to": 20, "suffix": "k ", "label": "Pipeline installed", "mesger": "km" }
+    ]
+  },
+  "Services": {
+    "sections": [
+      {
+        "title": "Oil & Gas",
+        "text": "Empowering Oil & Gas industries with innovative solutions and advanced technology for safer, more efficient, and sustainable operations.",
+        "href": "/oil",
+        "button": "Explore More",
+        "img": "/images/menna.jpg"
+      },
+      {
+        "title": "Technology",
+        "text": "Empowering Technology industries with innovative solutions and advanced expertise for smarter, faster, and sustainable growth.",
+        "href": "/",
+        "button": "Explore More",
+        "img": "/images/mennaa.jpg"
+      },
+      {
+        "title": "Healthcare",
+        "text": "Empowering Healthcare with advanced solutions and technology for safer, more efficient, and patient focused care.",
+        "href": "/",
+        "button": "Explore More",
+        "img": "/images/hc.jpg"
+      },
+      {
+        "title": "Finance",
+        "text": "Empowering Finance industries with innovative solutions and advanced technology for smarter, more secure, and efficient operations.",
+        "href": "/",
+        "button": "Explore More",
+        "img": "/images/fc.jpg"
+      }
+    ]
+  },
+  "Empower": {
+    "title": {
+      "highlight": "Our",
+      "main": "Unique Approach"
+    },
+    "cards": [
+      {
+        "title": "A Strong Legal Support System",
+        "description": "Endless Building Company goes beyond traditional consultancy services. We operate a highly skilled legal firm with in-depth knowledge of Iraq’s tax regulations, import and export procedures, and the legal framework for foreign businesses. Our legal team excels at navigating complex regulatory environments, ensuring full compliance with required documentation and procedures so you can stay focused on growing your business in Iraq."
+      },
+      {
+        "title": "Industry Expertise Across Key Sectors",
+        "description": "Endless Building Company is well-equipped to support businesses across a wide range of sectors vital to Iraq’s development and economic growth. Our deep industry knowledge, combined with a strong network of local experts, positions us as a trusted partner for companies seeking long-term success in the Iraqi market. Below is an overview of the key sectors we serve."
+      },
+      {
+        "title": "A Network of Local Talent for Maximum Efficiency",
+        "description": "One of our key strengths lies in our extensive network of over 200 skilled and experienced Iraqi engineers, technicians, and professionals. These experts provide on-the-ground support to international companies, delivering essential local knowledge and technical insight critical to successful operations in Iraq.",
+        "descriptionBR": "Our approach is results-driven. We enable international companies to depend on a qualified local workforce that consistently delivers projects on time, within budget, and to the highest standards. By combining global expertise with deep local understanding, we help you unlock the full potential of your investments in Iraq."
+      }
+    ]
+  },
+  "Trusted": {
+    "title": "Trusted By",
+    "highlight": "20+",
+    "subtitle": "worldwide leading companies"
+  },
+   "FAQ": {
+    "subheading": "Questions",
+    "heading": "Asked by Others",
+    "items": [
+      {
+        "question": "What industries does your company serve?",
+        "answer": "We provide specialized solutions across multiple industries, including Construction, Oil & Gas, Industrial, Investments, Healthcare, Consumer & Real Estate, Information Technology, and Food & Beverage. Our diverse expertise ensures we meet the unique needs of each sector."
+      },
+      {
+        "question": "How does your company ensure quality across different sectors?",
+        "answer": "We employ industry-specific experts and leverage advanced technologies to deliver high-quality, tailored solutions for each sector. Our commitment to excellence ensures that we meet and exceed the standards of every industry we serve."
+      },
+      {
+        "question": "What sets your company apart from competitors?",
+        "answer": "Our unique approach lies in our ability to blend industry knowledge with innovative technology, providing customized solutions that drive growth and efficiency. We prioritize understanding our clients’ specific challenges and offer services that are not only comprehensive but also adaptable to future needs."
+      },
+      {
+        "question": "How can I get in touch to learn more about your services?",
+        "answer": "You can contact us through our website contact form, via email at info@endlessbuilding.org, or by calling our office directly at 009647855999989. Our team is ready to discuss your needs and how we can help your business thrive."
+      }
+    ]
+  },
+   "CTA": {
+    "headline": {
+      "part1": "From infrastructure to intelligence",
+      "part2": "we engineer systems",
+      "part3": "that move nations forward."
+    },
+    "button": "Contact Us"
+  },
+  "Footer": {
+    "tagline": "Endless Building",
+    "descriptionfooter": " Driving Growth and Excellence Across Sectors with Tailored",
+    "descriptionfootertwo": "Expertise and Cutting Edge Technology.",
+    "discoverTitle": "Discover Endless Buildings",
+   "discoverLink1": "Home",
+    "discoverLink2": "Company",
+    "discoverLink3": "Partners",
+    "discoverLink4": "Contact Us",
+    "servicesLink1": "Oil & Gas",
+    "servicesLink2": "Technology",
+    "servicesLink3": "Healthcare",
+    "servicesLink4": "Finance",
+    "servicesLink5": "Telecommunications",
+    "servicesLink6": "Electricity & Energy",
+    "servicesLink7": "Education & Training",
+    "servicesLink8": "Water Resources & Infrastructure",
+    "servicesLink9": "Civil Construction & Infrastructure",
+    "servicesLink10": "Real Estate & Urban Development",
+    "servicesLink11": "Industrial Manufacturing & Logistics",
+    "servicesLink12": "Agriculture & Food Processing",
+
+    "follow": "FOLLOW US",
+
+    "bottomLink1": "Privacy Policy",
+    "bottomLink2": "Terms Of Service",
+    "bottomLink3": "Accessibility",
+
+    "copyright": "© 2025 Endless Building. All Rights Reserved."
+  },
+    "Aboutushero": {
+    "companyName": "Endless Building",
+    "mainHeading": "Where Vision,  ",
+    "spanHeading": "Turns Infrastructure",
+    "subHeading": "Build what others only imagine.",
+    "description": "We are a multi sector enterprise born from a simple belief: the world’s greatest opportunities live at the intersection of innovation, industry, and imagination. From advanced technology and finance to oil & gas, global trade, design, and lifestyle ventures our company operates with one mission.",
+    "learnMore": "Let's talk",
+    "trustedBy": "Trusted By 20+ worldwide leading companies"
+  },
+   "globalportfolio": {
+    "label": "Endless Building",
+    "heading": {
+      "part1": "Who",
+      "part2": "We Are,",
+      "part3": "What",
+      "part4": "We Do"
+    },
+    "paragraph": "Endless Building is a global group powering growth across critical and emerging sectors. We combine engineering precision, financial intelligence, design innovation, and operational excellence to create enduring value for partners, industries, and communities.",
+    "subParagrph": "Endless Building is built on three pillars:",
+    "stats": [
+      { "to": 7, "suffix": "+", "label": "Countries & Regions" , "mesger": ""},
+      { "to": 3, "suffix": "k+", "label": "Global Customers" , "mesger": ""},
+      { "to": 10, "suffix": "k", "label": "Deployments" , "mesger": ""},
+      { "to": 20, "suffix": "k ", "label": "Pipeline installed", "mesger": "km" }
+    ],
+      "pillars": [
+      {
+        "title": "Innovation Without Limits",
+        "description": "Whether developing AI systems, digital platforms, advanced analytics, or smart processes, we embrace technology as the backbone of every modern industry."
+      },
+      {
+        "title": "Execution at Scale",
+        "description": "From oil & gas operations to large scale trading networks, food & hospitality, and interior & architectural design we operate with discipline, quality."
+      },
+      {
+        "title": "Global Vision, Local Impact",
+        "description": "Our reach is international, but our solutions are tailored. We adapt to every region’s unique market needs while maintaining world class performance."
+      }
+    ],
+    "sectorsTitle": "EndlessBuilding leads and invests across diverse sectors, including:",
+"sectors": [
+  "Technology & AI Development",
+  "Financial Services & Capital Solutions",
+  "Oil & Gas Projects & Engineering",
+  "Interior & Architectural Design",
+  "Food, Hospitality & Lifestyle Concepts",
+  "Global Trading & Supply Chain Operations",
+  "Cross-industry Innovation & Venture Building"
+]
+    
+  },
+  "AboutAtlantiser":{
+       "title": "Why Us",
+    "paragraph": "If you want to build a future that rises above all boundaries, you need a partner with vision, precision, and unstoppable innovation, Endless Building® turns ideas into infrastructure, and ambition into reality across every industry we touch."
+  },
+ "leadership": {
+    "atCompany": "At Endless Building",
+    "meet": "Meet",
+    "our": "Our",
+    "leadershipTeam": "Leadership Team",
+    "member1_name": "Dr. Mahmoud ALSadoon",
+    "member1_title": "CEO Endless Building",
+    "member1_image": "/images/ceoOne.jpeg",
+    "member1_linkedin": "#",
+    
+    "member2_name": "Dr. Yasir Albayati",
+    "member2_title": "CEO Genesis",
+    "member2_image": "/images/ceoTwo.jpeg",
+    "member2_linkedin": "#",
+
+    "member3_name": "Dr. Moad ALSadoon",
+    "member3_title": "CLO",
+    "member3_image": "/images/ceoThree.jpeg",
+    "member3_linkedin": "#",
+
+    "member4_name": "Mario Pavone",
+    "member4_title": "VP of Interior Design",
+    "member4_image": "/images/ceoFour.jpeg",
+    "member4_linkedin": "#",
+
+     "member5_name": "Eng. Nawaf Alshemmary",
+    "member5_title": "COO",
+    "member5_image": "/images/cco.jpeg",
+    "member5_linkedin": "#"
+  },
+   "whyChooseUs": {
+    "title": "The Best Services\nfor Your Needs",
+    "subtitle": "Why Choose Us",
+    "features": [
+      {
+        "title": "Our Vision",
+        "supdescription": "We don’t follow trends we build the future.",
+        "description": "We aim to be a global leader in transforming ideas into enduring infrastructure and innovation, shaping industries and communities worldwide."
+      },
+      {
+        "title": "Our Mission",
+        "supdescription": "We don’t wait for opportunities we create them.",
+        "description": "Our mission is to deliver excellence across sectors by combining engineering precision, financial intelligence, and design innovation, turning ambitious ideas into reality."
+      },
+      {
+        "title": "Our Values",
+        "supdescription": "Innovation Without Limits, Excellence in Execution.",
+        "description": "Innovation Without Limits, Excellence in Execution, Global Vision with Local Impact, Integrity, Sustainable Value, and a Relentless Commitment to Drive Growth, Inspire Progress."
+      }
+    ]
+  },
+   "vision": {
+    "why_choose_us": "Why Choose Us",
+    "best_services_title": "The Best Services",
+    "best_services_subtitle": "for Your Needs",
+
+    "features": {
+      "vision": {
+        "title": "Our Vision",
+        "supdescription": "We don’t follow trends we build the future.",
+        "description": "We aim to be a global leader in transforming ideas into enduring infrastructure and innovation, shaping industries and communities worldwide."
+      },
+      "mission": {
+        "title": "Our Mission",
+        "supdescription": "We don’t wait for opportunities we create them.",
+        "description": "Our mission is to deliver excellence across sectors by combining engineering precision, financial intelligence, and design innovation, turning ambitious ideas into reality."
+      },
+      "values": {
+        "title": "Our Values",
+        "supdescription": "Innovation Without Limits, Excellence in Execution",
+        "description": "Innovation Without Limits, Excellence in Execution, Global Vision with Local Impact, Integrity, Sustainable Value, and a Relentless Commitment to Drive Growth, Inspire Progress."
+      }
+    }
+  },
+  "contact":{
+  "headerSmall": "Contact Us",
+  "header_big_line1": "We’d Love To",
+  "header_big_line2": "Hear From You",
+
+  "form": {
+    "first_name": "First Name*",
+    "last_name": "Last Name*",
+    "email": "Email*",
+    "phone": "Phone Number*",
+    "company": "Company Name",
+    "message": "Message",
+    "submit": "Submit Message",
+    "required": "This field is required",
+    "invalid_email": "Invalid email address",
+    "success": "Sent Successfully ✔",
+    "send": "Sending..."
+
+  },
+
+  "sections": {
+    "contact_us": {
+      "title": "Contact Us",
+      "email_1": "info@endlessbuilding.org",
+      "email_2": "mahmoud@endlessbuilding.org"
+    },
+    "call_us": {
+      "title": "Call Us",
+      "phone_1": "+96598577445",
+      "phone_2": "+9647755999989"
+    },
+    "location": {
+      "title": "Our Location",
+      "label": "Iraq"
+    }
+  }
+},
+  "Herooil": {
+        "subheading": "Innovating the Oil & Gas Industry",
+    "heading": "Energizing Industry, Shaping the Future ",
+    "paragraph": "At CS Arabia, we go beyond delivering services we provide performance, reliability, and peace of mind. With cutting edge technology, mobile solutions, and highly skilled teams, we help energy and infrastructure projects run safer, faster, and more efficiently. From nitrogen generation and leak testing to pipeline pre commissioning, water based cleaning, and advanced chemical solutions, our expertise ensures your operations are always ready for success.",
+    "button": "Learn More"
+  },
+     "OilServces": {
+    "ourServicesOil": "Our",
+    "titeleServicesOil": "Specialized Services",
+ 
+
+    "features": {
+        "nitrogen": {
+      "image": "/images/nitrogen.svg",
+      "title": "Nitrogen Services",
+      "supdescription": "Safe purging, leak testing, drying, mothballing"
+    },
+       "pipeline": {
+      "image": "/images/pipes.svg",
+      "title": "Pipeline Services",
+      "supdescription": "Pre commissioning, gauging, mechanical cleaning and Flange Management"
+    },
+     "water": {
+      "image": "/images/water.svg",
+      "title": "Water Services",
+      "supdescription": "Flushing, hydrotesting, Decruding, Hydroblasting"
+    },
+      "chemical": {
+      "image": "/images/chemical.svg",
+      "title": "Chemical Services",
+      "supdescription": "System cleaning, Turnaround, Tanks & Terminals"
+    }
+    }
+  },
+    "UsOil": {
+        "heading": "Saudi Arabia’s Premier Partner in Industrial Services and Solutions",
+  
+    "paragraph": "We help leading operators and EPCs reduce downtime, ",
+    "paragraphh" : "cut commissioning time, and meet localization targets"
+   
+  },
+      "OilWhyServces": {
+    "ourServicesOil": "Why",
+    "titeleServicesOil": "CS Arabia",
+ 
+
+    "features": {
+        "capacity": {
+      "image": "/images/csone.png",
+      "title": "End-To-End Capabilities",
+      "supdescription": "Nitrogen, water, chemical & bolting under one roof"
+    },
+       "rapied": {
+      "image": "/images/cstwo.png",
+      "title": "Rapid Deployment",
+      "supdescription": "Mobile units and trained teams across GCC & Iraq"
+    },
+     "technology": {
+      "image": "/images/csthree.png",
+      "title": "Exclusive Technologies",
+      "supdescription": "Advanced tools through global partnerships"
+    },
+      "quality": {
+      "image": "/images/csfour.png",
+      "title": "HSE & Quality Assurance",
+      "supdescription": "ISO-certified processes, full QA/QC documentation"
+    },
+         "global": {
+      "image": "/images/csfive.png",
+      "title": "Local Execution, Global Standards",
+      "supdescription": "Seamless integration of international expertise with local delivery"
+    },
+             "icv": {
+      "image": "/images/cssix.png",
+      "title": "ICV & IKTVA Alignment",
+      "supdescription": "Supporting EPCs & NOCs in meeting localization KPIs"
+    }
+    }
+  }
+    
+  
+}

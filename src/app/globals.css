@@ -1,0 +1,27 @@
+@import url("https://fonts.googleapis.com/css2?family=El+Messiri:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #061228;
+  --color-secondary: #50808c;
+  --color-main: #e9c369;
+  --color-base: #ffffff;
+  --color-important: #50808c;
+  --color-span: #919191;
+  --color-textspan: #9a9ea6;
+  --color-dropdown: #f0f4fa;
+  --color-bg: #0d0d0d;
+}
+
+html {
+  font-family: "Inter", "Inter Fallback", sans-serif;
+}
+body {
+  font-weight: 300;
+  font-variant-numeric: proportional-nums;
+  background-color: black;
+}
+
