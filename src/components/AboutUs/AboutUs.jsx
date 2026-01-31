@@ -1,224 +1,118 @@
 "use client";
 
-import React, { useRef } from "react";
-import { motion, useScroll, useTransform } from "framer-motion";
+import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
+import {
+  CpuChipIcon,
+  BeakerIcon,
+  GlobeAltIcon,
+  BanknotesIcon,
+} from "@heroicons/react/24/outline";
+import Image from "next/image";
 
-/* Animated Yellow Word */
-const AnimatedYellowWord = ({ text }) => {
-  const ref = useRef(null);
-  const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ["start 90%", "end 30%"],
-  });
+export default function VisionSection() {
+  const t = useTranslations("VisionSection");
 
-  const isArabic = /[\u0600-\u06FF]/.test(text);
-
-  if (isArabic) {
-    const color = useTransform(
-      scrollYProgress,
-      [0, 1],
-      ["rgba(0,0,0,0.3)", "#e9c369"]
-    );
-    return (
-      <motion.span ref={ref} style={{ color }}>
-        {text}
-      </motion.span>
-    );
-  }
-
-  const letters = text.split("");
+  const icons = [CpuChipIcon, BeakerIcon, GlobeAltIcon, BanknotesIcon];
 
   return (
-    <span ref={ref} className="inline-block">
-      {letters.map((letter, i) => {
-        const start = i / letters.length;
-        const end = (i + 1) / letters.length;
-
-        const color = useTransform(
-          scrollYProgress,
-          [start, end],
-          ["rgba(0,0,0,0.3)", "#e9c369"]
-        );
-
-        return (
-          <motion.span key={i} style={{ color }}>
-            {letter === " " ? "\u00A0" : letter}
-          </motion.span>
-        );
-      })}
-    </span>
-  );
-};
-
-/* right Paragraph */
-const SimpleParagraph = ({ text }) => (
-  <p className="text-primary mb-4 text-md xl:mt-9 font-semibold leading-tight ">
-    {text}
-  </p>
-);
-
-/* Simple Paragraph */
-const SimpleParagraphh = ({ text }) => (
-  <p className="text-white mb-4 text-md xl:mt-9  leading-tight ">{text}</p>
-);
-
-/* Pillars as 3 Cards Side by Side with staggered animation */
-const AnimatedPillars = ({ pillars }) => (
-  <motion.div
-    className="flex flex-col md:flex-row gap-6 items-stretch"
-    initial="hidden"
-    whileInView="show"
-    viewport={{ once: true, amount: 0.3 }}
-    variants={{
-      show: {
-        transition: {
-          staggerChildren: 0.2,
-        },
-      },
-    }}
-  >
-    {pillars.map((pillar, index) => (
-      <motion.div
-        key={index}
-        className="relative flex-1 rounded-xl overflow-hidden flex flex-col"
-        variants={{
-          hidden: { opacity: 0, y: 12 },
-          show: { opacity: 1, y: 0, transition: { duration: 0.4, ease: "easeOut" } },
-        }}
-      >
-        {/* Background Image */}
-        <div className="absolute inset-0 bg-cover bg-center" />
-
-        {/* Overlay */}
-        <div className="absolute inset-0 bg-[#1c1a1a]" />
-
-        {/* Content */}
-        <div className="relative px-6 py-4 flex flex-col justify-center h-full">
-          <h3 className="font-semibold text-main mb-2">{pillar.title}</h3>
-          <p className="text-white font-normal leading-snug">{pillar.description}</p>
-        </div>
-      </motion.div>
-    ))}
-  </motion.div>
-);
-
-/* Sectors List with staggered animation */
-const AnimatedSectors = ({ sectors }) => (
-  <motion.ul
-    className="space-y-4"
-    initial="hidden"
-    whileInView="show"
-    viewport={{ once: true, amount: 0.3 }}
-    variants={{
-      show: { transition: { staggerChildren: 0.15 } },
-    }}
-  >
-    {sectors.map((sector, i) => (
-      <motion.li
-        key={i}
-        className="flex items-start gap-3"
-        variants={{
-          hidden: { opacity: 0, y: 12 },
-          show: { opacity: 1, y: 0, transition: { duration: 0.4, ease: "easeOut" } },
-        }}
-      >
-        {/* ICON + BG */}
-        <span className="w-6 h-6 rounded-full bg-secondary flex items-center justify-center flex-shrink-0">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="14"
-            height="14"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="white"
-            strokeWidth="3"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          >
-            <polyline points="20 6 9 17 4 12" />
-          </svg>
-        </span>
-
-        {/* TEXT */}
-        <p className="text-primary font-normal leading-snug">{sector}</p>
-      </motion.li>
-    ))}
-  </motion.ul>
-);
-
-/* MAIN COMPONENT */
-export default function GlobalPortfolioSection() {
-  const t = useTranslations("globalportfolio");
-
-  const pillars = t.raw("pillars") || [];
-  const sectors = t.raw("sectors") || [];
-
-  const fadeUp = {
-    hidden: { opacity: 0, y: 20 },
-    show: { opacity: 1, y: 0, transition: { duration: 0.8, ease: "easeOut" } },
-  };
-
-  return (
-    <motion.section
-      className="mx-auto px-4 sm:px-6 lg:px-16 bg-dropdown py-16 md:pt-20"
-      initial="hidden"
-      whileInView="show"
-      viewport={{ once: true, amount: 0.25 }}
-    >
-      {/* Title SIDE */}
-      <motion.div className=" my-16" variants={fadeUp}>
-        <span className="text-primary text-base font-poppins flex items-center font-medium gap-2 mb-2 md:mb-4">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="8"
-            height="8"
-            viewBox="0 0 8 8"
-            fill="none"
-          >
-            <circle cx="4" cy="4" r="4" fill="#50808c"></circle>
-          </svg>
-          {t("label")}
-        </span>
-
-        <h1 className="title-section mt-4 text-3xl md:text-4xl lg:text-6xl leading-tight">
-          <AnimatedYellowWord text={t("heading.part1")} />{" "}
-          <span className="text-primary">{t("heading.part2")}</span>
-          <br />
-          <AnimatedYellowWord text={t("heading.part3")} />{" "}
-          <span className="text-primary">{t("heading.part4")}</span>
-        </h1>
-      </motion.div>
-
-      {/* RIGHT SIDE — SAME WIDTH FOR BOTH CARDS */}
-      <div className="flex flex-col xl:flex-row gap-8 omnia">
-        {/* CARD 1 */}
-        <motion.div
-          className="bg-bg rounded-3xl p-6 xl:flex-[2] w-full"
-          variants={fadeUp}
-        >
-          <SimpleParagraphh text={t("paragraph")} />
-
-          <div className="mb-8">
-            <h2 className="text-white text-lg font-semibold mb-4">
-              {t("subParagrph")}
-            </h2>
-            <AnimatedPillars pillars={pillars} />
-          </div>
-        </motion.div>
-
-        {/* CARD 2 */}
-        <motion.div
-          className="bg-main rounded-3xl p-6 xl:flex-[1] w-full"
-          variants={fadeUp}
-        >
-          <SimpleParagraph text={t("sectorsTitle")} />
-
-          <div className="mb-8">
-            <AnimatedSectors sectors={sectors} />
-          </div>
-        </motion.div>
+    <section className="relative w-full overflow-hidden bg-dropdown py-24">
+      {/* Background glow */}
+      <div className="pointer-events-none absolute inset-0">
+        <div className="absolute -left-32 top-1/3 h-[320px] w-[520px] rounded-full bg-blue-400/10 blur-[120px]" />
+        <div className="absolute -right-32 top-1/2 h-[420px] w-[620px] -translate-y-1/2 rounded-full bg-indigo-400/10 blur-[140px]" />
       </div>
-    </motion.section>
+
+      <div className="relative mx-auto max-w-7xl px-6">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          {/* LEFT — TEXT */}
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, ease: "easeOut" }}
+            viewport={{ once: true }}
+            className="space-y-6"
+          >
+            <p className="text-sm uppercase tracking-widest text-main font-semibold">
+              {t("subheading")}
+            </p>
+
+            <h2 className="text-4xl md:text-5xl font-semibold text-primary leading-tight">
+              {t("heading")}
+            </h2>
+
+            <p className="text-black/80 leading-relaxed">{t("paragraph1")}</p>
+            <p className="text-black/70 leading-relaxed">{t("paragraph2")}</p>
+            <p className="text-black/60 leading-relaxed">{t("paragraph3")}</p>
+
+            <div className="pt-6">
+              <p className="text-primary font-medium">{t("ceoName")}</p>
+              <p className="text-black/50 text-sm">{t("ceoTitle")}</p>
+            </div>
+          </motion.div>
+
+          {/* RIGHT — CIRCLE UI */}
+          <motion.div
+            className="relative hidden lg:flex items-center justify-center h-[420px]"
+            initial={{ opacity: 0, scale: 0.9 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6, ease: "easeOut" }}
+          >
+            {/* Rotating Circle */}
+            <motion.div
+              className="relative h-80 w-80 rounded-full "
+              animate={{ rotate: 180 }}
+              transition={{
+                duration: 24,
+                repeat: Infinity,
+                ease: "linear",
+              }}
+            >
+              {icons.map((Icon, i) => {
+                const angle = (360 / icons.length) * i;
+                const radius = 140;
+
+                return (
+                  <div
+                    key={i}
+                    className="absolute left-1/2 top-1/2"
+                    style={{
+                      transform: `
+          translate(-50%, -50%)
+          rotate(${angle}deg)
+          translate(${radius}px)
+          rotate(-${angle}deg)
+        `,
+                    }}
+                  >
+                    <div
+                      className="h-12 w-12 rounded-full border-none
+        flex items-center justify-center bg-main backdrop-blur-sm"
+                    >
+                      <Icon className="h-6 w-6 text-secondary" />
+                    </div>
+                  </div>
+                );
+              })}
+            </motion.div>
+
+            {/* Center Text */}
+            <div className="absolute text-center">
+              <div className="relative h-36 w-36 rounded-full overflow-hidden">
+                {" "}
+                <Image
+                  src="/images/endless.svg"
+                  alt="Endless Building"
+                  fill
+                  className="object-cover"
+                  priority
+                />{" "}
+              </div>
+            </div>
+          </motion.div>
+        </div>
+      </div>
+    </section>
   );
 }

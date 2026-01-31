@@ -14,7 +14,7 @@ const LearnMoreButton = ({onClick}) => {
       className="
         relative flex items-center gap-1 sm:gap-1.5
         rounded-full px-4 py-2 sm:px-6 sm:py-2.5
-        font-poppins text-sm sm:text-md font-normal
+        font-poppins text-base sm:text-lg font-normal
         overflow-hidden transition-all duration-300 group
         bg-main text-white
       "
@@ -36,7 +36,7 @@ const LearnMoreButton = ({onClick}) => {
           xmlns="http://www.w3.org/2000/svg"
           viewBox="0 0 23 22"
           fill="none"
-          className={`w-5 h-5 sm:w-7 sm:h-7 md:w-[22px] md:h-[22px] lg:w-6 lg:h-6 transition-transform duration-300
+          className={`w-6 h-6 sm:w-7 sm:h-7 md:w-[22px] md:h-[22px] lg:w-6 lg:h-6 transition-transform duration-300
             ${isArabic ? "rotate-180 group-hover:-translate-x-1" : "group-hover:translate-x-1"}`}
         >
           <circle cx="11.5" cy="11" r="11" fill="currentColor" />

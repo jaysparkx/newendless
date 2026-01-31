@@ -177,11 +177,11 @@ const AboutSection = () => {
 
           {/* Stats */}
           <section className="py-16 md:py-24 lg:py-32 xl:py-40">
-            <div className="grid grid-cols-12 gap-x-2 xl:gap-x-5">
+            <div className="grid grid-cols-2 md:grid-cols-12 gap-x-2 gap-y-8 xl:gap-x-5">
               {stats.map((item, index) => (
                 <div
                   key={index}
-                  className="col-span-12 md:col-span-6 lg:col-span-3 mb-8 lg:mb-0"
+                  className="col-span-1 md:col-span-6 lg:col-span-3 mb-8 lg:mb-0"
                 >
                   <div className="flex flex-col justify-center items-center">
                     <div className="text-7xl xl:text-[104px] xl:leading-[1.15] text-center font-light text-secondary tracking-[-2.08px] mb-4 ">

@@ -12,6 +12,8 @@ import {
 } from "@heroicons/react/24/outline";
 import { useTranslations, useLocale } from "next-intl";
 import { usePathname } from "next/navigation";
+import Link from "next/link";
+
 
 export default function Navbar() {
   const t = useTranslations("Nav");
@@ -38,18 +40,18 @@ export default function Navbar() {
   // 🔥 dropdownLinks with URL
   // -----------------------------
   const dropdownLinks = [
-    { name: "Oil & Gas", href: `/${locale}/oil` },
-    { name: "Technology", href: `/${locale}/services/technology` },
-    { name: "Finance", href: `/${locale}/services/finance` },
-    { name: "Electricity & Energy", href: `/${locale}/services/electricity-energy` },
-    { name: "Education & Training", href: `/${locale}/services/education-training` },
-    { name: "Telecommunications", href: `/${locale}/services/telecommunications` },
-    { name: "Agriculture & Food Processing", href: `/${locale}/services/agriculture-food` },
-    { name: "Water Resources & Infrastructure", href: `/${locale}/services/water-infrastructure` },
-    { name: "Civil Construction & Infrastructure", href: `/${locale}/services/civil-infrastructure` },
-    { name: "Real Estate & Urban Development", href: `/${locale}/services/real-estate` },
-    { name: "Industrial Manufacturing & Logistics", href: `/${locale}/services/industrial-logistics` },
-    { name: "Healthcare & Medical Infrastructure", href: `/${locale}/services/healthcare` }
+    { name: " Oil & Gas", href: `/${locale}/oil` },
+    { name: "Genesis Technology", href: `/${locale}/technology` },
+    { name: "Genesis Finance", href: `/${locale}/finance` },
+    { name: "Genesis Energy", href: `/${locale}/energy` },
+    { name: "Genesis Fintech", href: `/${locale}/fintech` },
+    { name: "Genesis Government", href: `/${locale}/government` },
+    { name: "Genesis Medical", href: `/${locale}/medical` },
+    { name: "Genesis Infrastructure", href: `/${locale}/infrastructure` },
+    { name: "Genesis Defense", href: `/${locale}/defense` },
+    { name: "Genesis Industry", href: `/${locale}/industry` },
+    { name: "Genesis Agricultrue", href: `/${locale}/agricultrue` },
+    { name: "Genesis Commerce", href: `/${locale}/commerce` }
   ];
 
   const rows = [];
@@ -123,9 +125,9 @@ export default function Navbar() {
         <div className="w-full mx-auto px-4 sm:px-6 lg:px-8 xl:px-16 flex items-center justify-between text-white relative">
           
           {/* Logo */}
-          <a href="/" className="flex-shrink-0">
-            <Image src={Logo} alt="Logo" width={160} height={60} className="w-auto" />
-          </a>
+          <Link href={`/${locale}`} className="flex-shrink-0">
+            <Image src={Logo} alt="Logo" width={160} height={60} className="w-auto" priority />
+          </Link>
 
           {/* Desktop Navbar */}
           <div className="hidden lg:flex items-center gap-4 text-sm">
@@ -177,7 +179,7 @@ export default function Navbar() {
               initial="hidden"
               animate="visible"
               exit="exit"
-              className="absolute top-full left-5 right-5 bg-white/90 shadow-lg rounded-lg border border-gray-100 p-6 hidden lg:block"
+              className="absolute top-full left-5 right-5 bg-white shadow-lg rounded-lg border border-gray-100 p-6 hidden lg:block"
             >
               <div className="grid gap-4">
                 {rows.map((row, rowIndex) => (
@@ -221,7 +223,7 @@ export default function Navbar() {
                     <div className="flex flex-col gap-2">
                       <button
                         onClick={() => setDropdownOpen(!dropdownOpen)}
-                        className="flex justify-between items-center text-lg font-medium"
+                        className="flex justify-between items-center text-lg  text-white"
                       >
                         {link.name}
                         <ChevronDownIcon

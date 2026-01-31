@@ -24,12 +24,12 @@ export default function AboutPage() {
       <Hero />
      
       <WhoUS/>
-   
+     <Vison/>
       <InfoUs/>
         
       <Team/>
         <Trusted/>
-      <Vison/>
+    
 
          <CTASection />
 

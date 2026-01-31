@@ -15,16 +15,16 @@ const HeroSection = () => {
   // Animation variants for text elements
   const fadeDown = {
     hidden: { opacity: 0, y: -30 },
-    visible: (i = 1) => ({
+    visible: (i = 0) => ({
       opacity: 1,
       y: 0,
-      transition: { delay: i * 0.3 + 1, duration: 0.8, ease: "easeOut" },
+      transition: { delay: 0.25 * i, duration: 0.8, ease: "easeOut" },
     }),
   };
 
   return (
     <main className="transition-spacing duration-300 relative">
-      <HeroLayout videoSrc="/images/oilvideo.mp4" poster="/images/oilhero.png">
+      <HeroLayout videoSrc="https://res.cloudinary.com/dupanjslv/video/upload/v1765693727/oilvideo_ohdtek.mp4" poster="https://res.cloudinary.com/dupanjslv/image/upload/v1765692224/oilhero_fcqsku.png">
         
         {/* Dark overlay layer */}
         <div className="absolute inset-0 bg-black/20 z-10 pointer-events-none"></div>

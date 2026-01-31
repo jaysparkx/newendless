@@ -20,6 +20,7 @@ export const metadata = {
     "multi-sector solutions",
     "engineering",
     "infrastructure",
+     "jay spark",
   ],
   authors: [{ name: "Endless Building" }],
   openGraph: {

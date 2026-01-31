@@ -102,7 +102,7 @@ export default function EmpowerSection() {
       </motion.h2>
 
       {/* ====== CARDS ====== */}
-      <div className="flex flex-col md:flex-row gap-6 md:gap-8 items-stretch">
+      <div className="flex flex-col md:flex-col  lg:flex-row gap-6 md:gap-8 items-stretch">
         <div className="flex flex-col gap-6 flex-[0.6]">
           {cards.slice(0, 2).map((card, index) => (
             <motion.div

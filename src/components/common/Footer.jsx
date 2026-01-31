@@ -13,22 +13,23 @@ export default function Footer() {
   { label: t("discoverLink1"), href: "/" },
   { label: t("discoverLink2"), href: `/${locale}/about` },
   { label: t("discoverLink3"), href: "/" },
-  { label: t("discoverLink4"), href: "/" },
+  { label: t("discoverLink4"), href: `/${locale}/contact` },
 ];
 
     const servicesLink = [
-  { label: t("servicesLink1"), href: "/" },
-  { label: t("servicesLink2"), href: "/" },
-  { label: t("servicesLink3"), href: "/" },
-  { label: t("servicesLink4"), href: "/" },
-   { label: t("servicesLink5"), href: "/" },
-    { label: t("servicesLink6"), href: "/" },
-     { label: t("servicesLink7"), href: "/" },
-      { label: t("servicesLink8"), href: "/" },
-       { label: t("servicesLink9"), href: "/" },
-        { label: t("servicesLink10"), href: "/" },
-         { label: t("servicesLink11"), href: "/" },
-          { label: t("servicesLink12"), href: "/" },
+  { label: t("servicesLink1"), href: `/${locale}/oil` },
+  { label: t("servicesLink2"), href: `/${locale}/technology` },
+  { label: t("servicesLink3"), href: `/${locale}/finance` },
+  { label: t("servicesLink4"), href: `/${locale}/government` },
+   { label: t("servicesLink5"), href: `/${locale}/energy` },
+    { label: t("servicesLink6"), href: `/${locale}/fintech`},
+     { label: t("servicesLink7"), href: `/${locale}/medical` },
+      { label: t("servicesLink8"), href: `/${locale}/infrastructure` },
+       { label: t("servicesLink9"), href: `/${locale}/defense`  },
+        { label: t("servicesLink10"), href: `/${locale}/industry` },
+         { label: t("servicesLink11"),  href: `/${locale}/agricultrues`},
+         { label: t("servicesLink12"),  href: `/${locale}/commerce`},
+ 
 ];
 
     const termsLinks = [
@@ -74,7 +75,7 @@ export default function Footer() {
               {/* Products */}
               <div className="col-span-1 md:col-span-2 xl:col-start-11 xl:col-span-2">
                 <h3 className="text-gray mb-2 md:mb-4 uppercase text-xs lg:text-sm tracking-wider text-[#515151]">
-                  Services
+               {t("taglinetitle")}
                 </h3>
 
         <div className="max-md:text-xs flex flex-col flex-wrap gap-1 text-[#F5F5F5] md:text-sm">

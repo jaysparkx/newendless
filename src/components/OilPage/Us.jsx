@@ -13,7 +13,7 @@ const FixedBackgroundHero = () => {
   return (
     <section className="relative w-full h-[60vh] md:h-[70vh] lg:h-[80vh] overflow-hidden">
       {/* Background Image */}
-      <div className="absolute top-0 left-0 w-full h-full bg-[url('/images/aboutusoil.jpg')] bg-cover bg-center bg-fixed z-0"></div>
+      <div className="absolute top-0 left-0 w-full h-full bg-[url('https://res.cloudinary.com/dupanjslv/image/upload/v1765692222/aboutusoil_bn5wng.jpg')] bg-cover bg-center bg-fixed z-0"></div>
 
       {/* Overlay (optional for better text contrast) */}
       <div className="absolute top-0 left-0 w-full h-full bg-black/30 z-0"></div>
@@ -30,7 +30,7 @@ const FixedBackgroundHero = () => {
           {t("paragraphh")}
         </h1>
 
-        <Link href={`/${locale}/contact`} aria-label={t("button")} className="mt-6">
+        <Link href={`/${locale}/contact`} className="mt-6">
           <LearnMoreButton  />
         </Link>
       </div>

@@ -1,75 +1,187 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-import { useTranslations } from "next-intl";
+import React, { useMemo, useState } from "react";
+import { useTranslations, useLocale } from "next-intl";
+import { MdMiscellaneousServices } from "react-icons/md";
 
-const AboutAtlantiser = () => {
-  const t = useTranslations("AboutAtlantiser"); 
-  const ref = useRef(null);
-  const [scrollProgress, setScrollProgress] = useState(0);
+// icons can't be in JSON => map iconId -> component
+const ICONS = {
+  services: MdMiscellaneousServices,
+};
 
-  const paragraphText = t("paragraph"); 
-  const paragraph = paragraphText
-    .split(" ")
-    .map((word) => word + "\u00A0"); 
+export default function TemplatesSection() {
+  const t = useTranslations("aboutinfo");
+  const locale = useLocale();
+  const isArabic = locale === "ar";
 
-  useEffect(() => {
-    const handleScroll = () => {
-      if (!ref.current) return;
-      const sectionTop = ref.current.offsetTop;
-      const sectionHeight = ref.current.offsetHeight;
-      const scrollY = window.scrollY + window.innerHeight / 2;
+  const sectionTitle = t("sectionTitle");
+  const sectionSubtitle = t("sectionSubtitle");
+  const backgroundImage = t("backgroundImage");
 
-      let progress = (scrollY - sectionTop) / (sectionHeight - window.innerHeight);
-      progress = Math.min(Math.max(progress, 0), 1);
-      setScrollProgress(progress);
-    };
+  // lanes from JSON
+  const lanes = useMemo(() => {
+    const raw = t.raw("lanes") || [];
+    return raw.map((lane) => ({
+      ...lane,
+      Icon: ICONS[lane.iconId] || MdMiscellaneousServices,
+    }));
+  }, [t]);
 
-    window.addEventListener("scroll", handleScroll);
-    handleScroll();
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+  const [active, setActive] = useState(lanes?.[0]?.id || "epc");
 
-  const getWordColor = (idx, total) => {
-    const wordProgress = scrollProgress * total - idx;
-    const opacity = Math.min(Math.max(wordProgress, 0), 1);
-    return `rgba(255, 255, 255, ${0.2 + 0.8 * opacity})`;
-  };
+  const activeLane = useMemo(
+    () => lanes.find((l) => l.id === active) || lanes[0],
+    [active, lanes]
+  );
+
+  const ActiveIcon = activeLane?.Icon || MdMiscellaneousServices;
+
+  if (!lanes?.length) return null;
 
   return (
     <section
-      ref={ref}
-      className="about_atlantiser section-py-lg bg-primary relative flex flex-col items-start"
-      style={{ minHeight: "505vh" }}
+      className="w-full py-20 px-4 flex flex-col items-center relative"
+      dir={isArabic ? "rtl" : "ltr"}
+      style={{
+        backgroundImage: `url('${backgroundImage}')`,
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+      }}
     >
-      {/* الخلفية */}
-      <div
-        className="absolute top-0 left-0 w-full h-full bg-cover bg-center bg-fixed z-0"
-        style={{ backgroundImage: "url('/your-bg.jpg')" }}
-      />
+      <div className="absolute inset-0 bg-black/25 z-0" />
 
-      {/* الحاوية الرئيسية */}
-      <div className="container-rg h-screen sticky top-0 flex flex-col items-center justify-center z-10 px-6 sm:px-8 md:px-12 mx-auto">
-        <h2 className="text-lg sm:text-xl md:text-2xl flex justify-center mb-16 text-white/50">
-          {t("title")}
-        </h2>
+      {/* Title */}
+      <div className="relative z-10 text-center mb-12">
+        <h2 className="text-4xl font-bold text-main mb-2">{sectionTitle}</h2>
+        <p className="text-white/90 text-lg">{sectionSubtitle}</p>
+      </div>
 
-        <div className="flex flex-col items-center gap-12 sm:gap-16 max-w-[55rem]">
-          <p className="text-center text-3xl sm:text-4xl md:text-4xl lg:text-5xl leading-none whitespace-normal break-words">
-            {paragraph.map((word, idx) => (
-              <span
-                key={idx}
-                style={{ color: getWordColor(idx, paragraph.length) }}
-                className="inline-block whitespace-nowrap"
+      {/* ========================= */}
+      {/* XS + SM + MD: Button Tabs (CLICK) */}
+      {/* ========================= */}
+      <div className="relative z-10 w-full max-w-6xl block lg:hidden">
+        {/* Tabs buttons */}
+        <div className="flex flex-wrap gap-3 justify-center">
+          {lanes.map((lane) => {
+            const isActive = active === lane.id;
+            return (
+              <button
+                key={lane.id}
+                type="button"
+                onClick={() => setActive(lane.id)}
+                className={[
+                  "px-4 py-2 rounded-full transition-all duration-300 text-sm font-semibold",
+                  "border",
+                  isActive
+                    ? "bg-white text-gray-900 border-white"
+                    : "bg-white/20 text-white border-white/30 hover:bg-white/30",
+                ].join(" ")}
               >
-                {word}
-              </span>
-            ))}
-          </p>
+                {lane.label}
+              </button>
+            );
+          })}
         </div>
+
+        {/* Active content card */}
+        <div className="mt-6 overflow-hidden rounded-xl bg-white/85">
+          <div className="min-h-0 p-4 flex flex-col md:flex-row gap-4">
+            {/* Text */}
+            <div className="md:w-[320px] md:shrink-0 flex flex-col">
+              <div className="flex items-start gap-3">
+                <div className="w-9 h-9 shrink-0">
+                  <ActiveIcon className="w-9 h-9 text-secondary" />
+                </div>
+                <div className="font-semibold text-gray-900 text-lg">
+                  {activeLane.title}
+                </div>
+              </div>
+
+              <div className="mt-3 text-gray-700 text-sm leading-snug">
+                {activeLane.description}
+              </div>
+            </div>
+
+            {/* Image */}
+            <div className="flex-1 min-w-0 overflow-hidden rounded-lg h-[260px] md:h-[520px]">
+              <img
+                src={activeLane.image}
+                alt={activeLane.label}
+                className="w-full h-full object-cover"
+                draggable={false}
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* ========================= */}
+      {/* LG + XL: Hover Lanes */}
+      {/* ========================= */}
+      <div className="relative z-10 w-full max-w-6xl hidden lg:flex gap-3 justify-center h-[600px]">
+        {lanes.map((lane) => {
+          const isActive = active === lane.id;
+          const Icon = lane.Icon;
+
+          return (
+            <div
+              key={lane.id}
+              onMouseEnter={() => setActive(lane.id)}
+              className="relative h-full overflow-hidden rounded-xl bg-white/80 transition-all duration-700 ease-out flex"
+              style={{
+                flex: isActive ? "0 0 940px" : "0 0 60px",
+                minWidth: 0,
+              }}
+            >
+              {/* Vertical label (only when collapsed) */}
+              {!isActive && (
+                <div className="absolute inset-y-0 left-0 right-0 flex items-center justify-center z-20">
+                  <span className="rotate-[-90deg] text-gray-700 text-xl font-medium whitespace-nowrap">
+                    {lane.label}
+                  </span>
+                </div>
+              )}
+
+              {/* Content */}
+              <div
+                className={[
+                  "h-full min-h-0 flex-1 transition-all duration-500",
+                  isActive ? "opacity-100" : "opacity-0 pointer-events-none",
+                ].join(" ")}
+              >
+                <div className="h-full min-h-0 flex gap-4 p-4">
+                  {/* Left: Text */}
+                  <div className="w-[320px] shrink-0 flex flex-col">
+                    <div className="flex items-start gap-3">
+                      <div className="w-9 h-9 shrink-0">
+                        <Icon className="w-9 h-9 text-secondary" />
+                      </div>
+
+                      <div className="font-semibold text-gray-900 text-lg">
+                        {lane.title}
+                      </div>
+                    </div>
+
+                    <div className="mt-3 text-gray-700 text-sm leading-snug">
+                      {lane.description}
+                    </div>
+                  </div>
+
+                  {/* Right: Image */}
+                  <div className="flex-1 min-w-0 overflow-hidden rounded-lg">
+                    <img
+                      src={lane.image}
+                      alt={lane.label}
+                      className="w-full h-full object-cover"
+                      draggable={false}
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          );
+        })}
       </div>
     </section>
   );
-};
-
-export default AboutAtlantiser;
+}

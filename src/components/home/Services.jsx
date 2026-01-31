@@ -1,5 +1,3 @@
-
-
 "use client";
 
 import Image from "next/image";
@@ -7,16 +5,14 @@ import { useTranslations } from "next-intl";
 import { useLocale } from "next-intl";
 import Link from "next/link";
 
-
 export default function SolutionsScroll() {
   const t = useTranslations("Services");
   const sections = t.raw("sections");
   const lang = t.locale;
-   const locale = useLocale(); 
+  const locale = useLocale();
 
   return (
-    <div className="w-full md:w-full mx-auto  ">
-      {/* القسم الكبير (من md وفوق) */}
+    <div className="w-full  md:w-full mx-auto relative z-30  bg-dropdown">
       <div className="hidden md:block">
         <div className="relative min-h-[400vh]">
           {sections.map((section, index) => (
@@ -49,7 +45,7 @@ export default function SolutionsScroll() {
                   </p>
                   <Link
                     className="font-sans inline-flex text-base items-center justify-center bg-white text-black px-6 py-3 rounded-full font-normal hover:bg-global-blue hover:text-secondary transition-colors"
-                href={`/${locale}${section.href}`}
+                    href={`/${locale}${section.href}`}
                   >
                     {section.button}
                   </Link>
@@ -60,8 +56,7 @@ export default function SolutionsScroll() {
         </div>
       </div>
 
-      {/* القسم الصغير (أقل من md) */}
-      <div className="md:hidden w-full px-[16px] mx-auto space-y-6 my-6">
+      <div className="md:hidden w-full  mx-auto space-y-6 ">
         {sections.map((section, index) => (
           <div
             key={index}
@@ -88,7 +83,7 @@ export default function SolutionsScroll() {
                   {section.text}
                 </p>
                 <a
-                  className="font-sans inline-flex text-sm items-center justify-center bg-white text-black px-5 py-2 rounded-full font-normal hover:bg-global-blue hover:text-white transition-colors"
+                  className="font-sans inline-flex text-sm items-center justify-center bg-white text-black px-5 py-2 rounded-full font-normal hover:bg-global-blue hover:text-secondary transition-colors"
                   href={section.href}
                 >
                   {section.button}
@@ -101,4 +96,3 @@ export default function SolutionsScroll() {
     </div>
   );
 }
-

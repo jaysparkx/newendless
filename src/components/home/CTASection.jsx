@@ -20,7 +20,7 @@ export default function CTASection() {
       {/* Video Background */}
       <div className="absolute inset-0 w-full h-full">
         <video autoPlay loop muted playsInline className="object-cover w-full h-full">
-          <source src="/images/wahed.mp4" type="video/mp4" />
+          <source src="https://res.cloudinary.com/dupanjslv/video/upload/v1769033839/cta_rx3enr.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
 
@@ -32,7 +32,7 @@ export default function CTASection() {
         <div className="flex flex-col items-center gap-4 sm:gap-6">
           {/* Headline */}
           <div className="w-full md:w-8/12">
-            <h4 className="tracking-wider text-lg sm:text-2xl md:text-h4 lg:text-h3 xl:text-[40px] font-light leading-relaxed">
+            <h4 className="tracking-wider leading-[2rem] text-xl sm:text-2xl md:text-h4 lg:text-h3 lg:leading-[4rem] xl:text-[40px] font-light ">
               <span className="block sm:inline">{part1}</span>{" "}
               <span className="block sm:inline">{part2}</span>{" "}
               <span className="block sm:inline">{part3}</span>
