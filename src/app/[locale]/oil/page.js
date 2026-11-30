@@ -1,3 +1,4 @@
+import PageMessages from "../../../components/common/PageMessages";
 
 import React from "react";
 import Hero from "../../../components/OilPage/Hero";
@@ -7,16 +8,9 @@ import WhyUs from "../../../components/OilPage/WhyUs";
 import Cta from "../../../components/home/CTASection";
 
 
-export const generateStaticParams = async () => {
-  return [
-    { locale: "en" },
-    { locale: "ar" },
- 
-  ];
-};
-
-export default function AboutPage() {
+export default async function AboutPage({ params }) {
   return (
+    <PageMessages params={params} namespaces={["Herooil", "OilServces", "UsOil", "OilWhyServces", "CTA"]}>
     <div>
 <Hero/>
 <OurServices/>
@@ -24,5 +18,6 @@ export default function AboutPage() {
 <WhyUs/>
 <Cta/>
     </div>
+    </PageMessages>
   );
 }

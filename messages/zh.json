@@ -1,0 +1,2732 @@
+{
+  "Nav": {
+    "home": "首页",
+    "services": "服务与解决方案",
+    "company": "公司",
+    "partners": "合作伙伴",
+    "dropdownLinks": [
+      {
+        "name": "Genesis 石油天然气",
+        "href": "/oil"
+      },
+      {
+        "name": "Genesis 科技",
+        "href": "/technology"
+      },
+      {
+        "name": "Genesis 金融",
+        "href": "/finance"
+      },
+      {
+        "name": "能源",
+        "href": "/energy"
+      },
+      {
+        "name": "Genesis 金融科技",
+        "href": "/fintech"
+      },
+      {
+        "name": "Genesis 政务",
+        "href": "/government"
+      },
+      {
+        "name": "Genesis 医疗",
+        "href": "/medical"
+      },
+      {
+        "name": "Genesis 基础设施",
+        "href": "/infrastructure"
+      },
+      {
+        "name": "Genesis 国防",
+        "href": "/defense"
+      },
+      {
+        "name": "Genesis 工业",
+        "href": "/industry"
+      },
+      {
+        "name": "Genesis 农业",
+        "href": "/agricultrue"
+      },
+      {
+        "name": "Genesis 商贸",
+        "href": "/commerce"
+      }
+    ],
+    "language": "语言"
+  },
+  "Hero": {
+    "subheading": "创新赋能各行各业",
+    "heading": "驱动进步，",
+    "headingg": "塑造未来",
+    "paragraph": "Endless Building Solutions 以先进技术与专业能力赋能各行业，推动建筑、科技、医疗、金融等领域的创新与增长。",
+    "button": "了解更多"
+  },
+  "About": {
+    "subheading": "关于 Endless Building",
+    "title1": "引领",
+    "highlight1": "工业人工智能",
+    "title2": "迈向",
+    "highlight2": "可持续增长",
+    "button": "了解更多",
+    "stats": [
+      {
+        "to": 7,
+        "suffix": "+",
+        "label": "国家和地区",
+        "mesger": ""
+      },
+      {
+        "to": 3,
+        "suffix": "k+",
+        "label": "全球客户",
+        "mesger": ""
+      },
+      {
+        "to": 10,
+        "suffix": "k",
+        "label": "部署项目",
+        "mesger": ""
+      },
+      {
+        "to": 20,
+        "suffix": "k ",
+        "label": "已铺设管道",
+        "mesger": "公里"
+      }
+    ]
+  },
+  "Services": {
+    "sections": [
+      {
+        "title": "石油天然气",
+        "text": "以创新解决方案和先进技术赋能石油天然气行业，实现更安全、更高效、更可持续的运营。",
+        "href": "/oil",
+        "button": "探索更多",
+        "img": "https://res.cloudinary.com/dupanjslv/image/upload/v1769039885/menna_gwgqsi_coczzm.jpg"
+      },
+      {
+        "title": "科技",
+        "text": "以创新解决方案和先进专业能力赋能科技行业，实现更智能、更快速、更可持续的增长。",
+        "href": "/technology",
+        "button": "探索更多",
+        "img": "https://res.cloudinary.com/dupanjslv/image/upload/v1769039837/mennaa_j4fgr2_oir47i.jpg"
+      },
+      {
+        "title": "医疗健康",
+        "text": "以先进的解决方案和技术赋能医疗健康行业，提供更安全、更高效、以患者为中心的医疗服务。",
+        "href": "/medical",
+        "button": "探索更多",
+        "img": "https://res.cloudinary.com/dupanjslv/image/upload/v1769039862/hc_uxeowb_eiw7bq.jpg"
+      },
+      {
+        "title": "金融",
+        "text": "以创新解决方案和先进技术赋能金融行业，实现更智能、更安全、更高效的运营。",
+        "href": "/finance",
+        "button": "探索更多",
+        "img": "https://res.cloudinary.com/dupanjslv/image/upload/v1769039860/fc_e4ifnt_wswsid.jpg"
+      }
+    ]
+  },
+  "Empower": {
+    "title": {
+      "highlight": "我们的",
+      "main": "独特方法"
+    },
+    "cards": [
+      {
+        "title": "强大的法律支持体系",
+        "description": "Endless Building 公司提供的服务不止于传统咨询。我们拥有一家专业实力雄厚的律师事务所，深谙伊拉克税务法规、进出口程序以及外资企业相关法律框架。我们的法律团队擅长应对复杂的监管环境，确保各项文件与程序完全合规，让您专注于在伊拉克拓展业务。"
+      },
+      {
+        "title": "覆盖重点领域的行业专长",
+        "description": "Endless Building 公司具备充分实力，为关乎伊拉克发展与经济增长的众多行业的企业提供支持。凭借深厚的行业知识和强大的本地专家网络，我们成为企业在伊拉克市场谋求长期成功的可信赖伙伴。以下是我们所服务的重点领域概览。"
+      },
+      {
+        "title": "本地人才网络，成就最高效率",
+        "description": "我们的核心优势之一，是由 200 多名经验丰富、技术精湛的伊拉克工程师、技术人员和专业人士组成的庞大网络。这些专家为国际企业提供现场支持，带来在伊拉克成功运营所必需的本地知识与技术洞见。",
+        "descriptionBR": "我们以结果为导向，让国际企业能够依托一支合格的本地团队，始终按时、按预算、以最高标准交付项目。我们将全球专业能力与对本地的深刻理解相结合，助您充分释放在伊拉克的投资潜力。"
+      }
+    ]
+  },
+  "Trusted": {
+    "title": "深受信赖",
+    "highlight": "20+",
+    "subtitle": "家全球领先企业的共同选择"
+  },
+  "FAQ": {
+    "subheading": "常见问题",
+    "heading": "大家都在问",
+    "items": [
+      {
+        "question": "贵公司服务于哪些行业？",
+        "answer": "我们为多个行业提供专业解决方案，包括建筑、石油天然气、工业、投资、医疗健康、消费与房地产、信息技术以及食品饮料。多元化的专业能力使我们能够满足各行业的独特需求。"
+      },
+      {
+        "question": "贵公司如何确保不同行业的服务质量？",
+        "answer": "我们聘用各行业专家，并运用先进技术，为每个行业提供高质量的定制化解决方案。我们追求卓越，确保达到并超越所服务行业的各项标准。"
+      },
+      {
+        "question": "与竞争对手相比，贵公司有何不同？",
+        "answer": "我们的独特之处在于将行业知识与创新技术相融合，提供推动增长、提升效率的定制化解决方案。我们注重深入了解客户面临的具体挑战，所提供的服务不仅全面，还能适应未来需求。"
+      },
+      {
+        "question": "如何联系贵公司以进一步了解服务？",
+        "answer": "您可以通过网站联系表单、发送电子邮件至 info@endlessbuilding.org，或直接致电我们的办公室 009647855999989 与我们联系。我们的团队随时准备与您探讨需求，助力您的业务蓬勃发展。"
+      }
+    ]
+  },
+  "CTA": {
+    "headline": {
+      "part1": "从基础设施到智能，",
+      "part2": "我们打造",
+      "part3": "推动国家前行的系统。"
+    },
+    "button": "联系我们"
+  },
+  "Footer": {
+    "tagline": "Endless Building",
+    "taglinetitle": "   服务",
+    "descriptionfooter": "以量身定制的专业能力与前沿技术，",
+    "descriptionfootertwo": "推动各行业实现增长与卓越。",
+    "discoverTitle": "探索 Endless Building",
+    "discoverLink1": "首页",
+    "discoverLink2": "公司",
+    "discoverLink3": "合作伙伴",
+    "discoverLink4": "联系我们",
+    "servicesLink1": "石油天然气",
+    "servicesLink2": "Genesis 科技",
+    "servicesLink3": "Genesis 金融",
+    "servicesLink4": "Genesis 政务",
+    "servicesLink5": "Genesis 能源",
+    "servicesLink6": "Genesis 金融科技",
+    "servicesLink7": "Genesis 医疗",
+    "servicesLink8": "Genesis 基础设施",
+    "servicesLink9": "Genesis 国防",
+    "servicesLink10": "Genesis 工业",
+    "servicesLink11": "Genesis 农业",
+    "servicesLink12": "Genesis 商贸",
+    "follow": "关注我们",
+    "bottomLink1": "隐私政策",
+    "bottomLink2": "服务条款",
+    "bottomLink3": "无障碍声明",
+    "copyright": "© 2026 Endless Building. 保留所有权利。"
+  },
+  "Aboutushero": {
+    "companyName": "筑就他人只敢想象的未来",
+    "mainHeading": "让愿景，",
+    "spanHeading": "化为基础设施",
+    "subHeading": "筑就他人只敢想象的未来。",
+    "description": "Endless Building 公司是一家总部位于伊拉克的优秀业务发展企业，专注于设计、采购与施工（EPC），设计、采购与施工管理（EPCM），以及综合设施管理服务。我们坚守质量与可持续发展的承诺，助力外国投资落地，并为众多行业提供量身定制的建筑解决方案。"
+  },
+  "vision": {
+    "why_choose_us": "我们的承诺",
+    "best_services_title": "追求卓越",
+    "features": {
+      "vision": {
+        "title": "我们的愿景",
+        "supdescription": "我们不追随潮流，我们构建未来。",
+        "description": "成为伊拉克在 EPC、EPCM、设施管理、质量保证、安全管理和培训发展领域的领先合作伙伴，推动各行业的可持续发展与创新。"
+      },
+      "mission": {
+        "title": "我们的使命",
+        "supdescription": "我们不等待机遇，我们创造机遇。",
+        "description": "通过卓越的 EPC、EPCM 和设施管理服务，为在伊拉克的外国投资者赋能，确保其顺利融入本地市场，同时恪守最高的质量与合规标准。"
+      },
+      "values": {
+        "title": "我们的价值观",
+        "supdescription": "创新无界，执行卓越",
+        "description": "创新：运用先进技术与方法，优化项目并提升效率；诚信：在每一次合作中以透明和合乎道德的实践建立信任；可持续：坚持对环境负责的做法，促进长期增长；以客户为中心：将客户满意放在首位，按具体需求定制服务；协作：与各利益相关方建立牢固的伙伴关系，实现共同成功。"
+      }
+    }
+  },
+  "contact": {
+    "headerSmall": "联系我们",
+    "header_big_line1": "我们期待",
+    "header_big_line2": "您的来信",
+    "form": {
+      "first_name": "名*",
+      "last_name": "姓*",
+      "email": "电子邮箱*",
+      "phone": "电话号码*",
+      "company": "公司名称",
+      "message": "留言",
+      "submit": "提交留言",
+      "required": "此项为必填项",
+      "invalid_email": "电子邮箱地址无效",
+      "success": "发送成功 ✔",
+      "send": "正在发送……"
+    },
+    "sections": {
+      "contact_us": {
+        "title": "联系我们",
+        "email_1": "info@endlessbuilding.org",
+        "email_2": "mahmoud@endlessbuilding.org"
+      },
+      "call_us": {
+        "title": "致电我们",
+        "phone_1": "+96598577445",
+        "phone_2": "+9647755999989"
+      },
+      "location": {
+        "title": "我们的位置",
+        "label": "伊拉克"
+      }
+    }
+  },
+  "Herooil": {
+    "subheading": "创新石油天然气行业",
+    "heading": "为工业注入动能，塑造未来",
+    "paragraph": "CS Arabia 提供的不仅是服务，更是卓越性能、可靠保障与安心体验。凭借前沿技术、移动式解决方案和高素质团队，我们助力能源与基础设施项目更安全、更快速、更高效地运行。从制氮与泄漏检测，到管道预调试、水基清洗和先进化学解决方案，我们的专业能力确保您的运营始终处于最佳状态。",
+    "button": "了解更多"
+  },
+  "OilServces": {
+    "ourServicesOil": "我们的",
+    "titeleServicesOil": "专业服务",
+    "features": {
+      "nitrogen": {
+        "image": "/images/nitrogen.svg",
+        "title": "氮气服务",
+        "supdescription": "安全吹扫、泄漏检测、干燥、封存保养"
+      },
+      "pipeline": {
+        "image": "/images/pipes.svg",
+        "title": "管道服务",
+        "supdescription": "预调试、测径、机械清洗与法兰管理"
+      },
+      "water": {
+        "image": "/images/water.svg",
+        "title": "水处理作业服务",
+        "supdescription": "冲洗、水压试验、除垢清油、高压水射流清洗"
+      },
+      "chemical": {
+        "image": "/images/chemical.svg",
+        "title": "化学服务",
+        "supdescription": "系统清洗、停产检修、储罐与码头库区"
+      }
+    }
+  },
+  "UsOil": {
+    "heading": "沙特阿拉伯工业服务与解决方案的优选合作伙伴",
+    "paragraph": "我们帮助领先的运营商和 EPC 企业减少停机时间、",
+    "paragraphh": "缩短调试周期，并达成本地化目标"
+  },
+  "OilWhyServces": {
+    "ourServicesOil": "为何选择",
+    "titeleServicesOil": "CS Arabia",
+    "features": {
+      "capacity": {
+        "image": "/images/csone.png",
+        "title": "端到端服务能力",
+        "supdescription": "氮气、水、化学与螺栓紧固作业一站式服务"
+      },
+      "rapied": {
+        "image": "/images/cstwo.png",
+        "title": "快速部署",
+        "supdescription": "移动设备与专业团队覆盖海湾合作委员会国家及伊拉克"
+      },
+      "technology": {
+        "image": "/images/csthree.png",
+        "title": "独家技术",
+        "supdescription": "通过全球合作引入先进工具"
+      },
+      "quality": {
+        "image": "/images/csfour.png",
+        "title": "HSE 与质量保证",
+        "supdescription": "ISO 认证流程，完整的 QA/QC 文档"
+      },
+      "global": {
+        "image": "/images/csfive.png",
+        "title": "本地执行，全球标准",
+        "supdescription": "国际专业能力与本地交付无缝结合"
+      },
+      "icv": {
+        "image": "/images/cssix.png",
+        "title": "契合 ICV 与 IKTVA 要求",
+        "supdescription": "支持 EPC 企业与国家石油公司达成本地化关键绩效指标"
+      }
+    }
+  },
+  "Herofinance": {
+    "subheading": "Genesis 金融",
+    "heading": "配置价值，赋能明天",
+    "paragraph": "金融不是资金的流动，而是力量的工程。市场奖励的是逻辑，而非情绪。Genesis 金融立足于资本与智能的交汇之处，将流动性转化为地缘政治影响力，将量化发现转化为复利收益。",
+    "button": "了解更多"
+  },
+  "Finance": {
+    "ourServicesOil": "机构金融",
+    "titeleServicesOil": "资本的基础设施",
+    "features": {
+      "nitrogen": {
+        "title": "兼并与收购",
+        "supdescription": "我们在主权级规模上执行复杂的产业整合：",
+        "items": [
+          "跨境收购策略",
+          "董事会层面的估值论证",
+          "资本结构设计",
+          "资产剥离与重组",
+          "整合架构"
+        ],
+        "lastOne": "我们不做顾问，",
+        "lastTwo": "我们统筹全局。"
+      },
+      "pipeline": {
+        "title": "企业司库与流动性",
+        "supdescription": "抵御宏观动荡的全球流动性保护：",
+        "items": [
+          "外汇波动缓冲",
+          "利率结构设计",
+          "主权风险对冲",
+          "负债优化",
+          "跨国企业流动性工程"
+        ],
+        "lastOne": "目标很简单：",
+        "lastTwo": "守住现金，倍增价值。"
+      },
+      "water": {
+        "title": "主权与机构咨询",
+        "supdescription": "我们为政府和国家基金设计金融政策：",
+        "items": [
+          "主权储备策略",
+          "国有资产价值变现",
+          "债券发行策略",
+          "主权债务结构设计",
+          "公私资本合作框架"
+        ],
+        "lastOne": "在这一高度，金融是地缘政治工具，",
+        "lastTwo": "而非产品。"
+      }
+    }
+  },
+  "Quantam": {
+    "ourServicesOil": "量子资本",
+    "titeleServicesOil": "收益的数学（IX Capital——量化部门）",
+    "features": {
+      "nitrogen": {
+        "title": "阿尔法引擎",
+        "supdescription": "我们的高频模型捕捉隐藏在全球市场统计噪声中的低效机会：",
+        "items": [
+          "随机微积分模型",
+          "市场微观结构套利",
+          "另类数据融合",
+          "跨交易场所延迟利用",
+          "毫秒级执行"
+        ],
+        "lastOne": "阿尔法不是故事，",
+        "lastTwo": "而是信号。"
+      },
+      "pipeline": {
+        "title": "绝对收益架构",
+        "supdescription": "我们拒绝与市场相关联：",
+        "items": [
+          "独立于贝塔的增长",
+          "对冲敞口",
+          "多交易场所流动性路由",
+          "动态风险压缩",
+          "非对称波动防护"
+        ],
+        "lastOne": "我们不做预测。",
+        "lastTwo": "我们度量，而且度量得更快。"
+      },
+      "water": {
+        "title": "另类数据生态",
+        "supdescription": "市场的语言不止于价格：",
+        "items": [
+          "行为经济学信号",
+          "供应链遥测",
+          "宏观经济脉搏数据流",
+          "媒体波动性评分",
+          "机器情绪提炼"
+        ],
+        "lastOne": "阿尔法存在于人类忽视的空间。"
+      }
+    }
+  },
+  "Markets": {
+    "ourServicesOil": "私募市场",
+    "titeleServicesOil": "资本的工业化",
+    "features": {
+      "nitrogen": {
+        "title": "私募股权",
+        "supdescription": "我们收购尚未完成的商业帝国，将其转化为创造收益的工具：",
+        "items": [
+          "关键行业控股投资",
+          "运营重组",
+          "增长工程",
+          "战略性产业整合"
+        ],
+        "lastOne": "这不是构建投资组合，",
+        "lastTwo": "而是构筑经济架构。"
+      },
+      "pipeline": {
+        "title": "结构化信贷",
+        "supdescription": "在银行无法触及之处提供流动性：",
+        "items": [
+          "优先担保信贷",
+          "夹层融资",
+          "过桥融资",
+          "特殊机会投资",
+          "不良资产回收"
+        ],
+        "lastOne": "他人看到风险，",
+        "lastTwo": "我们看到被错误定价的机会。"
+      },
+      "water": {
+        "title": "资本结构创新",
+        "supdescription": "面向新经济现实的融资模式：",
+        "items": [
+          "现实世界资产价值变现",
+          "基础设施代币化",
+          "资产支持金融体系",
+          "混合资本模式"
+        ],
+        "lastOne": "资本由此可编程。"
+      }
+    }
+  },
+  "Doctorin": {
+    "ourServicesOil": "执行准则",
+    "titeleServicesOil": "数学高于情绪。",
+    "titelMain": "Genesis 金融遵循四条执行公理：",
+    "axioms": [
+      {
+        "title": "信息速度",
+        "text": "知道得更快，就能行动得更快。速度是唯一持久的优势。"
+      },
+      {
+        "title": "结构性优势",
+        "text": "我们先设计系统，再在其中交易。"
+      },
+      {
+        "title": "风险即资产",
+        "text": "风险是库存，不是威胁。它被定价、收获并循环利用。"
+      },
+      {
+        "title": "流动性偏好",
+        "text": "我们青睐可在数秒内退出，或可坚守数年的头寸。"
+      }
+    ],
+    "result_title": "成果",
+    "result_subtitle": "构筑文明的资本。",
+    "result1": [
+      "主权资本转型",
+      "国民经济现代化",
+      "机构银行业务演进",
+      "金融与基础设施的融合",
+      "面向人工智能世纪的资产生态"
+    ],
+    "result2": [
+      "能源转型",
+      "数字经济",
+      "超大城市",
+      "人类长寿",
+      "轨道产业"
+    ],
+    "footer": "金融是现实世界的引擎。"
+  },
+  "HeroTechnology": {
+    "subheading": "Genesis 科技",
+    "heading": "创造智能，构筑明天",
+    "paragraph": "Genesis 科技打造国家的数字神经系统、企业的认知引擎，以及以智能行动取代人工执行的自主架构。技术不再只是工具，而是一种具有治理作用的底层基座，一种塑造经济、国防战略、医疗成效与货币体系的隐形上层结构。",
+    "button": "了解更多"
+  },
+  "Technology": {
+    "ourServicesOil": "智能体架构",
+    "titeleServicesOil": "能够行动的智能（RYXEN——智能体 AI 部门）",
+    "features": {
+      "nitrogen": {
+        "title": "自主化劳动力",
+        "supdescription": "Ryxen 是我们的智能体框架，是一支完全自主的数字劳动力，能够：",
+        "items": [
+          "推理与规划",
+          "跨 API、系统和网络执行操作",
+          "谈判、排程、采购与问题解决",
+          "无需人工即可完成多步骤任务"
+        ],
+        "lastOne": "这不是 AI 辅助的工作，",
+        "lastTwo": "而是 AI 执行的工作。"
+      },
+      "pipeline": {
+        "title": "运营集成",
+        "supdescription": "Ryxen 如同全新的神经系统接入企业：",
+        "items": [
+          "ERP、CRM、核心银行系统集成",
+          "供应链统筹",
+          "欺诈应对与反洗钱决策",
+          "网络防御自动响应",
+          "财务对账",
+          "合同全生命周期执行"
+        ],
+        "lastOne": "每个工作流都成为鲜活的协议。"
+      },
+      "water": {
+        "title": "机器治理",
+        "supdescription": "我们构建的系统具备：",
+        "items": [
+          "记忆",
+          "目标",
+          "反馈回路",
+          "纠错能力",
+          "自我改进循环"
+        ],
+        "lastOne": "这是人工自主，",
+        "lastTwo": "而非人工智能。"
+      }
+    }
+  },
+  "Deepsys": {
+    "ourServicesOil": "深层系统工程",
+    "titeleServicesOil": "我们不编写应用，我们设计现实机器",
+    "features": {
+      "nitrogen": {
+        "title": "软件的物理学",
+        "supdescription": "我们设计支撑政府与机构运转的隐形系统：",
+        "items": [
+          "主权云基础设施",
+          "国家身份系统",
+          "央行数字平台",
+          "国防级网络指挥",
+          "核心银行中间件",
+          "全球支付网络",
+          "城市级数字孪生",
+          "医院神经数据架构",
+          "电信编排与 5G 核心网"
+        ],
+        "lastOne": "这是战略级软件，而非消费科技。"
+      },
+      "pipeline": {
+        "title": "关键基础设施平台",
+        "supdescription": "为不容有失的机构打造的软件：",
+        "items": [
+          "99.999% 可用性",
+          "零信任架构",
+          "毫秒级故障切换",
+          "全球冗余",
+          "加密内存与计算"
+        ],
+        "lastOne": "我们部署的系统是国家资产。"
+      },
+      "water": {
+        "title": "架构准则",
+        "supdescription": "我们的工程原则：",
+        "items": [
+          "事件驱动架构",
+          "分布式计算编排",
+          "模块化原子服务",
+          "实时消息网络",
+          "自愈集群",
+          "不可篡改的审计层",
+          "后量子密码"
+        ],
+        "lastOne": "软件必须经得起未来的考验。"
+      }
+    }
+  },
+  "Reasearch": {
+    "ourServicesOil": "生物计算研究",
+    "titeleServicesOil": "生物学与代码的融合（CBA Lab——生物科技部门）",
+    "features": {
+      "nitrogen": {
+        "title": "计算模拟的文明",
+        "supdescription": "我们让一切加速：",
+        "items": [
+          "药物靶点发现",
+          "蛋白质折叠预测",
+          "分子动力学模拟",
+          "基因组数据分析",
+          "临床 AI 决策支持",
+          "人群健康建模",
+          "合成生物学设计"
+        ],
+        "lastOne": "生物学成为可检索的数据库。"
+      },
+      "pipeline": {
+        "title": "生物基底计算",
+        "supdescription": "我们探索软件化为生物的前沿：",
+        "items": [
+          "神经形态模拟",
+          "湿实验室中的遗传算法",
+          "细胞计算架构",
+          "生物模式识别"
+        ],
+        "lastOne": "这是生命计算的史前时代。"
+      },
+      "water": {
+        "title": "研究理念",
+        "supdescription": "生命即计算：",
+        "items": [
+          "细胞是信息系统",
+          "DNA 是编程语言",
+          "生物过程即代码",
+          "算法即治疗手段",
+          "自我改进循环"
+        ],
+        "lastOne": "这是智能生命的史前时代。"
+      }
+    }
+  },
+  "TechDoctorin": {
+    "ourServicesOil": "执行准则",
+    "titeleServicesOil": "我们不写代码，我们书写成果。",
+    "titelMain": "在 Genesis，工程是对抗熵增、低效与官僚僵化的战略之战。",
+    "axioms": [
+      {
+        "title": "自主优先",
+        "text": "流程若能思考，就应当思考；若能行动，就必须行动。"
+      },
+      {
+        "title": "架构 > 应用",
+        "text": "应用会消亡，架构会进化。"
+      },
+      {
+        "title": "闭环系统",
+        "text": "我们构建的一切都能感知、决策、执行、学习，每次执行都让下一次更好。"
+      },
+      {
+        "title": "机器政策",
+        "text": "规则化为算法，合规化为计算。"
+      }
+    ],
+    "result_title": "成果",
+    "result_subtitle": "可规模化的文明。",
+    "result1": [
+      "由自主智能体运行的银行",
+      "政策即代码的政府",
+      "能够预测性诊断的医院",
+      "自我修复的能源电网",
+      "感知需求并作出响应的城市",
+      "实时优化的电信网络",
+      "自动谈判的供应链",
+      "以设计实现威慑的防御系统"
+    ],
+    "result2": [
+      "更快",
+      "更安全",
+      "更低成本",
+      "更公平",
+      "更智能"
+    ],
+    "footer": "机构不再靠管理运行，而是靠工程构建。"
+  },
+  "HeroEnergy": {
+    "subheading": "Genesis 能源",
+    "heading": "驱动智能，塑造明天",
+    "paragraph": "Genesis 能源将石油、天然气和电力转化为软件定义的系统：地下空间成为数字模型，管道成为神经网络，炼厂成为自主有机体，全球能源供应链由机器推理而非人工干预来优化。国家因能源而繁荣，然而现有系统依赖滞后的数据和线性规划，现实中的电网、管道与市场却复杂而难以预测。",
+    "button": "了解更多"
+  },
+  "Energy": {
+    "ourServicesOil": "地下智能",
+    "titeleServicesOil": "油田不是地图，而是数学对象。",
+    "features": {
+      "nitrogen": {
+        "title": "油藏即数字模型",
+        "supdescription": "Genesis 融合以下要素，构建数字油藏：",
+        "items": [
+          "地震数据体",
+          "岩石物理",
+          "地质建模",
+          "压力动态",
+          "流体流动模拟",
+          "测井与岩心样本",
+          "AI 驱动的反演模型",
+          "传感器读数",
+          "压力变化",
+          "AI 预测引擎"
+        ],
+        "lastOne": "油藏管理成为反馈回路，而非凭空猜测。"
+      },
+      "pipeline": {
+        "title": "预测性生产",
+        "supdescription": "我们采用：",
+        "items": [
+          "机器学习驱动的提高采收率优化",
+          "举升策略建模",
+          "递减曲线推断",
+          "实时产量预测",
+          "概率流动模拟"
+        ],
+        "lastOne": "每一桶增产都源于数学，",
+        "lastTwo": "而非运气。"
+      },
+      "water": {
+        "title": "自主油井策略",
+        "supdescription": "系统可推荐：",
+        "items": [
+          "最佳钻井顺序",
+          "增产措施设计",
+          "举升方式切换",
+          "井间干扰缓解",
+          "再完井决策"
+        ],
+        "lastOne": "油藏成为智能资产，",
+        "lastTwo": "而非静态矿藏。"
+      }
+    }
+  },
+  "DgitalOil": {
+    "ourServicesOil": "数字油田运营",
+    "titeleServicesOil": "难点不在于采集数据，而在于理解其含义。",
+    "features": {
+      "nitrogen": {
+        "title": "油田即神经系统",
+        "supdescription": "Genesis 将现场作业连接成统一的认知网络：",
+        "items": [
+          "物联网传感器阵列",
+          "SCADA 数据流",
+          "边缘计算节点",
+          "卫星连接",
+          "无人机巡检",
+          "增强现实现场作业"
+        ],
+        "lastOne": "油田在软件中焕发生命。"
+      },
+      "pipeline": {
+        "title": "实时控制",
+        "supdescription": "机器智能体负责：",
+        "items": [
+          "流量控制",
+          "压力平衡",
+          "举升优化",
+          "油嘴调节",
+          "紧急关井",
+          "泄漏检测与隔离"
+        ],
+        "lastOne": "工程师指引任务方向，",
+        "lastTwo": "而非亲手转动阀门。"
+      },
+      "water": {
+        "title": "自主安全",
+        "supdescription": "安全不再是一张检查清单：",
+        "items": [
+          "具备情境感知的作业许可系统",
+          "HSE 事故预测",
+          "排放异常检测",
+          "危害模拟",
+          "应急路线决策",
+          "AR 辅助救援导航"
+        ],
+        "lastOne": "环境本身就能预防事故。"
+      }
+    }
+  },
+  "Infra": {
+    "ourServicesOil": "基础设施即有机体",
+    "titeleServicesOil": "能源流动，系统响应",
+    "features": {
+      "nitrogen": {
+        "title": "管道、炼厂、电网",
+        "supdescription": "石油天然气不是单一行业，而是一套环环相扣的神经系统，涵盖：",
+        "items": [
+          "地下",
+          "油井",
+          "集输管线",
+          "管道",
+          "码头库区",
+          "罐区",
+          "炼厂",
+          "储存",
+          "航运",
+          "零售"
+        ],
+        "lastOne": "Genesis 将整条价值链",
+        "lastTwo": "视为一次完整的计算。"
+      },
+      "pipeline": {
+        "title": "管道智能",
+        "supdescription": "管道成为具备自我感知的资产：",
+        "items": [
+          "基于 AI 的泄漏检测",
+          "声波与压力波分析",
+          "腐蚀预测模型",
+          "阀门自主操作",
+          "流向路径优化",
+          "非法打孔检测"
+        ],
+        "lastOne": "管道会思考。"
+      },
+      "water": {
+        "title": "炼厂自主化",
+        "supdescription": "炼厂成为算法反应器：",
+        "items": [
+          "蒸馏装置数字孪生",
+          "实时调和优化",
+          "催化剂性能预测",
+          "能耗最小化",
+          "收率最大化",
+          "关键设备异常检测"
+        ],
+        "lastOne": "炼厂成为持续优化的闭环。"
+      },
+      "digitale": {
+        "title": "储存与码头库区",
+        "supdescription": "码头库区依靠物理与代码运行：",
+        "items": [
+          "储罐分层预测",
+          "蒸发损耗建模",
+          "自动化发运调度",
+          "靠泊优化",
+          "铁路与公路物流",
+          "排放管理"
+        ],
+        "lastOne": "操作人员监督机器运行。"
+      }
+    }
+  },
+  "Graph": {
+    "ourServicesOil": "能源图谱",
+    "titeleServicesOil": "市场、供应链与战略皆为计算。",
+    "features": {
+      "nitrogen": {
+        "title": "能源是地缘政治的数学",
+        "supdescription": "Genesis 构建国家能源智能系统：",
+        "items": [
+          "供需预测",
+          "LNG 货运优化",
+          "对冲与市场风险建模",
+          "价格弹性建模",
+          "全球货运经济分析",
+          "炼厂与管道协同",
+          "仓储决策引擎",
+          "季节与气候影响模型",
+          "排放经济分析"
+        ],
+        "lastOne": "国家由此拥有其能源未来的实时模型。"
+      },
+      "pipeline": {
+        "title": "能源数字孪生",
+        "supdescription": "可模拟以下情景的模型：",
+        "items": [
+          "新油气田开发",
+          "管道扩建",
+          "炼厂升级",
+          "战略储备动用",
+          "价格冲击与制裁",
+          "需求变化",
+          "气候影响",
+          "可再生能源并网",
+          "碳定价情景"
+        ],
+        "lastOne": "政策以预测为依据，而非争论。"
+      },
+      "water": {
+        "title": "碳与合规",
+        "supdescription": "我们涵盖：",
+        "items": [
+          "全链条碳核算",
+          "ESG 可追溯性",
+          "甲烷检测",
+          "碳信用整合",
+          "自动化监管报告"
+        ],
+        "lastOne": "可持续成为财务优势，",
+        "lastTwo": "而非一句公关口号。"
+      }
+    }
+  },
+  "EnergyDoctorin": {
+    "ourServicesOil": "执行准则",
+    "titeleServicesOil": "我们不生产石油，我们生产确定性。",
+    "titelMain": "目标不只是开采，而是可预测、高效且自主的开采。",
+    "axioms": [
+      {
+        "title": "油藏是一场模拟",
+        "text": "每项决策都以实时物理数据为依据，而非陈旧模型。"
+      },
+      {
+        "title": "油田是神经网络",
+        "text": "传感器 + 边缘计算 = 中央指挥之外的认知能力。"
+      },
+      {
+        "title": "基础设施是生命系统",
+        "text": "管道和炼厂必须能够适应、自我校正和预测。"
+      },
+      {
+        "title": "市场是算法",
+        "text": "价格、物流与政策都是可计算的决策。"
+      },
+      {
+        "title": "能源即主权",
+        "text": "谁掌控数据，谁就掌控资源。"
+      }
+    ],
+    "result_title": "成果",
+    "result_subtitle": "拥有会思考的能源的国家。",
+    "result1": [
+      "预测自身潜力的油藏",
+      "自我优化的油井",
+      "如神经系统般运行的油田",
+      "自动实现收率最大化的炼厂",
+      "在萌芽阶段即可识别风险的管道",
+      "根据实时压力调度的码头库区",
+      "以机器推理为依据的市场",
+      "由模拟驱动的能源战略",
+      "作为战略武器的国家能源数据"
+    ],
+    "result2": [
+      "产量更高",
+      "浪费更少",
+      "事故更少",
+      "单桶成本更低",
+      "国家收入更高",
+      "战略独立",
+      "能够抵御冲击的能源电网"
+    ],
+    "footer": "这不是数字油田，而是计算化的能源主权。"
+  },
+  "HeroFintech": {
+    "subheading": "Genesis 金融科技",
+    "heading": "构筑金融，驱动智能",
+    "paragraph": "金融与科技本不应是两个分立的行业。Genesis 金融科技将二者统一为一张计算化的金融网络：价值流动无需中介，定价持续进行，风险以机器速度计算，结算不再是对历史的妥协。",
+    "button": "了解更多"
+  },
+  "Fintech": {
+    "ourServicesOil": "IX 协议",
+    "titeleServicesOil": "我们不搭建支付系统，我们构筑货币的物理学。",
+    "features": {
+      "nitrogen": {
+        "title": "金融操作系统",
+        "supdescription": "IX 协议是我们的零摩擦金融基础设施——一个完整的运行层，在其中：",
+        "items": [
+          "身份即时验证",
+          "合规自动完成",
+          "交易微秒级结算",
+          "流动性跨境自由流动",
+          "资产以数字原语呈现"
+        ],
+        "lastOne": "这不是“区块链”，",
+        "lastTwo": "而是实时结算引擎。"
+      },
+      "pipeline": {
+        "title": "1100 万 TPS 架构",
+        "supdescription": "我们破解了金融的不可能三角：",
+        "items": [
+          "速度、安全、可扩展性",
+          "1100 万 TPS 理论吞吐量",
+          "确定性终局",
+          "零知识隐私层",
+          "军用级可审计性",
+          "T+0 清算的原子结算"
+        ],
+        "lastOne": "全球资本化为电信号。"
+      },
+      "water": {
+        "title": "原子结算",
+        "supdescription": "我们消除以下环节造成的传统延迟：",
+        "items": [
+          "托管机构",
+          "清算所",
+          "代理行"
+        ],
+        "lastOne": "过去需要 2 天的结算，如今只需 2 秒。"
+      },
+      "fintechi": {
+        "title": "通用金融操作系统",
+        "supdescription": "IX 是以下领域的基础层：",
+        "items": [
+          "央行数字货币（CBDC）",
+          "国家支付网络",
+          "电子 KYC/AML 框架",
+          "高频交易场所",
+          "全球汇款通道",
+          "RWA 市场与代币化资产"
+        ],
+        "lastOne": "这是基础设施，而非创新表演。"
+      }
+    }
+  },
+  "Edith": {
+    "ourServicesOil": "EDITH",
+    "titeleServicesOil": "现实世界资产，实时流动性",
+    "features": {
+      "nitrogen": {
+        "title": "资产化为数字工具，我们消除其间的壁垒",
+        "supdescription": "世界上有大量价值可观却被冻结的资产：",
+        "items": [
+          "建筑、工厂、车队船队",
+          "能源基础设施",
+          "数据中心、矿权",
+          "医疗设施",
+          "所有权、使用权",
+          "投资"
+        ],
+        "lastOne": "Genesis 将这些资产转化为数字工具，释放其价值。"
+      },
+      "pipeline": {
+        "title": "所有权份额化",
+        "supdescription": "我们将一项 1 亿美元的资产拆分为 10 万份，每一份都：",
+        "items": [
+          "具有流动性",
+          "可转让",
+          "透明",
+          "产生收益"
+        ],
+        "lastOne": "我们在原本没有市场之处创造市场。"
+      },
+      "water": {
+        "title": "机构级代币化",
+        "supdescription": "不是试验，而是具有法律保障的资产：",
+        "items": [
+          "经审计的现金流",
+          "抵押品验证",
+          "托管框架",
+          "合规内嵌于协议"
+        ],
+        "lastOne": "RWA 不是产品，",
+        "lastTwo": "而是下一代资产负债表。"
+      },
+      "fintechii": {
+        "title": "以设计实现经济普惠",
+        "supdescription": "巴士拉的一名学生可以部分拥有：",
+        "items": [
+          "纳杰夫的一座太阳能电站",
+          "迪拜的一座数据中心",
+          "利雅得的一座工业仓库",
+          "科威特的一支石油物流车队"
+        ],
+        "lastOne": "流动性成为一项人权。"
+      }
+    }
+  },
+  "Banking": {
+    "ourServicesOil": "数字银行与支付",
+    "titeleServicesOil": "为机器速度而设计的银行。",
+    "features": {
+      "nitrogen": {
+        "title": "AI 原生银行",
+        "supdescription": "人工智能世纪的银行以智能取代纸质流程和传统核心系统：",
+        "items": [
+          "生物识别身份",
+          "智能体合规",
+          "认知风险建模",
+          "持续欺诈检测",
+          "一体化司库智能",
+          "自愈式运营"
+        ]
+      },
+      "pipeline": {
+        "title": "支付架构",
+        "supdescription": "我们绕过：",
+        "items": [
+          "代理行网络",
+          "批量结算",
+          "国家支付孤岛",
+          "跨境",
+          "多币种",
+          "多资产"
+        ],
+        "lastOne": "支付成为一条消息，而非一次转账。"
+      },
+      "water": {
+        "title": "身份即金融护照",
+        "supdescription": "我们构建：",
+        "items": [
+          "数字身份",
+          "人脸 + 声纹生物识别",
+          "行为特征",
+          "保护隐私的 KYC",
+          "收益最大化",
+          "关键设备异常检测"
+        ],
+        "lastOne": "个人成为一个加密身份，",
+        "lastTwo": "而非一张表格。"
+      },
+      "digitale": {
+        "title": "金融自主",
+        "supdescription": "Genesis 银行平台能够：",
+        "items": [
+          "自动解决争议",
+          "即时核对账目",
+          "主动识别欺诈",
+          "实时报告合规情况"
+        ],
+        "lastOne": "人工干预成为例外，",
+        "lastTwo": "而非常态。"
+      }
+    }
+  },
+  "FintechDoctorin": {
+    "ourServicesOil": "执行准则",
+    "titeleServicesOil": "代码即法律，流动性即物理。",
+    "titelMain": "Genesis 金融科技基于三条公理：",
+    "axioms": [
+      {
+        "title": "价值应以光速流动",
+        "text": "缓慢的资金就是死钱，每一次延迟都是一种税。"
+      },
+      {
+        "title": "市场应持续运行",
+        "text": "没有收盘钟声，没有结算窗口，没有地域偏向。"
+      },
+      {
+        "title": "基础设施应是公共产品",
+        "text": "金融通道应如电力一般，无形而公正。"
+      }
+    ],
+    "result_title": "成果",
+    "result_subtitle": "全新的货币几何。",
+    "result1": [
+      "没有国界的货币",
+      "没有摩擦的银行",
+      "具有即时流动性的资产",
+      "永不休市的市场",
+      "如发消息般的支付",
+      "如信息般流动的资本"
+    ],
+    "result2": [
+      "人工智能经济",
+      "合成资产类别",
+      "自主供应链",
+      "城市级数字孪生",
+      "星际结算系统",
+      "太空工业化"
+    ],
+    "footer": "今天的金融世界是历史遗产，明天的金融世界是鲜活的网络。"
+  },
+  "HeroGover": {
+    "subheading": "Genesis 政务",
+    "heading": "国家智能的架构",
+    "paragraph": "Genesis 政务将国家意志转化为可执行的系统：国民身份化为密码学，税收化为自动化，医疗化为预测，公共财政化为实时仪表盘，主权以代码而非文书来表达。定义一个国家的不是边界，而是治理它的系统。",
+    "button": "了解更多"
+  },
+  "Gover": {
+    "ourServicesOil": "国家操作系统",
+    "titeleServicesOil": "政策化为代码，每个部委都是一个软件模块",
+    "features": {
+      "nitrogen": {
+        "title": "国家数字操作系统",
+        "supdescription": "Genesis 打造国家操作系统，这一主权数字平台涵盖：",
+        "items": [
+          "身份、税收、福利、许可",
+          "医疗、公共安全、司法",
+          "贸易、移民、选举"
+        ],
+        "lastOne": "这不是电子政务，",
+        "lastTwo": "而是由机器执行的治理。"
+      },
+      "pipeline": {
+        "title": "主权身份",
+        "supdescription": "生物识别身份的特性，以及公民身份的新形态：",
+        "items": [
+          "不可伪造",
+          "不可复制",
+          "不可破坏",
+          "加密护照",
+          "可验证凭证",
+          "通用访问密钥"
+        ],
+        "lastOne": "身份识别不再是一份文件，而是一种证明。"
+      },
+      "water": {
+        "title": "国家核心图谱",
+        "supdescription": "我们将国家建模为一张实时图谱：",
+        "items": [
+          "公民",
+          "资产",
+          "企业",
+          "权利与义务",
+          "交易与权限"
+        ],
+        "lastOne": "政策作用于图谱，而非档案。"
+      },
+      "fintechi": {
+        "title": "合规内建于设计",
+        "supdescription": "以下事务全部成为自动流程，由代码执行，而非取决于中间层级的裁量：",
+        "items": [
+          "税收",
+          "福利",
+          "许可",
+          "移民"
+        ],
+        "lastOne": "腐败不是被“减少”，",
+        "lastTwo": "而是从设计上被消除。"
+      }
+    }
+  },
+  "GovSector": {
+    "ourServicesOil": "公共部门智能",
+    "titeleServicesOil": "能够规模化思考的国家",
+    "features": {
+      "nitrogen": {
+        "title": "实时国家智能",
+        "supdescription": "Genesis 构建智能平台，让领导者实时洞察全国：",
+        "items": [
+          "人群健康智能",
+          "经济脉搏与消费模式",
+          "供应链压力信号",
+          "能源需求预测",
+          "农业产量预测",
+          "灾害应对风险模型",
+          "边境与移民分析",
+          "犯罪模式与威胁面"
+        ],
+        "lastOne": "这不是报告，",
+        "lastTwo": "这是国家认知。"
+      },
+      "pipeline": {
+        "title": "国家指挥平台",
+        "supdescription": "每个主要领域都成为实时环境：",
+        "items": [
+          "医院即传感网络",
+          "学校即数据生态",
+          "电网即数字孪生",
+          "部委即自主智能体"
+        ],
+        "lastOne": "国家成为能够响应的有机体。"
+      },
+      "water": {
+        "title": "国家数字孪生",
+        "supdescription": "我们在软件中重构国家，并可模拟：",
+        "items": [
+          "经济政策",
+          "基础设施投资",
+          "疫情暴发",
+          "自然灾害",
+          "人口迁移",
+          "税收情景"
+        ],
+        "lastOne": "治理由此具备预测能力。"
+      }
+    }
+  },
+  "Secure": {
+    "ourServicesOil": "关键基础设施与主权安全",
+    "titeleServicesOil": "以数字防御为国家战略",
+    "features": {
+      "nitrogen": {
+        "title": "守护主权核心",
+        "supdescription": "Genesis 政务守护：",
+        "items": [
+          "选举",
+          "法院",
+          "公共财政",
+          "军事后勤",
+          "能源电网",
+          "通信塔",
+          "贸易走廊",
+          "移民通道"
+        ],
+        "lastOne": "国家的强大，取决于其系统的坚不可破。"
+      },
+      "pipeline": {
+        "title": "国家网络指挥",
+        "supdescription": "我们建设国家网络防御中心：",
+        "items": [
+          "威胁情报",
+          "事件响应",
+          "关键基础设施防护",
+          "对抗模拟",
+          "部委零信任架构",
+          "计算层加密"
+        ],
+        "lastOne": "这不是日常网络安全维护，",
+        "lastTwo": "而是网络威慑。"
+      },
+      "water": {
+        "title": "国防级基础设施",
+        "supdescription": "我们的准则：",
+        "items": [
+          "无外部根权限",
+          "无供应商主权",
+          "无境外信任锚",
+          "无黑箱平台",
+          "源代码完全可验证的系统",
+          "以密码学强制执行的权限"
+        ],
+        "lastOne": "国家必须拥有自己的大脑。"
+      }
+    }
+  },
+  "GoverDoctorin": {
+    "ourServicesOil": "执行准则",
+    "titeleServicesOil": "我们不是改造政府，而是重建政府。",
+    "axioms": [
+      {
+        "title": "机构记忆化为数据",
+        "text": "知识永续长存——超越历届政府。"
+      },
+      {
+        "title": "监管化为逻辑",
+        "text": "政策一次定义——执行千百万次。"
+      },
+      {
+        "title": "信任基于数学，而非人情",
+        "text": "共识基于密码学，而非政治。"
+      },
+      {
+        "title": "政府即平台",
+        "text": "公民接入国家，如同设备接入电源。"
+      }
+    ],
+    "result_title": "成果",
+    "result_subtitle": "机器速度的主权。",
+    "result1": [
+      "凝聚全国的身份系统",
+      "自动征收的税务",
+      "即时送达应得者的福利",
+      "重预防而非被动应对的医疗体系",
+      "共用一条主干运行的部委",
+      "可证明且安全的选举"
+    ],
+    "result2": [
+      "能够绕开危机的供应链",
+      "实时执行正义的法院",
+      "以算法精度运转的物流",
+      "依据预测供给粮食的农业",
+      "平衡需求的能源基础设施",
+      "获得全球信任的移民体系"
+    ],
+    "footer": "国家能够知晓、执行并证明：这是鲜活的系统，而非数字政府。"
+  },
+  "HeroMedicl": {
+    "subheading": "Genesis 医疗",
+    "heading": "我们构筑医学，而不只是医院",
+    "paragraph": "Genesis 医疗构建计算化的医疗基础设施：诊断具有预测性，治疗路径由机器智能优化，疾病在显现之前即被建模，国家医疗体系如同连续运转的神经网络。",
+    "button": "了解更多"
+  },
+  "Medical": {
+    "ourServicesOil": "计算化健康系统",
+    "titeleServicesOil": "医疗不应等到人体出现问题才行动",
+    "features": {
+      "nitrogen": {
+        "title": "人群健康智能平台",
+        "supdescription": "Genesis 构建国家医疗智能引擎，对人群健康进行实时建模：",
+        "items": [
+          "从模式偏差中早期发现",
+          "患者与人群层面的风险评分",
+          "地理尺度的疾病预测",
+          "AI 驱动的临床决策支持",
+          "治疗路径优化",
+          "药物反应模拟",
+          "慢性病进展预测"
+        ],
+        "lastOne": "医学成为持续的计算，",
+        "lastTwo": "而非一连串的紧急情况。"
+      },
+      "pipeline": {
+        "title": "健康图谱",
+        "supdescription": "我们将国家设计为一张医学知识图谱：",
+        "items": [
+          "基因组标志物",
+          "生活方式变量",
+          "环境暴露",
+          "临床病史",
+          "生物特征数据流",
+          "治疗结果",
+          "药物相互作用",
+          "社会经济决定因素"
+        ],
+        "lastOne": "每位公民都不是一份档案，",
+        "lastTwo": "而是鲜活的数据结构。"
+      },
+      "water": {
+        "title": "风险引擎",
+        "supdescription": "我们计算：",
+        "items": [
+          "实时心脏风险",
+          "基于影像模式的肿瘤概率",
+          "糖尿病并发症概率",
+          "传染病的人群传播",
+          "心理健康恶化指标"
+        ],
+        "lastOne": "预测成为一种医疗工具。"
+      }
+    }
+  },
+  "Clinic": {
+    "ourServicesOil": "机器增强的临床医疗",
+    "titeleServicesOil": "临床医生不是被取代，而是能力倍增。",
+    "features": {
+      "nitrogen": {
+        "title": "自主医疗智能",
+        "supdescription": "Genesis 打造自主医疗助手，能够：",
+        "items": [
+          "阅读并解读影像",
+          "生成鉴别诊断",
+          "推荐治疗方案",
+          "识别早期预警信号",
+          "总结临床病史",
+          "起草完整病历文件",
+          "提醒医生注意异常"
+        ],
+        "lastOne": "它们不是聊天机器人，",
+        "lastTwo": "而是临床认知系统。"
+      },
+      "pipeline": {
+        "title": "医院智能体系",
+        "supdescription": "我们将医院重构为会思考的环境：",
+        "items": [
+          "具备记忆的智能体电子病历",
+          "智能分诊",
+          "重症监护预测性监测",
+          "手术室排程优化",
+          "脓毒症与休克预测",
+          "AR 辅助手术规划",
+          "术后风险自动评分"
+        ],
+        "lastOne": "每个房间、设备、记录和传感器",
+        "lastTwo": "都成为医疗神经网络中的节点。"
+      },
+      "water": {
+        "title": "环境化诊断",
+        "supdescription": "诊断从医院走进公民的日常生活：",
+        "items": [
+          "持续心脏遥测",
+          "以预测代替测量的血糖管理",
+          "神经系统早期检测",
+          "呼吸与睡眠分析",
+          "边缘侧 AI 影像"
+        ],
+        "lastOne": "人体成为无线传感器阵列。"
+      }
+    }
+  },
+  "Biotech": {
+    "ourServicesOil": "生物计算研究",
+    "titeleServicesOil": "算法驱动的药物发现（CBA Lab——生物科技部门）",
+    "features": {
+      "nitrogen": {
+        "title": "规模化计算生物学",
+        "supdescription": "CBA Lab 将分子科学转化为可扩展的数字管线：",
+        "items": [
+          "AI 驱动的蛋白质折叠",
+          "分子动力学模拟",
+          "基于结构的药物设计",
+          "靶点发现引擎",
+          "合成生物学建模",
+          "基因组解读",
+          "数字化临床试验",
+          "真实世界证据循环"
+        ],
+        "lastOne": "创新不再受限于实验室产能，",
+        "lastTwo": "而是由算力加速。"
+      },
+      "pipeline": {
+        "title": "计算机模拟试验",
+        "supdescription": "我们以模拟方式开展临床试验，从而降低：",
+        "items": [
+          "发现所需时间",
+          "失败率",
+          "研究成本",
+          "风险暴露"
+        ],
+        "lastOne": "人体试验成为验证，",
+        "lastTwo": "而非探索。"
+      },
+      "water": {
+        "title": "基因组计算",
+        "supdescription": "我们将基因组视为数据集：",
+        "items": [
+          "罕见病检测",
+          "个性化肿瘤治疗",
+          "药物基因组学",
+          "遗传风险建模",
+          "人群基因组计划"
+        ],
+        "lastOne": "医学从平均水平走向个体精准。"
+      }
+    }
+  },
+  "MedicalDoctorin": {
+    "ourServicesOil": "执行准则",
+    "titeleServicesOil": "我们不治疗疾病，我们预防疾病。",
+    "axioms": [
+      {
+        "title": "预防 > 干预",
+        "text": "最好的病床，是从未被使用的那一张。"
+      },
+      {
+        "title": "计算 > 意见",
+        "text": "医疗决策必须一致、可重复、可证明。"
+      },
+      {
+        "title": "模式 > 事件",
+        "text": "早期模式比晚期症状更重要。"
+      },
+      {
+        "title": "群体 > 个体",
+        "text": "我们治理的是系统，而非个例。"
+      },
+      {
+        "title": "连续 > 单次",
+        "text": "健康是持续的数据流，而非一次就诊。"
+      }
+    ],
+    "result_title": "成果",
+    "result_subtitle": "自我修复的医疗体系。",
+    "result1": [
+      "能够预测急症的医院",
+      "洞察人类所忽略模式的诊断",
+      "依据基因定制的肿瘤治疗",
+      "每小时更新的全国疾病地图",
+      "由 AI 加速的药物研究",
+      "自动管理的慢性病",
+      "每家诊所都有虚拟专家",
+      "面向每位公民的持续监测",
+      "具备记忆的医疗系统"
+    ],
+    "result2": [
+      "主动",
+      "个性化",
+      "可预测",
+      "理性",
+      "可扩展"
+    ],
+    "footer": "这不是数字医疗，而是生命的计算化。"
+  },
+  "HeroInfra": {
+    "subheading": "Genesis 基础设施",
+    "heading": "我们在城市尺度上实现智能的工业化",
+    "paragraph": "Genesis 基础设施将物理世界重构为计算结构，让城市、电网、网络与交通系统如同鲜活的神经网络，能够感知、预测与适应。基础设施是文明的硬件，包括水、电力、交通、通信与住房，但如今它们仍是彼此割裂的系统，各有其数据、规则、延迟与故障。",
+    "button": "了解更多"
+  },
+  "Infrasturcture": {
+    "ourServicesOil": "城市操作系统",
+    "titeleServicesOil": "城市不是建筑，而是人、能源、数据、水、废弃物与物流的流动。",
+    "features": {
+      "nitrogen": {
+        "title": "统筹城市，驱动城市智能",
+        "supdescription": "Genesis 打造城市操作系统——一个实时编排层，覆盖：",
+        "items": [
+          "公用事业",
+          "交通出行",
+          "应急服务",
+          "住房",
+          "环境系统",
+          "公共安全",
+          "商业"
+        ],
+        "lastOne": "一切都成为状态机。"
+      },
+      "pipeline": {
+        "title": "城市智能网络",
+        "supdescription": "传感网络的演变与城市的运行基础：",
+        "items": [
+          "持续监测",
+          "预测引擎",
+          "优化循环",
+          "交通流算法",
+          "空气质量预测",
+          "灾害建模",
+          "公用事业需求预测",
+          "AI 驱动的规划分区合规",
+          "实时事件响应",
+          "机器优化的公共交通"
+        ],
+        "lastOne": "城市在压力出现之前便已预见。"
+      },
+      "water": {
+        "title": "文明的数字孪生",
+        "supdescription": "我们在软件中构建城市：",
+        "items": [
+          "每一栋建筑、每一条水管",
+          "每一条道路、每一块公用事业计量表",
+          "模拟升级改造",
+          "测试灾害情景",
+          "预测基础设施故障",
+          "规划城市扩张"
+        ],
+        "lastOne": "城市规划成为机器实验。"
+      }
+    }
+  },
+  "InfraTelecom": {
+    "ourServicesOil": "电信即认知网络",
+    "titeleServicesOil": "连接是国家的神经系统",
+    "features": {
+      "nitrogen": {
+        "title": "Genesis 构建认知电信网络",
+        "supdescription": "Genesis 建设认知电信基础设施：",
+        "items": [
+          "智能体网络管理",
+          "自主网络切片",
+          "预测性拥塞控制",
+          "数据包层网络防御",
+          "实时基站优化",
+          "AI 驱动的频谱分配"
+        ],
+        "lastOne": "网络不再被动，",
+        "lastTwo": "它们会思考。"
+      },
+      "pipeline": {
+        "title": "5G 即计算基座",
+        "supdescription": "我们将电信视为：",
+        "items": [
+          "边缘计算网络",
+          "设备的实时操作系统",
+          "移动出行的身份层",
+          "自主机器的安全层",
+          "能源系统的指挥层"
+        ],
+        "lastOne": "从手机到工厂，",
+        "lastTwo": "一切都运行在智能网络之上。"
+      },
+      "water": {
+        "title": "OSS/BSS → 自主系统",
+        "supdescription": "传统运营的弊端，以及 Genesis 的替代方案：",
+        "items": [
+          "过于缓慢、依赖人工、被动应对",
+          "实时编排",
+          "闭环事件处置",
+          "智能计费",
+          "预见性维护",
+          "网络边缘欺诈检测"
+        ],
+        "lastOne": "电信成为自主基础设施，",
+        "lastTwo": "而非服务提供商。"
+      }
+    }
+  },
+  "InfroUtilitis": {
+    "ourServicesOil": "电网智能与公用事业",
+    "titeleServicesOil": "人类文明就是电力加物流。",
+    "features": {
+      "nitrogen": {
+        "title": "Genesis 构建智能城市基础设施",
+        "supdescription": "Genesis 重构：",
+        "items": [
+          "电网",
+          "供水系统",
+          "卫生排污网络",
+          "废弃物管理",
+          "照明设施"
+        ],
+        "lastOne": "使其成为自我调节的系统，",
+        "lastTwo": "并由算力加速。"
+      },
+      "pipeline": {
+        "title": "电网自主化",
+        "supdescription": "电力分配转变为：",
+        "items": [
+          "需求预测",
+          "供应优化",
+          "停电检测与隔离",
+          "自愈式基础设施",
+          "动态负载均衡",
+          "可再生能源并网建模",
+          "排放优化"
+        ],
+        "lastOne": "电网自行维持运转。"
+      },
+      "water": {
+        "title": "水务与卫生智能",
+        "supdescription": "水的流向，以及我们的建设内容：",
+        "items": [
+          "流向预测所指的需求之处",
+          "而非政治指派之处",
+          "泄漏预测与流量优化",
+          "用水分析",
+          "干旱应对建模",
+          "化学品用量优化",
+          "自主处理系统"
+        ],
+        "lastOne": "水由数学管理，",
+        "lastTwo": "而非受短缺恐慌左右。"
+      }
+    }
+  },
+  "InfraDoctorin": {
+    "ourServicesOil": "执行准则",
+    "titeleServicesOil": "我们不建智慧城市，我们建设智能国家。",
+    "axioms": [
+      {
+        "title": "城市是一台计算机",
+        "text": "建筑、道路、电网 = 硬件；政策、规划分区、物流 = 软件；公民 = 用户。"
+      },
+      {
+        "title": "基础设施是认知有机体",
+        "text": "城市无需被控制，它会自我调节。"
+      },
+      {
+        "title": "传感器 → 信号 → 执行",
+        "text": "没有行动的数据只是噪声。"
+      },
+      {
+        "title": "先优化，后创新",
+        "text": "进步的一半在于消除低效。"
+      },
+      {
+        "title": "预测 > 应对",
+        "text": "城市必须预防，而非事后响应。"
+      },
+      {
+        "title": "治理 = 算法执行",
+        "text": "规则只要存在，就可以计算。"
+      }
+    ],
+    "result_title": "成果",
+    "result_subtitle": "可规模化的文明。",
+    "result1": [
+      "自我修复的电网",
+      "能够推理的电信网络",
+      "依预测运行的城市",
+      "管理需求的公用事业",
+      "无摩擦的物流",
+      "无拥堵的交通",
+      "无重复的公共服务",
+      "自负盈亏的基础设施",
+      "以设计实现保护的环境系统"
+    ],
+    "result2": [
+      "浪费更少",
+      "运转更快",
+      "成本更低",
+      "更加持久",
+      "排放更少",
+      "生活更好"
+    ],
+    "footer": "文明成为一台有效运转的机器。"
+  },
+  "HeroDenees": {
+    "subheading": "Genesis 国防",
+    "heading": "我们构筑指挥一切的大脑。",
+    "paragraph": "Genesis 国防构建机器速度的指挥系统、自主安全基础设施、预测性威胁情报与数字威慑，使战争对任何对手而言都过于昂贵、过于不确定、过于缓慢。",
+    "button": "了解更多"
+  },
+  "Defense": {
+    "ourServicesOil": "指挥即机器",
+    "titeleServicesOil": "军队的速度取决于其最慢的决策。",
+    "features": {
+      "nitrogen": {
+        "title": "C4I：重新定义",
+        "supdescription": "我们构建自主 C4I 网络：",
+        "items": [
+          "指挥",
+          "控制与情报",
+          "通信与计算机",
+          "传感器为大脑提供信息",
+          "AI 选择策略",
+          "人类领导层确认意图",
+          "执行自动且同步"
+        ],
+        "lastOne": "这不是决策支持，",
+        "lastTwo": "而是决策加速。"
+      },
+      "pipeline": {
+        "title": "战场图谱",
+        "supdescription": "我们对整个战场空间进行建模：",
+        "items": [
+          "部队与后勤",
+          "地形与天气",
+          "卫星数据",
+          "电磁频谱",
+          "网络信号",
+          "平民通道"
+        ],
+        "lastOne": "战场成为实时更新的动态模型。"
+      },
+      "water": {
+        "title": "多域融合",
+        "supdescription": "陆、空、海、天、网并非彼此分割：",
+        "items": [
+          "导弹根据卫星信息作出反应",
+          "无人机应对雷达盲区",
+          "步兵借助 AI 地图导航",
+          "网络干扰改变动能打击策略"
+        ],
+        "lastOne": "战争成为多维方程。"
+      }
+    }
+  },
+  "DefensIntell": {
+    "ourServicesOil": "情报即预测",
+    "titeleServicesOil": "威胁未现，建模先行。",
+    "features": {
+      "nitrogen": {
+        "title": "情报化为实时概率",
+        "supdescription": "Genesis 国防推动情报从收集走向预测：",
+        "items": [
+          "AI 处理的信号情报",
+          "敌对行动模式检测",
+          "政治局势升级预测",
+          "经济压力指标",
+          "卫星异常检测",
+          "对手武器系统战备状态",
+          "社会情绪建模",
+          "网络入侵概率图谱"
+        ],
+        "lastOne": "情报不再是报告，",
+        "lastTwo": "而是实时概率。"
+      },
+      "pipeline": {
+        "title": "持续监视",
+        "supdescription": "系统从不休眠：",
+        "items": [
+          "无人机生成连续数据流",
+          "卫星绘制热特征图",
+          "AIS/ADS-B 追踪全球交通动态",
+          "社交网络揭示动荡迹象",
+          "全球航运模式显示封锁风险",
+          "媒体反映意图"
+        ],
+        "lastOne": "每个信号都汇入国家图谱，",
+        "lastTwo": "而非归入文件夹。"
+      },
+      "water": {
+        "title": "红队模拟",
+        "supdescription": "我们持续模拟敌方：",
+        "items": [
+          "其后勤",
+          "其联盟",
+          "其作战准则",
+          "其士气",
+          "其经济"
+        ],
+        "lastOne": "战略在冲突开始之前便已演进。"
+      }
+    }
+  },
+  "DefenseCyber": {
+    "ourServicesOil": "网络威慑",
+    "titeleServicesOil": "以不可攻破实现防御",
+    "features": {
+      "nitrogen": {
+        "title": "现代战争始于网络。",
+        "supdescription": "Genesis 国防建设主权网络指挥中心，使入侵变得：",
+        "items": [
+          "代价高昂",
+          "缓慢",
+          "充满风险",
+          "可被追溯",
+          "毫无意义"
+        ],
+        "lastOne": "网络安全不是防火墙，",
+        "lastTwo": "而是以架构实现威慑。"
+      },
+      "pipeline": {
+        "title": "零信任国家网络",
+        "supdescription": "身份每一毫秒都在验证。",
+        "items": [
+          "AI 驱动的异常检测",
+          "加密计算",
+          "硬件信任根",
+          "行为特征",
+          "分布式身份",
+          "自主隔离"
+        ],
+        "lastOne": "入侵只会是局部事件，",
+        "lastTwo": "而不会引发连锁反应。"
+      },
+      "water": {
+        "title": "关键基础设施护盾",
+        "supdescription": "我们守护：",
+        "items": [
+          "能源电网",
+          "电信",
+          "医院",
+          "空中交通管制",
+          "港口与铁路",
+          "银行基础设施",
+          "政务云"
+        ],
+        "lastOne": "攻击国家，等于攻击数学。"
+      }
+    }
+  },
+  "DefenseDoctorin": {
+    "ourServicesOil": "执行准则",
+    "titeleServicesOil": "我们不打仗，我们让战争无法取胜。",
+    "axioms": [
+      {
+        "title": "速度即力量",
+        "text": "先作决策者，不发一弹即可取胜。"
+      },
+      {
+        "title": "预测即防御",
+        "text": "最好的战争，是经过推演却从未打响的战争。"
+      },
+      {
+        "title": "知识制胜",
+        "text": "没有情报，武器便无意义。"
+      },
+      {
+        "title": "复杂性即武器",
+        "text": "先进到无法被攻击的系统，就是安全的系统。"
+      },
+      {
+        "title": "人 + 机器",
+        "text": "未来的战士是被增强，而非被取代。"
+      },
+      {
+        "title": "国防即基础设施",
+        "text": "战争比拼的是后勤，而非英雄主义。"
+      }
+    ],
+    "result_title": "成果",
+    "result_subtitle": "信息速度的主权。",
+    "result1": [
+      "不会被突袭的国家",
+      "如神经网络般行动的军队",
+      "无法攻破的网络基础设施",
+      "如计算机般运作的指挥体系",
+      "持续保障、从不失灵的后勤",
+      "作为平台运行的武器系统",
+      "预见多年之后的情报",
+      "编码于机器之中的作战准则"
+    ],
+    "result2": [
+      "快得无从发起",
+      "昂贵得无从尝试",
+      "不确定得无从推进"
+    ],
+    "footer": "和平的实现，靠的是技术的必然，而不仅仅是外交。"
+  },
+  "HeroIndustry": {
+    "subheading": "Genesis 工业",
+    "heading": "我们不是让工厂数字化，而是让工业可计算",
+    "paragraph": "Genesis 工业将制造、供应链与工业资产转变为自主智能系统：机器会思考，供应链能预见压力，工厂如生命体般运行。",
+    "button": "了解更多"
+  },
+  "Industry": {
+    "ourServicesOil": "工厂即计算机",
+    "titeleServicesOil": "生产即代码",
+    "features": {
+      "nitrogen": {
+        "title": "将生产转化为软件",
+        "supdescription": "Genesis 打造软件定义的工厂：",
+        "items": [
+          "以状态机对生产建模",
+          "由 AI 生成排程",
+          "机器人执行",
+          "智能体质量控制",
+          "预测性维护",
+          "实时优化",
+          "模拟每项作业、每个单元、每个班次"
+        ],
+        "lastOne": "工厂成为计算环境。"
+      },
+      "pipeline": {
+        "title": "生产数字孪生",
+        "supdescription": "每台机器、每个零件、每道工序和每位员工都成为数字实体：",
+        "items": [
+          "全流程模拟",
+          "产能优化",
+          "节拍时间预测",
+          "瓶颈识别",
+          "废品根因分析",
+          "良品率预测"
+        ],
+        "lastOne": "工厂在运行之前已先行模拟。"
+      },
+      "water": {
+        "title": "闭环制造",
+        "supdescription": "传感器 → 信号 → 算法 → 执行：",
+        "items": [
+          "无纸质流程",
+          "无滞后",
+          "无批次思维"
+        ],
+        "lastOne": "生产成为持续优化，",
+        "lastTwo": "而非按计划作业。"
+      }
+    }
+  },
+  "AutoIndustry": {
+    "ourServicesOil": "自主工业系统",
+    "titeleServicesOil": "今天的机器人只有动作，没有意图。",
+    "features": {
+      "nitrogen": {
+        "title": "会思考的机器",
+        "supdescription": "Genesis 在工业工厂中构建机器认知：",
+        "items": [
+          "CNC + AI 模拟引擎",
+          "机器人工艺规划",
+          "动态路径优化",
+          "无碰撞运动规划",
+          "多机器人协作",
+          "视觉缺陷检测",
+          "机器自校准",
+          "AI 驱动的装配逻辑"
+        ],
+        "lastOne": "机器人不再是工具，",
+        "lastTwo": "而是智能体。"
+      },
+      "pipeline": {
+        "title": "预测性维护",
+        "supdescription": "我们监测：",
+        "items": [
+          "振动特征",
+          "热模式",
+          "电气谐波",
+          "油液磨屑分析",
+          "声学特征",
+          "应力磨损模型"
+        ],
+        "lastOne": "故障在发生之前即被识别。"
+      },
+      "water": {
+        "title": "质量即智能",
+        "supdescription": "质量不再是检验，而是预测：",
+        "items": [
+          "在线计算机视觉",
+          "缺陷模式建模",
+          "实时过程控制",
+          "遗传算法优化"
+        ],
+        "lastOne": "不良品绝不离开机器。"
+      }
+    }
+  },
+  "SubchIndustry": {
+    "ourServicesOil": "供应链即神经网络",
+    "titeleServicesOil": "会思考的物流",
+    "features": {
+      "nitrogen": {
+        "title": "神经化供应链",
+        "supdescription": "今天的供应链依赖人的临场应变：",
+        "items": [
+          "意外延误",
+          "不可见的产能",
+          "未知风险",
+          "人工决策",
+          "以电子表格指挥",
+          "需求预测模型",
+          "全球风险模拟",
+          "集装箱级遥测",
+          "自主路由与自适应库存"
+        ],
+        "lastOne": "供应链实现自我优化。"
+      },
+      "pipeline": {
+        "title": "全球供应图谱",
+        "supdescription": "我们建模：",
+        "items": [
+          "港口与供应商",
+          "矿商与加工商",
+          "工厂与仓库",
+          "自主隔离",
+          "货运走廊与通关流程",
+          "自行改道，调整采购",
+          "调整库存，调整生产"
+        ],
+        "lastOne": "无需等待人工介入。"
+      },
+      "water": {
+        "title": "危机智能",
+        "supdescription": "我们预测：",
+        "items": [
+          "航运瓶颈",
+          "大宗商品冲击",
+          "关税",
+          "天气变数",
+          "冲突风险",
+          "港口拥堵"
+        ],
+        "lastOne": "供应成为战略优势，",
+        "lastTwo": "而非软肋。"
+      }
+    }
+  },
+  "IndustryDoctorin": {
+    "ourServicesOil": "执行准则",
+    "titeleServicesOil": "我们不是让工厂现代化，而是让工厂进化。",
+    "axioms": [
+      {
+        "title": "工厂即计算机",
+        "text": "将物理过程视为算法。"
+      },
+      {
+        "title": "机器会学习",
+        "text": "每个循环都让下一个更好。"
+      },
+      {
+        "title": "故障即数据",
+        "text": "系统因洞察自身弱点而更强大。"
+      },
+      {
+        "title": "供应链是图谱",
+        "text": "不是清单，也不是电子表格。"
+      },
+      {
+        "title": "先模拟，后建造",
+        "text": "在金属相接之前测试一切。"
+      },
+      {
+        "title": "人机共生",
+        "text": "人类设计，机器规模化。"
+      }
+    ],
+    "result_title": "成果",
+    "result_subtitle": "以机器速度制造的文明。",
+    "result1": [
+      "自行规划工作的工厂",
+      "自我修复工艺的机器",
+      "即时改道的供应链",
+      "模拟每项决策的工厂",
+      "会学习的生产线",
+      "会预测的物流",
+      "由模型驱动的产业政策"
+    ],
+    "result2": [
+      "产出更高",
+      "成本更低",
+      "缺陷更少",
+      "延误更少",
+      "风险更低",
+      "国家自主性更强"
+    ],
+    "footer": "这不是工业 4.0，而是智能的工业化。"
+  },
+  "HeroArgi": {
+    "subheading": "Genesis 农业",
+    "heading": "我们不是让农场现代化，而是让生态可计算。",
+    "paragraph": "Genesis 农业构建计算化的粮食系统：土地是数字模型，作物是生物模拟，灌溉依据规律而非日历进行优化，整个农业经济成为预测引擎，而非对天气的赌博。",
+    "button": "了解更多"
+  },
+  "Agriculture": {
+    "ourServicesOil": "农场即数字模型",
+    "titeleServicesOil": "土地化为数据。",
+    "features": {
+      "nitrogen": {
+        "title": "农场智能",
+        "supdescription": "Genesis 将土地转化为结构化数据，并与以下信息同步：",
+        "items": [
+          "卫星影像",
+          "无人机测绘",
+          "土壤传感网络",
+          "植物健康遥测",
+          "气象雷达",
+          "田间机器视觉"
+        ],
+        "lastOne": "每平方米都成为一个数据点。"
+      },
+      "pipeline": {
+        "title": "作物模拟",
+        "supdescription": "我们模拟植物在以下条件中的表现：",
+        "items": [
+          "不同土壤条件",
+          "养分组成",
+          "灌溉周期",
+          "气候情景",
+          "病害暴露",
+          "基因变异"
+        ],
+        "lastOne": "产量不再靠运气，",
+        "lastTwo": "而是靠预测。"
+      },
+      "water": {
+        "title": "精准灌溉",
+        "supdescription": "我们构建算法灌溉：",
+        "items": [
+          "湿度预测",
+          "蒸散模型",
+          "变量灌溉",
+          "单株灌溉逻辑",
+          "抗旱策略"
+        ],
+        "lastOne": "用水依靠数学，",
+        "lastTwo": "而非传统。"
+      }
+    }
+  },
+  "Biological": {
+    "ourServicesOil": "生物智能",
+    "titeleServicesOil": "植物即计算。",
+    "features": {
+      "nitrogen": {
+        "title": "生物可编程",
+        "supdescription": "Genesis 构建生物学的机器模型：",
+        "items": [
+          "叶片模式诊断",
+          "茎秆胁迫指标",
+          "根区供氧",
+          "氮代谢",
+          "真菌扩散预测",
+          "虫害模式检测"
+        ],
+        "lastOne": "植物成为信号，",
+        "lastTwo": "而非谜团。"
+      },
+      "pipeline": {
+        "title": "田间视觉",
+        "supdescription": "我们部署：",
+        "items": [
+          "无人机高光谱扫描",
+          "土壤微生物组测序",
+          "叶绿素异常检测",
+          "冠层密度分析",
+          "早期病害模式识别"
+        ],
+        "lastOne": "田地通过数据说话。"
+      }
+    }
+  },
+  "Predict": {
+    "ourServicesOil": "预测性农业经济",
+    "titeleServicesOil": "粮食供应即模拟。",
+    "features": {
+      "nitrogen": {
+        "title": "国家粮食智能",
+        "supdescription": "Genesis 构建国家粮食智能系统：",
+        "items": [
+          "产量预测",
+          "价格弹性建模",
+          "粮食储备模拟",
+          "气候影响经济分析",
+          "进出口平衡引擎",
+          "化肥需求规划",
+          "牲畜饲料优化"
+        ],
+        "lastOne": "粮食经济具备预测能力，",
+        "lastTwo": "而非被动应对。"
+      },
+      "pipeline": {
+        "title": "供应链图谱",
+        "supdescription": "我们绘制：",
+        "items": [
+          "农场与磨坊",
+          "仓储与冷链",
+          "港口与物流",
+          "在短缺之前调运粮食",
+          "智能定价",
+          "防止腐损",
+          "绕开恶劣天气",
+          "优化饲料分配",
+          "平衡国家储备"
+        ],
+        "lastOne": "粮食以网络方式进行管理。"
+      }
+    }
+  },
+  "AgriDoctorin": {
+    "ourServicesOil": "执行准则",
+    "titeleServicesOil": "我们种植的不是作物，而是确定性。",
+    "axioms": [
+      {
+        "title": "土地即数据集",
+        "text": "大地是信息，而非泥土。"
+      },
+      {
+        "title": "生物可编程",
+        "text": "病害、产量与生长，在发生之前即已建模。"
+      },
+      {
+        "title": "水即数学",
+        "text": "灌溉是最优决策，而非习惯。"
+      },
+      {
+        "title": "缺乏模拟，供应必将失效",
+        "text": "粮食系统存在于图谱之中，而非孤岛之内。"
+      },
+      {
+        "title": "气候是方程",
+        "text": "地球是系统，而非威胁。"
+      }
+    ],
+    "result_title": "成果",
+    "result_subtitle": "一个永无饥饿的世界。",
+    "result1": [
+      "能够预见天气的农场",
+      "由数字孪生优化的作物",
+      "由算法引导的灌溉",
+      "适时精准施用的肥料",
+      "在暴发前即被阻断的病害",
+      "精准饲喂的牲畜",
+      "自我平衡的供应链"
+    ],
+    "result2": [
+      "产量更高",
+      "浪费更少",
+      "土壤更健康",
+      "用水高效",
+      "经济稳定",
+      "气候韧性",
+      "粮食自主"
+    ],
+    "footer": "粮食成为科学的确定，而非生物的赌博。"
+  },
+  "HeroCommerce": {
+    "subheading": "Genesis 商贸",
+    "heading": "经济即操作系统。",
+    "paragraph": "Genesis 商贸构建统一的经济计算层：零售需求预测供给，物流路线实时为商品定价，支付即时清算，整个商业世界如同一个智能有机体。",
+    "button": "了解更多"
+  },
+  "Commerce": {
+    "ourServicesOil": "市场即计算图谱",
+    "titeleServicesOil": "供需化为信号。",
+    "features": {
+      "nitrogen": {
+        "title": "商贸智能",
+        "supdescription": "Genesis 构建市场图谱引擎，用于描绘：",
+        "items": [
+          "消费者需求",
+          "供应可得性",
+          "物流约束",
+          "库存容量",
+          "价格敏感度",
+          "竞争对手行为",
+          "宏观经济信号"
+        ],
+        "lastOne": "市场自我预测。"
+      },
+      "pipeline": {
+        "title": "实时需求建模",
+        "supdescription": "每个 SKU 都具备：",
+        "items": [
+          "预测售罄率",
+          "重新计算的价格弹性",
+          "动态补货时机",
+          "促销投资回报预测"
+        ],
+        "lastOne": "零售不再靠猜测，",
+        "lastTwo": "而是靠概率。"
+      },
+      "water": {
+        "title": "弹性定价引擎",
+        "supdescription": "价格不是静态的，而是行为函数：",
+        "items": [
+          "需求激增 → 价格分配",
+          "供应冲击 → 重新平衡",
+          "竞争对手降价 → 应对建模"
+        ],
+        "lastOne": "定价依靠数学，",
+        "lastTwo": "而非情绪。"
+      }
+    }
+  },
+  "RetailComm": {
+    "ourServicesOil": "零售即神经网络",
+    "titeleServicesOil": "会思考的门店。",
+    "features": {
+      "nitrogen": {
+        "title": "智能门店",
+        "supdescription": "Genesis 构建认知零售系统：",
+        "items": [
+          "预测性选品",
+          "自主补货",
+          "AI 驱动的商品排序",
+          "基于行为的商品陈列",
+          "布局优化",
+          "由大语言模型驱动的会员忠诚度",
+          "客户意图建模"
+        ],
+        "lastOne": "门店成为自适应有机体。"
+      },
+      "pipeline": {
+        "title": "AI 增强的购物体验",
+        "supdescription": "客户可享受：",
+        "items": [
+          "个性化商品序列",
+          "预测性推荐",
+          "无需小票的退货",
+          "无感支付",
+          "对话式购物",
+          "精选组合"
+        ],
+        "lastOne": "商业从此无摩擦。"
+      }
+    }
+  },
+  "LogisticsComm": {
+    "ourServicesOil": "物流即自主引擎",
+    "titeleServicesOil": "商业的崩溃不在货架，而在路上。",
+    "features": {
+      "nitrogen": {
+        "title": "运输即计算",
+        "supdescription": "Genesis 构建国家粮食智能系统：",
+        "items": [
+          "实时路由",
+          "集装箱利用率优化",
+          "预测性货运集并",
+          "车队自主调派",
+          "动态承运商选择",
+          "港口拥堵预测"
+        ],
+        "lastOne": "实体运输由模型掌控，",
+        "lastTwo": "而非操作人员。"
+      },
+      "pipeline": {
+        "title": "物流大脑",
+        "supdescription": "我们整合：",
+        "items": [
+          "仓储自动化",
+          "TMS",
+          "WMS",
+          "OMS",
+          "配送网络",
+          "港口智能"
+        ],
+        "lastOne": "整个物流体系就是一个大脑。"
+      }
+    }
+  },
+  "CommDoctorin": {
+    "ourServicesOil": "执行准则",
+    "titeleServicesOil": "我们不销售产品，我们销售智能。",
+    "axioms": [
+      {
+        "title": "经济是图谱",
+        "text": "每笔交易都是全球网络中的一个节点。"
+      },
+      {
+        "title": "商业即预测",
+        "text": "必须先知需求，再动供给。"
+      },
+      {
+        "title": "物流即战场",
+        "text": "货物不动，经济即亡。"
+      },
+      {
+        "title": "货币即代码",
+        "text": "结算必须即时。"
+      },
+      {
+        "title": "身份必须通用",
+        "text": "信任必须可携带。"
+      }
+    ],
+    "result_title": "成果",
+    "result_subtitle": "以机器速度交易的世界。",
+    "result1": [
+      "自动补货的门店",
+      "绕开风暴的物流",
+      "稳定市场的价格",
+      "即时清算的支付",
+      "从意图上遏制的欺诈检测",
+      "能够预测供应需求的国民经济",
+      "自我优化的全球贸易",
+      "无摩擦的税收"
+    ],
+    "result2": [
+      "商品成本更低",
+      "交付更快",
+      "浪费更少",
+      "欺诈更少",
+      "信任更高",
+      "增长更快",
+      "全球触达"
+    ],
+    "footer": "这不是电子商务，这是经济操作系统。"
+  },
+  "VisionSection": {
+    "subheading": "创始人寄语",
+    "heading": "以使命引领前行",
+    "paragraph1": "我们的首席执行官 Mahmoud Alsadoon 博士坚信，凭借当今的先进技术和近年来的重大发展，伊拉克拥有弥合现有差距、重拾地区领导地位所需的人才与资源。",
+    "paragraph2": "Endless Building 在实现这些目标的过程中发挥着核心作用，推动创新、促进可持续增长，并为各行业提供富有成效的解决方案。",
+    "paragraph3": "伊拉克丰富的历史遗产与美索不达米亚文明的传承奠定了人类文明知识的基石，这些知识塑造了过去，并继续指引未来。",
+    "ceoName": "Mahmoud Alsadoon 博士",
+    "ceoTitle": "首席执行官"
+  },
+  "TestimonialsSection": {
+    "titleone": "认识",
+    "titletwo": "我们的领导团队",
+    "slides": {
+      "one": {
+        "personName": "Mahmoud\nAlSadoon 博士",
+        "personTitle": "首席执行官",
+        "avatarSrc": "https://res.cloudinary.com/dupanjslv/image/upload/v1765692199/ceoOne_kmop44.jpg",
+        "brandName": "Mahmoud 博士",
+        "brandTagline": "首席执行官",
+        "quote": "负责战略领导，制定长期目标，通过绩效监测与风险管理指导运营，并巩固与主要利益相关方的关系。以研发项目推动创新，倡导可持续实践，并代表公司参与各类行业平台，助力公司增长与长期成功。"
+      },
+      "two": {
+        "personName": "Yasir\nAlbayati 博士",
+        "personTitle": "首席财务官",
+        "avatarSrc": "https://res.cloudinary.com/dupanjslv/image/upload/v1765692203/ceoTwo_syndbx.jpg",
+        "brandName": "Yasir 博士",
+        "brandTagline": "首席财务官",
+        "quote": "主管财务战略与规划，涵盖预算、预测和财务建模，为科学决策提供支持。通过审计协调与监管监督确保财务合规，提供透明的财务报告，分析业绩，并管理投资与融资策略，支持可持续增长。"
+      },
+      "three": {
+        "personName": "Moad\nAlSadoon 博士",
+        "personTitle": "首席法务官",
+        "avatarSrc": "https://res.cloudinary.com/dupanjslv/image/upload/v1765692200/ceoThree_m4ik7n.jpg",
+        "brandName": "Moad 博士",
+        "brandTagline": "首席法务官",
+        "quote": "主管法律合规与公司治理，制定并落实符合当地及国际法律的公司政策。负责合同谈判与审查，评估并降低法律风险，与外部律师协作处理诉讼事务，并开展法律培训，在全公司推动合规、透明与合乎道德的商业实践。"
+      },
+      "four": {
+        "personName": "Mario\nPavone",
+        "personTitle": "建筑、室内与幕墙设计总监",
+        "avatarSrc": "https://res.cloudinary.com/dupanjslv/image/upload/v1765692198/ceoFour_ermikb.jpg",
+        "brandName": "Mario",
+        "brandTagline": "建筑、室内与幕墙设计总监",
+        "quote": "引领建筑设计愿景，提供创新、合规、以客户为中心的解决方案。与工程团队密切协作，确保技术可行性与安全性，主管设计评审与质量标准，管理客户审批，并在所有项目中融入可持续设计、节能方案与环保材料。"
+      },
+      "five": {
+        "personName": "Nawaf\nAlshemmary 工程师",
+        "personTitle": "首席运营官",
+        "avatarSrc": "https://res.cloudinary.com/dupanjslv/image/upload/v1765692198/cco_hhsd67.jpg",
+        "brandName": "Nawaf 工程师",
+        "brandTagline": "首席运营官",
+        "quote": "主管运营管理，运用精益与六西格玛方法优化流程，整合技术以加强协作，并管理项目全生命周期，确保按时且具成本效益地交付。领导跨学科团队，管理资源与供应商关系，落实质量与监管标准，并借助数据分析提升绩效、推动卓越运营。"
+      }
+    }
+  },
+  "aboutinfo": {
+    "sectionTitle": "我们的公司",
+    "sectionSubtitle": "以精准与用心交付建筑解决方案",
+    "backgroundImage": "https://cdn.prod.website-files.com/683b2c2507268b0778db41c8/683eb83f646d959ffaf53e84_Features.avif",
+    "lanes": [
+      {
+        "id": "epc",
+        "label": "EPC 服务",
+        "title": "EPC 服务",
+        "description": "提供一体化 EPC 解决方案，覆盖项目全生命周期的设计、实施、质量、安全与人才培养。",
+        "image": "https://res.cloudinary.com/dupanjslv/image/upload/v1769122640/one_xqx8tj.webp",
+        "iconId": "services"
+      },
+      {
+        "id": "epcm",
+        "label": "EPCM 服务",
+        "title": "EPCM 服务",
+        "description": "一体化 EPCM 服务，助力基础设施与石油天然气项目高效、优质、合规地实施。",
+        "image": "https://res.cloudinary.com/dupanjslv/image/upload/v1769122954/two_skprc8.webp",
+        "iconId": "services"
+      },
+      {
+        "id": "facility",
+        "label": "设施管理与维护",
+        "title": "设施管理与维护",
+        "description": "我们提供高效的设施管理与维护服务，包括巡检、应急响应以及预防性和纠正性维护，确保运营安全可靠并符合 ISO 41001 标准。",
+        "image": "https://res.cloudinary.com/dupanjslv/image/upload/v1769123274/three_fjpqwr.webp",
+        "iconId": "services"
+      },
+      {
+        "id": "sector",
+        "label": "行业覆盖",
+        "title": "行业覆盖",
+        "description": "Endless Building 公司的专业能力覆盖众多行业，能够满足各行业的独特需求，包括：",
+        "image": "https://res.cloudinary.com/dupanjslv/image/upload/v1769123504/four_wsgats.webp",
+        "iconId": "services"
+      }
+    ]
+  },
+  "Partners": {
+    "meta": {
+      "title": "合作伙伴 | Endless Building",
+      "description": "携手 Endless Building，在伊拉克投资、建设与运营。我们与十二个行业的投资者、EPC 承包商、技术供应商和运营商合作。"
+    },
+    "hero": {
+      "subheading": "合作伙伴",
+      "heading1": "携手本地伙伴",
+      "heading2": "共建伊拉克",
+      "paragraph": "Endless Building 是一家总部位于伊拉克的业务发展企业。我们帮助国际企业和投资者进入市场、交付项目并保持项目持续运营。"
+    },
+    "models": {
+      "subheading": "我们的合作对象",
+      "heading": "四种合作方式",
+      "paragraph": "您带来资本、工程能力或技术，我们提供本地专家、项目管理以及对伊拉克市场的了解。",
+      "items": [
+        {
+          "id": "investors",
+          "title": "投资者",
+          "description": "我们帮助外国投资者进入伊拉克、了解当地市场，并按照所需的质量与合规标准规划项目。"
+        },
+        {
+          "id": "contractors",
+          "title": "EPC 与 EPCM 承包商",
+          "description": "我们以现场团队参与您的项目，承担设计、采购、施工与施工管理工作。"
+        },
+        {
+          "id": "technology",
+          "title": "技术供应商",
+          "description": "我们将您的技术带给所服务行业的客户，涵盖能源、基础设施、金融与医疗等领域。"
+        },
+        {
+          "id": "operators",
+          "title": "资产业主与运营商",
+          "description": "我们通过设施管理、质量保证、安全管理和员工培训，为运营中的资产提供支持。"
+        }
+      ]
+    },
+    "sectors": {
+      "subheading": "业务领域",
+      "heading": "找到您的行业",
+      "paragraph": "选择一个行业，了解我们的相关业务。"
+    },
+    "process": {
+      "subheading": "合作流程",
+      "heading": "从首次沟通到项目落地",
+      "steps": [
+        {
+          "title": "沟通",
+          "description": "请告诉我们您的公司情况、目标以及设想的项目。"
+        },
+        {
+          "title": "评估",
+          "description": "我们与您共同研究市场、需求与当地法规。"
+        },
+        {
+          "title": "约定",
+          "description": "我们在开工前明确工作范围、角色与职责。"
+        },
+        {
+          "title": "交付",
+          "description": "我们与您共同实施项目，并在投入运行后提供支持。"
+        }
+      ]
+    },
+    "companies": {
+      "subheading": "我们的合作伙伴",
+      "heading": "合作企业",
+      "visit": "访问网站"
+    }
+  },
+  "Common": {
+    "learnMore": "了解更多",
+    "letsTalk": "与我们洽谈"
+  },
+  "Meta": {
+    "title": "Endless Building | 推动各行业实现增长与卓越",
+    "description": "Endless Building 为建筑、能源、金融及其他行业提供量身定制的专业能力与技术。"
+  },
+  "SectorMenu": {
+    "heading": "服务与解决方案",
+    "intro": "十二个行业，一支团队。选择您希望建设的领域。",
+    "contact": "联系我们",
+    "language": "语言",
+    "openMenu": "打开菜单",
+    "closeMenu": "关闭菜单",
+    "items": {
+      "oil": {
+        "name": "石油天然气",
+        "description": "管道、清洗与调试"
+      },
+      "technology": {
+        "name": "科技",
+        "description": "AI 系统与研究"
+      },
+      "finance": {
+        "name": "金融",
+        "description": "市场与投资"
+      },
+      "government": {
+        "name": "政务",
+        "description": "数字公共服务"
+      },
+      "energy": {
+        "name": "能源",
+        "description": "发电、电网与储能"
+      },
+      "fintech": {
+        "name": "金融科技",
+        "description": "支付与银行"
+      },
+      "medical": {
+        "name": "医疗",
+        "description": "诊所与生物科技"
+      },
+      "infrastructure": {
+        "name": "基础设施",
+        "description": "电信、水务与公用事业"
+      },
+      "defense": {
+        "name": "国防",
+        "description": "安全与网络防御"
+      },
+      "industry": {
+        "name": "工业",
+        "description": "工厂与供应链"
+      },
+      "agricultrue": {
+        "name": "农业",
+        "description": "智慧农业与生物"
+      },
+      "commerce": {
+        "name": "商贸",
+        "description": "零售与物流"
+      }
+    }
+  }
+}

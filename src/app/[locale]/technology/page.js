@@ -1,3 +1,4 @@
+import PageMessages from "../../../components/common/PageMessages";
 
 import React from "react";
 import Hero from "../../../components/Technology/HeroSection";
@@ -7,16 +8,9 @@ import Research from "../../../components/Technology/Research";
 import Doc from "../../../components/Technology/TechDoctorin";
 
 
-export const generateStaticParams = async () => {
-  return [
-    { locale: "en" },
-    { locale: "ar" },
- 
-  ];
-};
-
-export default function AboutPage() {
+export default async function AboutPage({ params }) {
   return (
+    <PageMessages params={params} namespaces={["HeroTechnology", "Technology", "Deepsys", "Reasearch", "TechDoctorin"]}>
     <div>
 <Hero/>
 <AgencyTech/>
@@ -24,5 +18,6 @@ export default function AboutPage() {
 <Research/>
 <Doc/>
     </div>
+    </PageMessages>
   );
 }

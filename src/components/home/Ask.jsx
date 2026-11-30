@@ -2,7 +2,7 @@
 
 import { useRef, useState } from "react";
 import { motion, useInView, AnimatePresence } from "framer-motion";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 
 export default function FAQSection() {
   const t = useTranslations("FAQ");
@@ -17,9 +17,7 @@ export default function FAQSection() {
   const faqItems = t.raw("items");
 
   // Detect if the current page is Arabic
-  const isArabic =
-    typeof window !== "undefined" &&
-    window.location.pathname.startsWith("/ar");
+  const isArabic = useLocale() === "ar";
 
   // ✅ LTR: x:-50  |  RTL: y:-50
   const questionVariant = isArabic

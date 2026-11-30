@@ -32,7 +32,6 @@ const AnimatedYellowWord = ({ text }) => {
       <motion.span
         ref={ref}
         style={{ color }}
-        dir="rtl"
         className="inline-block transition-colors duration-300"
       >
         {text}

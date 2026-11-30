@@ -1,3 +1,4 @@
+import PageMessages from "../../../components/common/PageMessages";
 
 import React from "react";
 import Hero from "../../../components/FinancePage/HeroSection";
@@ -8,16 +9,9 @@ import Doctrin from "../../../components/FinancePage/Doctrin";
 
 
 
-export const generateStaticParams = async () => {
-  return [
-    { locale: "en" },
-    { locale: "ar" },
- 
-  ];
-};
-
-export default function AboutPage() {
+export default async function AboutPage({ params }) {
   return (
+    <PageMessages params={params} namespaces={["Herofinance", "Finance", "Quantam", "Markets", "Doctorin"]}>
     <div>
 <Hero/>
 <Finance/>
@@ -26,5 +20,6 @@ export default function AboutPage() {
 <Doctrin/>
 
     </div>
+    </PageMessages>
   );
 }

@@ -1,27 +1,12 @@
 import Link from "next/link";
 import { useLocale, useTranslations } from "next-intl";
 import { ArrowRightIcon } from "@heroicons/react/24/outline";
-
-// "agricultrue" is the live route's spelling.
-const SECTOR_ROUTES = [
-  "oil",
-  "technology",
-  "finance",
-  "government",
-  "energy",
-  "fintech",
-  "medical",
-  "infrastructure",
-  "defense",
-  "industry",
-  "agricultrue",
-  "commerce",
-];
+import { SECTORS } from "../../lib/sectors";
 
 export default function Sectors() {
   const t = useTranslations("Partners.sectors");
   const locale = useLocale();
-  const names = t.raw("names");
+  const menu = useTranslations("SectorMenu.items");
 
   return (
     <section className="w-full bg-bg py-20 lg:py-28">
@@ -37,13 +22,13 @@ export default function Sectors() {
         </div>
 
         <ul className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-10">
-          {SECTOR_ROUTES.map((route) => (
+          {SECTORS.map(({ route }) => (
             <li key={route} className="border-b border-white/15">
               <Link
                 href={`/${locale}/${route}`}
                 className="group flex items-center justify-between py-5 text-lg text-white transition-colors hover:text-main"
               >
-                {names[route]}
+                {menu(`${route}.name`)}
                 <ArrowRightIcon
                   className="h-5 w-5 shrink-0 transition-transform group-hover:translate-x-1 rtl:rotate-180 rtl:group-hover:-translate-x-1"
                   aria-hidden="true"

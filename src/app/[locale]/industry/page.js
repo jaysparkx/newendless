@@ -1,3 +1,4 @@
+import PageMessages from "../../../components/common/PageMessages";
 
 import React from "react";
 import Hero from "../../../components/Industry/HeroSection";
@@ -5,16 +6,9 @@ import Industry from "../../../components/Industry/Industry";
 import AutoIndustry from "../../../components/Industry/AutoIndustry";
 import SubchIndustry from "../../../components/Industry/SubchIndustry";
 import Doctrin from "../../../components/Industry/Doctrin";
-export const generateStaticParams = async () => {
-  return [
-    { locale: "en" },
-    { locale: "ar" },
- 
-  ];
-};
-
-export default function AboutPage() {
+export default async function AboutPage({ params }) {
   return (
+    <PageMessages params={params} namespaces={["HeroIndustry", "Industry", "AutoIndustry", "SubchIndustry", "IndustryDoctorin"]}>
     <div>
 <Hero/>
 <Industry/>
@@ -22,5 +16,6 @@ export default function AboutPage() {
 <SubchIndustry/>
 <Doctrin/>
     </div>
+    </PageMessages>
   );
 }

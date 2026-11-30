@@ -5,19 +5,20 @@ import { NextResponse } from "next/server";
 const intlMiddleware = createMiddleware(routing);
 const COOKIE_NAME = "NEXT_LOCALE";
 
+function localeFrom(pathname) {
+  const first = pathname.split("/")[1];
+  return routing.locales.includes(first) ? first : null;
+}
+
 function hasLocalePrefix(pathname) {
-  return pathname.startsWith("/ar") || pathname.startsWith("/en");
+  return Boolean(localeFrom(pathname));
 }
 
 export default function middleware(request) {
   const { pathname } = request.nextUrl;
 
   // Detect locale from URL
-  const localeFromPath = pathname.startsWith("/ar")
-    ? "ar"
-    : pathname.startsWith("/en")
-    ? "en"
-    : null;
+  const localeFromPath = localeFrom(pathname);
 
   // If URL already contains a locale, run next-intl and persist the choice
   if (localeFromPath) {

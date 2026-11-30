@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import BackgroundVideo from "../common/BackgroundVideo";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { useLocale } from "next-intl";
@@ -19,10 +20,7 @@ export default function CTASection() {
     <section className="relative w-full h-[40vh] sm:h-[50vh] md:h-[60vh] lg:h-[50vh] overflow-hidden">
       {/* Video Background */}
       <div className="absolute inset-0 w-full h-full">
-        <video autoPlay loop muted playsInline className="object-cover w-full h-full">
-          <source src="https://res.cloudinary.com/dupanjslv/video/upload/v1769033839/cta_rx3enr.mp4" type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
+        <BackgroundVideo src="https://res.cloudinary.com/dupanjslv/video/upload/v1769033839/cta_rx3enr.mp4" />
 
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/50"></div>
       </div>

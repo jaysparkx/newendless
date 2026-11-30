@@ -1,281 +1,243 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import Logo from "../../../public/images/Logo.svg";
-import Translation from "../../components/common/GlobeTraslation";
-import { motion, AnimatePresence } from "framer-motion";
-import {
-  Bars3Icon,
-  XMarkIcon,
-  ChevronDownIcon,
-} from "@heroicons/react/24/outline";
-import { useTranslations, useLocale } from "next-intl";
-import { usePathname } from "next/navigation";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useLocale, useTranslations } from "next-intl";
+import {
+  ArrowRightIcon,
+  Bars3Icon,
+  ChevronDownIcon,
+  XMarkIcon,
+} from "@heroicons/react/24/outline";
+import Logo from "../../../public/images/Logo.svg";
+import { SECTORS } from "../../lib/sectors";
+import LanguageSwitcher, { LanguageLinks } from "./GlobeTraslation";
 
+const trimSlash = (path) => (path.length > 1 ? path.replace(/\/$/, "") : path);
 
 export default function Navbar() {
   const t = useTranslations("Nav");
+  const menu = useTranslations("SectorMenu");
   const locale = useLocale();
-  const pathname = usePathname();
+  const pathname = trimSlash(usePathname());
 
-  const [menuOpen, setMenuOpen] = useState(false);
-  const [dropdownOpen, setDropdownOpen] = useState(false);
+  const [mobileOpen, setMobileOpen] = useState(false);
+  const [sectorsOpen, setSectorsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const headerRef = useRef(null);
 
   useEffect(() => {
-    const handleScroll = () => {
-      if (window.scrollY > 500 && window.innerWidth >= 1024) {
-        setScrolled(true);
-      } else {
-        setScrolled(false);
-      }
-    };
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
+    const onScroll = () => setScrolled(window.scrollY > 80);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // -----------------------------
-  // 🔥 dropdownLinks with URL
-  // -----------------------------
-  const dropdownLinks = [
-    { name: " Oil & Gas", href: `/${locale}/oil` },
-    { name: "Genesis Technology", href: `/${locale}/technology` },
-    { name: "Genesis Finance", href: `/${locale}/finance` },
-    { name: "Genesis Energy", href: `/${locale}/energy` },
-    { name: "Genesis Fintech", href: `/${locale}/fintech` },
-    { name: "Genesis Government", href: `/${locale}/government` },
-    { name: "Genesis Medical", href: `/${locale}/medical` },
-    { name: "Genesis Infrastructure", href: `/${locale}/infrastructure` },
-    { name: "Genesis Defense", href: `/${locale}/defense` },
-    { name: "Genesis Industry", href: `/${locale}/industry` },
-    { name: "Genesis Agricultrue", href: `/${locale}/agricultrue` },
-    { name: "Genesis Commerce", href: `/${locale}/commerce` }
-  ];
+  useEffect(() => {
+    setMobileOpen(false);
+    setSectorsOpen(false);
+  }, [pathname]);
 
-  const rows = [];
-  for (let i = 0; i < dropdownLinks.length; i += 3) {
-    rows.push(dropdownLinks.slice(i, i + 3));
-  }
+  useEffect(() => {
+    if (!sectorsOpen && !mobileOpen) return;
+    const close = () => {
+      setSectorsOpen(false);
+      setMobileOpen(false);
+    };
+    const onPointer = (e) => !headerRef.current?.contains(e.target) && close();
+    const onKey = (e) => e.key === "Escape" && close();
+    document.addEventListener("pointerdown", onPointer);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("pointerdown", onPointer);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [sectorsOpen, mobileOpen]);
 
-  const navLinks = [
-    { name: t("home"), href: `/${locale}` },
-    { name: t("services"), href: "#", dropdown: true },
-    { name: t("company"), href: `/${locale}/about` },
-    { name: t("partners"), href: `/${locale}/partners` },
-  ];
+  useEffect(() => {
+    document.body.style.overflow = mobileOpen ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [mobileOpen]);
 
-  // Active link logic
-  const isActiveLink = (href) => {
-    const currentPath =
-      pathname.endsWith("/") && pathname !== "/" ? pathname.slice(0, -1) : pathname;
-    const linkPath =
-      href.endsWith("/") && href !== "/" ? href.slice(0, -1) : href;
+  const sectorHref = (route) => `/${locale}/${route}`;
+  const onSectorPage = SECTORS.some(({ route }) => pathname === sectorHref(route));
+  const solid = scrolled || sectorsOpen || mobileOpen;
 
-    if (linkPath === `/${locale}`) return currentPath === linkPath;
-
-    return currentPath === linkPath || currentPath.startsWith(linkPath + "/");
+  const pages = {
+    home: { label: t("home"), href: `/${locale}` },
+    company: { label: t("company"), href: `/${locale}/about` },
+    partners: { label: t("partners"), href: `/${locale}/partners` },
   };
 
-  // Animation variants
-  const mobileMenuVariants = {
-    hidden: { x: "100%", opacity: 0 },
-    visible: {
-      x: 0,
-      opacity: 1,
-      transition: { duration: 0.4, ease: "easeInOut", staggerChildren: 0.1 },
-    },
-    exit: { x: "100%", opacity: 0, transition: { duration: 0.4 } },
-  };
+  const colorFor = (active) => (active ? "text-main" : "text-white hover:text-main");
 
-  const navItemVariants = {
-    hidden: { opacity: 0, y: 20 },
-    visible: { opacity: 1, y: 0, transition: { duration: 0.3 } },
-  };
-
-  const dropdownContainerVariants = {
-    hidden: { opacity: 0, y: -10 },
-    visible: { opacity: 1, y: 0, transition: { duration: 0.4 } },
-    exit: { opacity: 0, y: -10, transition: { duration: 0.25 } },
-  };
-
-  const mobileDropdownContainerVariants = {
-    hidden: { opacity: 0, height: 0 },
-    visible: {
-      opacity: 1,
-      height: "auto",
-      transition: { duration: 0.4, staggerChildren: 0.07 },
-    },
-    exit: { opacity: 0, height: 0, transition: { duration: 0.4 } },
-  };
-
-  const dropdownItemVariants = {
-    hidden: { opacity: 0, y: 10 },
-    visible: { opacity: 1, y: 0, transition: { duration: 0.35 } },
-  };
+  const pageLink = ({ label, href }, className) => (
+    <Link
+      href={href}
+      onClick={() => {
+        setMobileOpen(false);
+        setSectorsOpen(false);
+      }}
+      aria-current={pathname === href ? "page" : undefined}
+      className={`transition-colors ${colorFor(pathname === href)} ${className}`}
+    >
+      {label}
+    </Link>
+  );
 
   return (
     <header
-      className={`fixed top-0 w-full z-[1000] transition-all duration-500 ${
-        scrolled ? "bg-black/90" : "bg-transparent"
+      ref={headerRef}
+      className={`fixed top-0 z-[1000] w-full transition-colors duration-300 ${
+        solid ? "bg-[#0d0d0d]" : "bg-transparent"
       }`}
     >
-      <nav className="relative w-full flex max-w-full py-5">
-        <div className="w-full mx-auto px-4 sm:px-6 lg:px-8 xl:px-16 flex items-center justify-between text-white relative">
-          
-          {/* Logo */}
-          <Link href={`/${locale}`} className="flex-shrink-0">
-            <Image src={Logo} alt="Logo" width={160} height={60} className="w-auto" priority />
-          </Link>
+      <nav className="flex items-center justify-between px-4 py-5 sm:px-6 lg:px-8 xl:px-16">
+        <Link href={`/${locale}`} className="shrink-0">
+          <Image src={Logo} alt="Endless Building" width={160} height={60} className="w-auto" priority />
+        </Link>
 
-          {/* Desktop Navbar */}
-          <div className="hidden lg:flex items-center gap-4 text-sm">
-            {navLinks.map((link, i) => (
-              <div key={i} className="relative group">
-                {link.dropdown ? (
-                  <button
-                    onClick={() => setDropdownOpen(!dropdownOpen)}
-                    className={`flex items-center gap-2 px-5 py-2 rounded-lg transition ${
-                      isActiveLink(link.href) ? "text-main" : "text-white"
-                    }`}
-                  >
-                    {link.name}
-                    <ChevronDownIcon className="w-4 h-4 group-hover:rotate-180 transition" />
-                  </button>
-                ) : (
-                  <a
-                    href={link.href}
-                    className={`px-5 py-2 rounded-lg transition ${
-                      isActiveLink(link.href) ? "text-main" : "text-white"
-                    }`}
-                  >
-                    {link.name}
-                  </a>
-                )}
-              </div>
-            ))}
-          </div>
-
-          {/* Language switch */}
-          <div className="hidden lg:flex items-center">
-            <Translation />
-          </div>
-
-          {/* Mobile Button */}
+        <div className="hidden items-center gap-2 text-sm lg:flex xl:gap-4">
+          {pageLink(pages.home, "px-4 py-2")}
           <button
-            onClick={() => setMenuOpen(!menuOpen)}
-            className="lg:hidden text-secondary hover:text-main w-10 h-10 grid place-content-center"
+            type="button"
+            onClick={() => setSectorsOpen(!sectorsOpen)}
+            aria-expanded={sectorsOpen}
+            aria-controls="sector-menu"
+            className={`flex items-center gap-2 px-4 py-2 transition-colors ${colorFor(
+              sectorsOpen || onSectorPage
+            )}`}
           >
-            {menuOpen ? <XMarkIcon className="w-6 h-6" /> : <Bars3Icon className="w-6 h-6" />}
+            {t("services")}
+            <ChevronDownIcon
+              className={`h-4 w-4 transition-transform duration-200 ${sectorsOpen ? "rotate-180" : ""}`}
+              aria-hidden="true"
+            />
           </button>
+          {pageLink(pages.company, "px-4 py-2")}
+          {pageLink(pages.partners, "px-4 py-2")}
         </div>
 
-        {/* Desktop Dropdown */}
-        <AnimatePresence>
-          {dropdownOpen && (
-            <motion.div
-              variants={dropdownContainerVariants}
-              initial="hidden"
-              animate="visible"
-              exit="exit"
-              className="absolute top-full left-5 right-5 bg-white shadow-lg rounded-lg border border-gray-100 p-6 hidden lg:block"
-            >
-              <div className="grid gap-4">
-                {rows.map((row, rowIndex) => (
-                  <div key={rowIndex} className="grid grid-cols-3 gap-4">
-                    {row.map((link, i) => (
-                      <a
-                        key={i}
-                        href={link.href}
-                        className="p-4 hover:bg-gray-100 rounded transition text-gray-900"
-                      >
-                        {link.name}
-                      </a>
-                    ))}
-                  </div>
-                ))}
-              </div>
-            </motion.div>
-          )}
-        </AnimatePresence>
+        <div className="hidden lg:block">
+          <LanguageSwitcher onOpen={() => setSectorsOpen(false)} />
+        </div>
 
-        {/* Mobile Menu */}
-        <AnimatePresence>
-          {menuOpen && (
-            <motion.div
-              variants={mobileMenuVariants}
-              initial="hidden"
-              animate="visible"
-              exit="exit"
-              className="lg:hidden fixed top-0 right-0 w-[80vw] h-full bg-secondary z-50 pt-20 px-6 overflow-y-auto"
-            >
-              <button
-                onClick={() => setMenuOpen(false)}
-                className="absolute top-4 right-4 p-2"
-              >
-                <XMarkIcon className="w-6 h-6 text-main" />
-              </button>
-
-              {navLinks.map((link, i) => (
-                <motion.div key={i} variants={navItemVariants}>
-                  {link.dropdown ? (
-                    <div className="flex flex-col gap-2">
-                      <button
-                        onClick={() => setDropdownOpen(!dropdownOpen)}
-                        className="flex justify-between items-center text-lg  text-white"
-                      >
-                        {link.name}
-                        <ChevronDownIcon
-                          className={`w-5 h-5 transition ${
-                            dropdownOpen ? "rotate-180" : ""
-                          }`}
-                        />
-                      </button>
-
-                      <AnimatePresence>
-                        {dropdownOpen && (
-                          <motion.div
-                            variants={mobileDropdownContainerVariants}
-                            initial="hidden"
-                            animate="visible"
-                            exit="exit"
-                            className="flex flex-col gap-1 pl-4"
-                          >
-                            {dropdownLinks.map((dLink, idx) => (
-                              <motion.a
-                                key={idx}
-                                href={dLink.href}
-                                variants={dropdownItemVariants}
-                                className="text-base hover:text-main transition"
-                              >
-                                {dLink.name}
-                              </motion.a>
-                            ))}
-                          </motion.div>
-                        )}
-                      </AnimatePresence>
-                    </div>
-                  ) : (
-                    <a
-                      href={link.href}
-                      className={`text-lg hover:text-main transition ${
-                        isActiveLink(link.href) ? "text-main" : "text-white"
-                      }`}
-                    >
-                      {link.name}
-                    </a>
-                  )}
-
-                  <div className="w-full h-px bg-white/20 my-3" />
-                </motion.div>
-              ))}
-
-              <Translation />
-            </motion.div>
-          )}
-        </AnimatePresence>
+        <button
+          type="button"
+          onClick={() => setMobileOpen(!mobileOpen)}
+          aria-expanded={mobileOpen}
+          aria-label={menu(mobileOpen ? "closeMenu" : "openMenu")}
+          className="grid h-10 w-10 place-content-center text-white lg:hidden"
+        >
+          {mobileOpen ? <XMarkIcon className="h-6 w-6" /> : <Bars3Icon className="h-6 w-6" />}
+        </button>
       </nav>
+
+      {sectorsOpen && (
+        <div
+          id="sector-menu"
+          className="menu-in absolute inset-x-0 top-full hidden max-h-[calc(100vh-90px)] overflow-y-auto border-t border-white/10 bg-[#0d0d0d] shadow-2xl lg:block"
+        >
+          <div className="grid grid-cols-[minmax(0,1fr)_minmax(0,3fr)] gap-10 px-8 py-10 xl:px-16">
+            <div className="flex flex-col items-start">
+              <h2 className="text-2xl font-medium text-white">{menu("heading")}</h2>
+              <p className="mt-3 text-sm font-normal leading-relaxed text-white/60">{menu("intro")}</p>
+              <Link
+                href={`/${locale}/contact`}
+                onClick={() => setSectorsOpen(false)}
+                className="group mt-6 inline-flex items-center gap-2 text-sm font-medium text-main"
+              >
+                {menu("contact")}
+                <ArrowRightIcon
+                  className="h-4 w-4 transition-transform group-hover:translate-x-1 rtl:rotate-180 rtl:group-hover:-translate-x-1"
+                  aria-hidden="true"
+                />
+              </Link>
+            </div>
+
+            <ul className="grid grid-cols-3 gap-x-4 gap-y-1">
+              {SECTORS.map(({ route, Icon }) => {
+                const active = pathname === sectorHref(route);
+                return (
+                  <li key={route}>
+                    <Link
+                      href={sectorHref(route)}
+                      onClick={() => setSectorsOpen(false)}
+                      aria-current={active ? "page" : undefined}
+                      className="group flex items-start gap-4 rounded-xl p-3 transition-colors hover:bg-white/[0.06]"
+                    >
+                      <span
+                        className={`grid h-10 w-10 shrink-0 place-content-center rounded-[10px] transition-colors group-hover:bg-main group-hover:text-black ${
+                          active ? "bg-main text-black" : "bg-white/[0.08] text-main"
+                        }`}
+                      >
+                        <Icon className="h-5 w-5" aria-hidden="true" />
+                      </span>
+                      <span className="min-w-0">
+                        <span className="block text-[15px] font-medium text-white">
+                          {menu(`items.${route}.name`)}
+                        </span>
+                        <span className="mt-0.5 block text-[13px] font-normal leading-snug text-white/55">
+                          {menu(`items.${route}.description`)}
+                        </span>
+                      </span>
+                    </Link>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        </div>
+      )}
+
+      {mobileOpen && (
+        <div className="menu-in absolute inset-x-0 top-full h-[calc(100dvh-100%)] overflow-y-auto bg-[#0d0d0d] px-4 pb-24 sm:px-6 lg:hidden">
+          <div className="flex flex-col divide-y divide-white/10 border-y border-white/10 text-lg">
+            {pageLink(pages.home, "py-4")}
+            <div>
+              <button
+                type="button"
+                onClick={() => setSectorsOpen(!sectorsOpen)}
+                aria-expanded={sectorsOpen}
+                className={`flex w-full items-center justify-between py-4 text-start ${colorFor(onSectorPage)}`}
+              >
+                {t("services")}
+                <ChevronDownIcon
+                  className={`h-5 w-5 transition-transform ${sectorsOpen ? "rotate-180" : ""}`}
+                  aria-hidden="true"
+                />
+              </button>
+              {sectorsOpen && (
+                <ul className="grid grid-cols-1 gap-1 pb-4 xsmall:grid-cols-2">
+                  {SECTORS.map(({ route, Icon }) => (
+                    <li key={route}>
+                      <Link
+                        href={sectorHref(route)}
+                        onClick={() => setMobileOpen(false)}
+                        className={`flex items-center gap-3 py-2.5 text-base ${colorFor(
+                          pathname === sectorHref(route)
+                        )}`}
+                      >
+                        <Icon className="h-5 w-5 shrink-0 text-main" aria-hidden="true" />
+                        {menu(`items.${route}.name`)}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+            {pageLink(pages.company, "py-4")}
+            {pageLink(pages.partners, "py-4")}
+          </div>
+
+          <h2 className="mt-8 px-3 text-sm font-normal text-white/60">{menu("language")}</h2>
+          <LanguageLinks onSelect={() => setMobileOpen(false)} className="mt-2 grid grid-cols-2 gap-1" />
+        </div>
+      )}
     </header>
   );
 }

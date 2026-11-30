@@ -2,36 +2,36 @@
 
 import React, { useRef, useEffect, useState } from "react";
 import { motion } from "framer-motion";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 
 export default function TrustedSlider() {
   const t = useTranslations("Trusted");
 
   const companyLogos = [
     "/images/ccsalogo.svg",
-    "/images/kjologo.png",
-    "/images/binlogo.png",
-    "/images/alfanarlogo.png",
-    "/images/siscologo.png",
-    "/images/kentlogo.png",
+    "/images/kjologo.webp",
+    "/images/binlogo.webp",
+    "/images/alfanarlogo.webp",
+    "/images/siscologo.webp",
+    "/images/kentlogo.webp",
     "/images/cnsalogo.svg",
-    "/images/sinologo.png",
-    "/images/nesmalogo.png",
-    "/images/schem.png",
-    "/images/techlogo.svg",
-    "/images/drnyslogo.png",
+    "/images/sinologo.webp",
+    "/images/nesmalogo.webp",
+    "/images/schem.webp",
+    "/images/techlogo.webp",
+    "/images/drnyslogo.webp",
     "/images/catlogo.webp",
-    "/images/arlogo.png",
+    "/images/arlogo.webp",
     "/images/lashenlogo.svg",
-    "/images/seplogo.png",
+    "/images/seplogo.webp",
     "/images/rosenlogo.svg",
-    "/images/zomcologo.png",
+    "/images/zomcologo.webp",
     "/images/cpsalogo.svg",
     "/images/cwsalogo.svg",
-    "/images/nshlogo.png",
+    "/images/nshlogo.webp",
     "/images/reyztlogo.svg",
-    "/images/aramcologo.png",
-    "/images/zamillogo.png",
+    "/images/aramcologo.webp",
+    "/images/zamillogo.webp",
   ];
 
   const [scrollWidth, setScrollWidth] = useState(0);
@@ -43,11 +43,7 @@ export default function TrustedSlider() {
     }
   }, []);
 
-  const locale =
-    typeof window !== "undefined" && window.location.pathname.startsWith("/ar")
-      ? "ar"
-      : "en";
-  const isArabic = locale === "ar";
+  const isArabic = useLocale() === "ar";
 
   return (
     <section
@@ -69,7 +65,7 @@ export default function TrustedSlider() {
       </div>
 
       {/* Scrolling Logos */}
-      <div className="relative w-full overflow-hidden">
+      <div className="relative w-full overflow-hidden" dir="ltr">
         <motion.div
           ref={sliderRef}
           className="flex"
@@ -84,7 +80,9 @@ export default function TrustedSlider() {
               <div className="relative h-[40px] md:h-[60px] lg:h-[72px] w-[100px] md:w-[130px] lg:w-[160px]">
                 <img
                   src={logo}
-                  alt={`Company ${index + 1}`}
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
                   className="h-[40px] md:h-[60px] lg:h-[72px] w-[80px] md:w-[100px] lg:w-[120px] object-contain hover:grayscale transition-all duration-800"
                 />
               </div>

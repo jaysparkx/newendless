@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { cldImage } from "../../lib/cloudinary";
 import { useTranslations } from "next-intl";
 import { useLocale } from "next-intl";
 import Link from "next/link";
@@ -25,7 +26,7 @@ export default function SolutionsScroll() {
             >
               <div className="relative h-full rounded-lg overflow-hidden">
                 <Image
-                  src={section.img}
+                  src={cldImage(section.img, 1600)}
                   alt={section.title}
                   fill
                   unoptimized
@@ -64,7 +65,7 @@ export default function SolutionsScroll() {
           >
             <div className="relative h-full">
               <Image
-                src={section.img}
+                src={cldImage(section.img, 1600)}
                 alt={section.title}
                 fill
                 unoptimized
@@ -84,7 +85,7 @@ export default function SolutionsScroll() {
                 </p>
                 <a
                   className="font-sans inline-flex text-sm items-center justify-center bg-white text-black px-5 py-2 rounded-full font-normal hover:bg-global-blue hover:text-secondary transition-colors"
-                  href={section.href}
+                  href={`/${locale}${section.href}`}
                 >
                   {section.button}
                 </a>

@@ -2,43 +2,36 @@ import Navbar from "../../components/common/Navbar.jsx";
 import Footer from "../../components/common/Footer.jsx";
 import "../globals.css";
 import { NextIntlClientProvider } from "next-intl";
-import { setRequestLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { Inter } from "next/font/google";
 import { hasLocale } from "next-intl";
 import { notFound } from "next/navigation";
 import { routing } from "../../i18n/routing";
 import { FaWhatsapp } from "react-icons/fa";
 
-export const metadata = {
-  title: "Endless Building | Driving Growth and Excellence Across Sectors",
-  description:
-    "Endless Building delivers tailored expertise and cutting-edge technology across multiple industries — driving sustainable growth and excellence.",
-  keywords: [
-    "Endless Building",
-    "construction",
-    "technology",
-    "innovation",
-    "multi-sector solutions",
-    "engineering",
-    "infrastructure",
-     "jay spark",
-  ],
-  authors: [{ name: "Endless Building" }],
-  openGraph: {
-    title: "Endless Building | Driving Growth and Excellence Across Sectors",
-    description:
-      "Discover Endless Building — leading innovation and excellence across construction, technology, and infrastructure sectors.",
-    siteName: "Endless Building",
-    locale: "en_US",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Endless Building | Driving Growth and Excellence",
-    description:
-      "Multi-language website showcasing Endless Building’s innovation and sector expertise.",
-    creator: "@EndlessBuilding",
-  },
-};
+const inter = Inter({
+  subsets: ["latin", "cyrillic"],
+  variable: "--font-inter",
+  display: "swap",
+});
+
+export const generateStaticParams = () => routing.locales.map((locale) => ({ locale }));
+
+export async function generateMetadata({ params }) {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "Meta" });
+  const title = t("title");
+  const description = t("description");
+
+  return {
+    metadataBase: new URL("https://endlessbuilding.org"),
+    title,
+    description,
+    authors: [{ name: "Endless Building" }],
+    openGraph: { title, description, siteName: "Endless Building", locale, type: "website" },
+    twitter: { card: "summary_large_image", title, description, creator: "@EndlessBuilding" },
+  };
+}
 
 export default async function RootLayout({ children, params }) {
   const { locale } = await params;
@@ -48,14 +41,20 @@ export default async function RootLayout({ children, params }) {
   }
 
   setRequestLocale(locale);
-  const messages = (await import(`../../../messages/${locale}.json`)).default;
+  const all = (await import(`../../../messages/${locale}.json`)).default;
+  const messages = {
+    Nav: all.Nav,
+    Footer: all.Footer,
+    SectorMenu: all.SectorMenu,
+    Common: all.Common,
+  };
 
   const phoneNumber = "+96598577445"; // ← غيري الرقم هنا
   const message = "Hello! I'm interested in your services.";
   const whatsappLink = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 
   return (
-    <html lang={locale} dir={locale === "ar" ? "rtl" : "ltr"}>
+    <html lang={locale} className={inter.variable} dir={locale === "ar" ? "rtl" : "ltr"}>
       <body>
         <NextIntlClientProvider messages={messages} locale={locale}>
           <Navbar />

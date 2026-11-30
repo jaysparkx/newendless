@@ -1,3 +1,4 @@
+import PageMessages from "../../components/common/PageMessages";
 import HeroSection from "../../components/home/HeroSection.jsx";
 
 import TrustedSlider from "../../components/home/TrustedSlider.jsx";
@@ -7,12 +8,9 @@ import EmpowerSection from "../../components/home/EmpowerSection.jsx";
 import Ask from "../../components/home/Ask.jsx";
 import CTASection from "../../components/home/CTASection.jsx";
 
-export async function generateStaticParams() {
-  return [{ locale: "en" }, { locale: "ar" }];
-}
-
-export default function Home() {
+export default async function Home({ params }) {
   return (
+    <PageMessages params={params} namespaces={["Hero", "Trusted", "About", "Services", "Empower", "FAQ", "CTA"]}>
     <main>
       <HeroSection  />
 
@@ -24,5 +22,6 @@ export default function Home() {
       <Ask />
       <CTASection />
     </main>
+    </PageMessages>
   );
 }

@@ -1,3 +1,4 @@
+import PageMessages from "../../../components/common/PageMessages";
 
 import React from "react";
 import Hero from "../../../components/AboutUs/HeroSection";
@@ -10,16 +11,9 @@ import CTASection from "../../../components/home/CTASection";
 
 
 
-export const generateStaticParams = async () => {
-  return [
-    { locale: "en" },
-    { locale: "ar" },
- 
-  ];
-};
-
-export default function AboutPage() {
+export default async function AboutPage({ params }) {
   return (
+    <PageMessages params={params} namespaces={["Aboutushero", "Trusted", "VisionSection", "aboutinfo", "vision", "TestimonialsSection", "CTA"]}>
     <div>
       <Hero />
      
@@ -34,5 +28,6 @@ export default function AboutPage() {
          <CTASection />
 
     </div>
+    </PageMessages>
   );
 }

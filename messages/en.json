@@ -5,9 +5,18 @@
     "company": "Company",
     "partners": "Partners",
     "dropdownLinks": [
-      { "name": "Genesis Oil & Gas", "href": "/oil" },
-      { "name": "Genesis Technology", "href": "/technology" },
-      { "name": "Genesis Finance", "href": "/finance" },
+      {
+        "name": "Genesis Oil & Gas",
+        "href": "/oil"
+      },
+      {
+        "name": "Genesis Technology",
+        "href": "/technology"
+      },
+      {
+        "name": "Genesis Finance",
+        "href": "/finance"
+      },
       {
         "name": "Energy",
         "href": "/energy"
@@ -16,7 +25,10 @@
         "name": "Genesis Fintech",
         "href": "/fintech"
       },
-      { "name": "Genesis Government", "href": "/government" },
+      {
+        "name": "Genesis Government",
+        "href": "/government"
+      },
       {
         "name": "Genesis Medical",
         "href": "/medical"
@@ -34,7 +46,7 @@
         "href": "/industry"
       },
       {
-        "name": "Genesis Agricultrue",
+        "name": "Genesis Agriculture",
         "href": "/agricultrue"
       },
       {
@@ -59,9 +71,24 @@
     "highlight2": "Sustainable Growth",
     "button": "Learn More",
     "stats": [
-      { "to": 7, "suffix": "+", "label": "Countries & Regions", "mesger": "" },
-      { "to": 3, "suffix": "k+", "label": "Global Customers", "mesger": "" },
-      { "to": 10, "suffix": "k", "label": "Deployments", "mesger": "" },
+      {
+        "to": 7,
+        "suffix": "+",
+        "label": "Countries & Regions",
+        "mesger": ""
+      },
+      {
+        "to": 3,
+        "suffix": "k+",
+        "label": "Global Customers",
+        "mesger": ""
+      },
+      {
+        "to": 10,
+        "suffix": "k",
+        "label": "Deployments",
+        "mesger": ""
+      },
       {
         "to": 20,
         "suffix": "k ",
@@ -89,7 +116,7 @@
       {
         "title": "Healthcare",
         "text": "Empowering Healthcare with advanced solutions and technology for safer, more efficient, and patient focused care.",
-        "href": "/healthcare",
+        "href": "/medical",
         "button": "Explore More",
         "img": "https://res.cloudinary.com/dupanjslv/image/upload/v1769039862/hc_uxeowb_eiw7bq.jpg"
       },
@@ -178,15 +205,12 @@
     "servicesLink8": "Genesis Infrastructure",
     "servicesLink9": "Genesis Defense",
     "servicesLink10": "Genesis Industry",
-    "servicesLink11": "Genesis Agricultrue",
+    "servicesLink11": "Genesis Agriculture",
     "servicesLink12": "Genesis Commerce",
-
     "follow": "FOLLOW US",
-
     "bottomLink1": "Privacy Policy",
     "bottomLink2": "Terms Of Service",
     "bottomLink3": "Accessibility",
-
     "copyright": "© 2026 Endless Building. All Rights Reserved."
   },
   "Aboutushero": {
@@ -207,9 +231,24 @@
     "paragraph": "Endless Building is a global group powering growth across critical and emerging sectors. We combine engineering precision, financial intelligence, design innovation, and operational excellence to create enduring value for partners, industries, and communities.",
     "subParagrph": "Endless Building is built on three pillars:",
     "stats": [
-      { "to": 7, "suffix": "+", "label": "Countries & Regions", "mesger": "" },
-      { "to": 3, "suffix": "k+", "label": "Global Customers", "mesger": "" },
-      { "to": 10, "suffix": "k", "label": "Deployments", "mesger": "" },
+      {
+        "to": 7,
+        "suffix": "+",
+        "label": "Countries & Regions",
+        "mesger": ""
+      },
+      {
+        "to": 3,
+        "suffix": "k+",
+        "label": "Global Customers",
+        "mesger": ""
+      },
+      {
+        "to": 10,
+        "suffix": "k",
+        "label": "Deployments",
+        "mesger": ""
+      },
       {
         "to": 20,
         "suffix": "k ",
@@ -255,22 +294,18 @@
     "member1_title": "CEO Endless Building",
     "member1_image": "/images/ceoOne.jpeg",
     "member1_linkedin": "#",
-
     "member2_name": "Dr. Yasir Albayati",
     "member2_title": "CEO Genesis",
     "member2_image": "/images/ceoTwo.jpeg",
     "member2_linkedin": "#",
-
     "member3_name": "Dr. Moad ALSadoon",
     "member3_title": "CLO",
     "member3_image": "/images/ceoThree.jpeg",
     "member3_linkedin": "#",
-
     "member4_name": "Mario Pavone",
     "member4_title": "VP of Interior Design",
     "member4_image": "/images/ceoFour.jpeg",
     "member4_linkedin": "#",
-
     "member5_name": "Eng. Nawaf Alshemmary",
     "member5_title": "COO",
     "member5_image": "/images/cco.jpeg",
@@ -300,7 +335,6 @@
   "vision": {
     "why_choose_us": "Our Promise to You",
     "best_services_title": "Driven by Excellence",
-
     "features": {
       "vision": {
         "title": "Our Vision",
@@ -323,7 +357,6 @@
     "headerSmall": "Contact Us",
     "header_big_line1": "We’d Love To",
     "header_big_line2": "Hear From You",
-
     "form": {
       "first_name": "First Name*",
       "last_name": "Last Name*",
@@ -337,7 +370,6 @@
       "success": "Sent Successfully ✔",
       "send": "Sending..."
     },
-
     "sections": {
       "contact_us": {
         "title": "Contact Us",
@@ -364,7 +396,6 @@
   "OilServces": {
     "ourServicesOil": "Our",
     "titeleServicesOil": "Specialized Services",
-
     "features": {
       "nitrogen": {
         "image": "/images/nitrogen.svg",
@@ -390,14 +421,12 @@
   },
   "UsOil": {
     "heading": "Saudi Arabia’s Premier Partner in Industrial Services and Solutions",
-
     "paragraph": "We help leading operators and EPCs reduce downtime, ",
     "paragraphh": "cut commissioning time, and meet localization targets"
   },
   "OilWhyServces": {
     "ourServicesOil": "Why",
     "titeleServicesOil": "CS Arabia",
-
     "features": {
       "capacity": {
         "image": "/images/csone.png",
@@ -440,7 +469,6 @@
   "Finance": {
     "ourServicesOil": " Institutional Finance",
     "titeleServicesOil": "The Infrastructure of Capital",
-
     "features": {
       "nitrogen": {
         "title": "Mergers & Acquisitions",
@@ -486,7 +514,6 @@
   "Quantam": {
     "ourServicesOil": " QUANTUM CAPITAL",
     "titeleServicesOil": "     The Mathematics of Yield. (IX Capital — Quantitative Division)",
-
     "features": {
       "nitrogen": {
         "title": "The Alpha Engine",
@@ -531,7 +558,6 @@
   "Markets": {
     "ourServicesOil": "  Private Markets ",
     "titeleServicesOil": "The Industrialization of Capital.",
-
     "features": {
       "nitrogen": {
         "title": "Private Equity",
@@ -575,7 +601,6 @@
     "ourServicesOil": "    Execution Doctrine  ",
     "titeleServicesOil": "Mathematics Over Emotion.",
     "titelMain": " Genesis Finance operates on four execution axioms:",
-
     "axioms": [
       {
         "title": "Information Velocity",
@@ -594,10 +619,8 @@
         "text": "We favor positions that can be exited in seconds or defended for years."
       }
     ],
-
     "result_title": "THE RESULT",
     "result_subtitle": "Capital That Builds Civilizations.",
-
     "result1": [
       "Sovereign capital transformation",
       "National economic modernization",
@@ -605,7 +628,6 @@
       "The fusion of finance and infrastructure",
       "Asset ecosystems for the AI century"
     ],
-
     "result2": [
       "energy transitions",
       "digital economies",
@@ -613,7 +635,6 @@
       "human longevity",
       "orbital industries"
     ],
-
     "footer": "Finance is the engine of reality."
   },
   "HeroTechnology": {
@@ -625,7 +646,6 @@
   "Technology": {
     "ourServicesOil": " AGENCY ARCHITECTURE",
     "titeleServicesOil": "Intelligence That Acts (RYXEN — Agentic AI Division)",
-
     "features": {
       "nitrogen": {
         "title": "Autonomous Workforces",
@@ -670,7 +690,6 @@
   "Deepsys": {
     "ourServicesOil": " DEEP SYSTEMS ENGINEERINGL",
     "titeleServicesOil": "We do not code applications, We design reality machines",
-
     "features": {
       "nitrogen": {
         "title": "The Physics of Software.",
@@ -719,7 +738,6 @@
   "Reasearch": {
     "ourServicesOil": " BIO-COMPUTATIONAL RESEARCH",
     "titeleServicesOil": "The Fusion of Biology and Code (CBA Lab — BioTech Division)",
-
     "features": {
       "nitrogen": {
         "title": "In-Silico Civilization",
@@ -764,7 +782,6 @@
     "ourServicesOil": "    Execution Doctrine  ",
     "titeleServicesOil": "We Do Not Write Code. We Write Outcomes.",
     "titelMain": " At Genesis, engineering is strategic warfare against entropy, inefficiency, and bureaucratic decay.",
-
     "axioms": [
       {
         "title": "Autonomy First",
@@ -783,10 +800,8 @@
         "text": " Rules become algorithms, Compliance becomes computation."
       }
     ],
-
     "result_title": "THE RESULT",
     "result_subtitle": "Civilization That Scales.",
-
     "result1": [
       "Banks that run on autonomous agents",
       "Governments where policy is code",
@@ -797,9 +812,13 @@
       "Supply chains that negotiate automatically",
       "Defense systems that deter by design"
     ],
-
-    "result2": ["faster", "safer", "cheaper", "fairer", "smarter"],
-
+    "result2": [
+      "faster",
+      "safer",
+      "cheaper",
+      "fairer",
+      "smarter"
+    ],
     "footer": "Institutions are no longer managed, They are engineered."
   },
   "HeroEnergy": {
@@ -811,7 +830,6 @@
   "Energy": {
     "ourServicesOil": " SUBSURFACE INTELLIGENCE",
     "titeleServicesOil": "Oil fields are not maps they are mathematical objects.",
-
     "features": {
       "nitrogen": {
         "title": "Reservoirs as Digital Models.",
@@ -861,7 +879,6 @@
   "DgitalOil": {
     "ourServicesOil": " DIGITAL OILFIELD OPERATIONS",
     "titeleServicesOil": "The problem is not collection it is meaning.",
-
     "features": {
       "nitrogen": {
         "title": "The Field as a Neural System",
@@ -908,7 +925,6 @@
   "Infra": {
     "ourServicesOil": " INFRASTRUCTURE AS AN ORGANISM",
     "titeleServicesOil": "Energy flows, systems respond",
-
     "features": {
       "nitrogen": {
         "title": "Pipelines, Refineries, Grids",
@@ -972,7 +988,6 @@
   "Graph": {
     "ourServicesOil": " THE ENERGY GRAPH",
     "titeleServicesOil": "Markets, Supply Chains, and Strategy as Computation.",
-
     "features": {
       "nitrogen": {
         "title": "Energy is geopolitical math",
@@ -1025,7 +1040,6 @@
     "ourServicesOil": "    Execution Doctrine  ",
     "titeleServicesOil": "We Do Not Produce Oil. We Produce Certainty.",
     "titelMain": " The objective is not extraction it is predictable, efficient, sovereign extraction.",
-
     "axioms": [
       {
         "title": "The Reservoir Is a Simulation",
@@ -1048,10 +1062,8 @@
         "text": "   Who controls the data controls the resource."
       }
     ],
-
     "result_title": "THE RESULT",
     "result_subtitle": "A Nation With Energy That Thinks.",
-
     "result1": [
       "reservoirs that predict their own potential",
       "wells that optimize themselves",
@@ -1063,7 +1075,6 @@
       "energy strategies driven by simulation",
       "national energy data as a strategic weapon"
     ],
-
     "result2": [
       "more output",
       "less waste",
@@ -1073,7 +1084,6 @@
       "strategic independence",
       "energy grids that can survive shocks"
     ],
-
     "footer": "This is not digital oilfield, It is computational energy sovereignty."
   },
   "HeroFintech": {
@@ -1085,7 +1095,6 @@
   "Fintech": {
     "ourServicesOil": " IX PROTOCOL",
     "titeleServicesOil": "We do not build payment systems, We engineer the physics of money.",
-
     "features": {
       "nitrogen": {
         "title": "The Financial Operating System.",
@@ -1116,7 +1125,11 @@
       "water": {
         "title": "Atomic Settlement",
         "supdescription": "We eliminate the legacy delay of:",
-        "items": ["Custodians", "Clearing houses", "Correspondent banks"],
+        "items": [
+          "Custodians",
+          "Clearing houses",
+          "Correspondent banks"
+        ],
         "lastOne": "What used to settle in 2 days now settles in 2 seconds."
       },
       "fintechi": {
@@ -1137,7 +1150,6 @@
   "Edith": {
     "ourServicesOil": " EDITH",
     "titeleServicesOil": "Real World Assets. Real Time Liquidity",
-
     "features": {
       "nitrogen": {
         "title": "Assets as Digital Instruments and what We collapse the barrier between",
@@ -1155,7 +1167,12 @@
       "pipeline": {
         "title": "Fractionalized Ownership",
         "supdescription": "We break a $100M asset into 100,000 units, each:",
-        "items": ["Liquid", "Transferable", "Transparent", "Yield-generating"],
+        "items": [
+          "Liquid",
+          "Transferable",
+          "Transparent",
+          "Yield-generating"
+        ],
         "lastOne": "We create markets where none existed."
       },
       "water": {
@@ -1186,7 +1203,6 @@
   "Banking": {
     "ourServicesOil": " DIGITAL BANKING & PAYMENTS",
     "titeleServicesOil": "Banks Designed for Machine Speed.",
-
     "features": {
       "nitrogen": {
         "title": "The AI-Native Bank",
@@ -1241,12 +1257,10 @@
       }
     }
   },
-
   "FintechDoctorin": {
     "ourServicesOil": "    Execution Doctrine  ",
     "titeleServicesOil": "Code is Law, Liquidity is Physics.",
     "titelMain": " Genesis FinTech rests on three axioms:",
-
     "axioms": [
       {
         "title": "Value Should Move at Light Speed",
@@ -1261,10 +1275,8 @@
         "text": "   Financial rails should be invisible and impartial, like electricity."
       }
     ],
-
     "result_title": "THE RESULT",
     "result_subtitle": "A New Monetary Geometry.",
-
     "result1": [
       "currencies with no borders",
       "banks with no friction",
@@ -1273,7 +1285,6 @@
       "payments that feel like messages",
       "capital that flows like information"
     ],
-
     "result2": [
       "AI economies",
       "synthetic asset classes",
@@ -1282,10 +1293,8 @@
       "interplanetary settlement systems",
       "the industrialization of space"
     ],
-
     "footer": "The financial world of today is a legacy artifact, The financial world of tomorrow is a living network."
   },
-
   "HeroGover": {
     "subheading": "Genesis Government",
     "heading": "The Architecture of National Intelligencee",
@@ -1295,7 +1304,6 @@
   "Gover": {
     "ourServicesOil": " NATIONAL OPERATING SYSTEM",
     "titeleServicesOil": "Policy Becomes Code, Every ministry is a software module",
-
     "features": {
       "nitrogen": {
         "title": "The National Digital Operating System",
@@ -1336,7 +1344,12 @@
       "fintechi": {
         "title": "Compliance by Design",
         "supdescription": "All become automatic flows, enforced by code, not by the discretion of middle layers:",
-        "items": ["Taxation", "benefits", "licensing", "immigration "],
+        "items": [
+          "Taxation",
+          "benefits",
+          "licensing",
+          "immigration "
+        ],
         "lastOne": "Corruption is not “reduced.",
         "lastTwo": " It is designed out."
       }
@@ -1345,7 +1358,6 @@
   "GovSector": {
     "ourServicesOil": " PUBLIC SECTOR INTELLIGENCE",
     "titeleServicesOil": "A State That Thinks at Scale",
-
     "features": {
       "nitrogen": {
         "title": "National Intelligence in Real Time",
@@ -1392,7 +1404,6 @@
   "Secure": {
     "ourServicesOil": " CRITICAL INFRASTRUCTURE & SECURE SOVEREIGNTY",
     "titeleServicesOil": "Digital Defense as National Strategy",
-
     "features": {
       "nitrogen": {
         "title": "Securing the Sovereign Core",
@@ -1438,11 +1449,9 @@
       }
     }
   },
-
   "GoverDoctorin": {
     "ourServicesOil": "    Execution Doctrine  ",
     "titeleServicesOil": "We Do Not Transform Government. We Rebuild It.",
-
     "axioms": [
       {
         "title": "Institutional Memory Becomes Data",
@@ -1461,10 +1470,8 @@
         "text": "  Citizens plug into the state, the way devices plug into electricity."
       }
     ],
-
     "result_title": "THE RESULT",
     "result_subtitle": "Sovereignty at Machine Speed.",
-
     "result1": [
       "identity systems that unify the nation",
       "taxation that collects itself",
@@ -1473,7 +1480,6 @@
       "ministries that operate on one spine",
       "elections that are provable and secure"
     ],
-
     "result2": [
       "supply chains that route around crisis",
       "courts that execute justice in real time",
@@ -1482,7 +1488,6 @@
       "energy infrastructure that balances demand",
       "immigration that is trusted globally"
     ],
-
     "footer": "The state knows, executes, and proves a living system, not digital government."
   },
   "HeroMedicl": {
@@ -1494,7 +1499,6 @@
   "Medical": {
     "ourServicesOil": " COMPUTATIONAL HEALTH SYSTEMS",
     "titeleServicesOil": "Healthcare should not wait for the human body to fail before acting",
-
     "features": {
       "nitrogen": {
         "title": "Population Health Intelligence Platform",
@@ -1544,7 +1548,6 @@
   "Clinic": {
     "ourServicesOil": " MACHINE-AUGMENTED CLINICAL CARE",
     "titeleServicesOil": "Clinicians are not replaced they are multiplied.",
-
     "features": {
       "nitrogen": {
         "title": "Autonomous Medical Intelligence",
@@ -1593,7 +1596,6 @@
   "Biotech": {
     "ourServicesOil": " BIO-COMPUTATIONAL RESEARCH",
     "titeleServicesOil": "Drug Discovery by Algorithm (CBA Lab — BioTech Division)",
-
     "features": {
       "nitrogen": {
         "title": "Computational Biology at Scale",
@@ -1637,11 +1639,9 @@
       }
     }
   },
-
   "MedicalDoctorin": {
     "ourServicesOil": "    Execution Doctrine  ",
     "titeleServicesOil": "We Do Not Treat Disease. We Prevent It.",
-
     "axioms": [
       {
         "title": "Prevention > Intervention",
@@ -1664,10 +1664,8 @@
         "text": "  Health is a stream, not a visit."
       }
     ],
-
     "result_title": "THE RESULT",
     "result_subtitle": "A Healthcare System That Heals Itself.",
-
     "result1": [
       "hospitals that predict emergencies",
       "diagnostics that see patterns humans miss",
@@ -1679,7 +1677,6 @@
       "continuous monitoring for every citizen",
       "medical systems with memory"
     ],
-
     "result2": [
       "proactive",
       "personalized",
@@ -1687,7 +1684,6 @@
       "rational",
       "scalable"
     ],
-
     "footer": "This is not digital health, It is the computationalization of life."
   },
   "HeroInfra": {
@@ -1699,7 +1695,6 @@
   "Infrasturcture": {
     "ourServicesOil": " URBAN OPERATING SYSTEM",
     "titeleServicesOil": "A city is not buildings it is flows of people, energy, data, water, waste and logistics.",
-
     "features": {
       "nitrogen": {
         "title": "Orchestrating Cities, Powering Urban Intelligence",
@@ -1750,7 +1745,6 @@
   "InfraTelecom": {
     "ourServicesOil": " TELECOM AS A COGNITIVE NETWORK",
     "titeleServicesOil": "Connectivity as the Nation’s Nervous System",
-
     "features": {
       "nitrogen": {
         "title": "Genesis Constructs Cognitive Telecom Networks",
@@ -1798,7 +1792,6 @@
   "InfroUtilitis": {
     "ourServicesOil": " GRID INTELLIGENCE & UTILITIES",
     "titeleServicesOil": "Human civilization is electricity plus logistics.",
-
     "features": {
       "nitrogen": {
         "title": "Genesis Builds Intelligent Urban Infrastructure",
@@ -1844,11 +1837,9 @@
       }
     }
   },
-
   "InfraDoctorin": {
     "ourServicesOil": "    Execution Doctrine  ",
     "titeleServicesOil": "We Do Not Build Smart Cities. We Build Intelligent Nations.",
-
     "axioms": [
       {
         "title": "City Is a Computer",
@@ -1875,10 +1866,8 @@
         "text": "   If a rule exists, it can be computed."
       }
     ],
-
     "result_title": "THE RESULT",
     "result_subtitle": "Civilization That Scales.",
-
     "result1": [
       "grids that heal themselves",
       "telecom networks that reason",
@@ -1890,7 +1879,6 @@
       "infrastructure that pays for itself",
       "environmental systems that protect by design"
     ],
-
     "result2": [
       "wastes less",
       "moves faster",
@@ -1899,7 +1887,6 @@
       "emits less",
       "lives better"
     ],
-
     "footer": "Civilization becomes a machine that works."
   },
   "HeroDenees": {
@@ -1911,7 +1898,6 @@
   "Defense": {
     "ourServicesOil": " COMMAND AS A MACHINE",
     "titeleServicesOil": "An army moves at the speed of its slowest decision.",
-
     "features": {
       "nitrogen": {
         "title": "C4I: Reinvented",
@@ -1957,7 +1943,6 @@
   "DefensIntell": {
     "ourServicesOil": " INTELLIGENCE AS PREDICTION",
     "titeleServicesOil": "Threats Modeled Before They Exist.",
-
     "features": {
       "nitrogen": {
         "title": "Intelligence Becomes Real-Time Probability",
@@ -2006,12 +1991,17 @@
   "DefenseCyber": {
     "ourServicesOil": " CYBER DETERRENCE",
     "titeleServicesOil": "Defense Through Impossibility",
-
     "features": {
       "nitrogen": {
         "title": "Modern war begins in networks.",
         "supdescription": "Genesis Defense builds sovereign cyber command centers that make intrusion:",
-        "items": ["expensive ", "slow ", "risky ", "traceable ", "pointless "],
+        "items": [
+          "expensive ",
+          "slow ",
+          "risky ",
+          "traceable ",
+          "pointless "
+        ],
         "lastOne": "Cybersecurity is not firewalls",
         "lastTwo": "  it is deterrence by architecture."
       },
@@ -2045,11 +2035,9 @@
       }
     }
   },
-
   "DefenseDoctorin": {
     "ourServicesOil": "    Execution Doctrine  ",
     "titeleServicesOil": "We Do Not Fight Wars. We Make Them Unwinnable.",
-
     "axioms": [
       {
         "title": "Speed Is Power",
@@ -2076,10 +2064,8 @@
         "text": "  War is logistics, not heroism."
       }
     ],
-
     "result_title": "THE RESULT",
     "result_subtitle": "Sovereignty at Information Speed.",
-
     "result1": [
       "states that cannot be blindsided",
       "armies that move like neural networks",
@@ -2090,13 +2076,11 @@
       "intelligence that sees years ahead",
       "doctrine encoded into machines"
     ],
-
     "result2": [
       "too fast to start",
       "too expensive to explore",
       "too uncertain to pursue"
     ],
-
     "footer": "Peace is achieved by technical inevitability, not diplomacy alone."
   },
   "HeroIndustry": {
@@ -2108,7 +2092,6 @@
   "Industry": {
     "ourServicesOil": " THE FACTORY AS A COMPUTER",
     "titeleServicesOil": "Production as Code",
-
     "features": {
       "nitrogen": {
         "title": "Turning Production into Software",
@@ -2140,7 +2123,11 @@
       "water": {
         "title": "Closed-Loop Manufacturing",
         "supdescription": "Sensors → signals → algorithms → execution:",
-        "items": ["no paperwork", " no lag", "no batch thinking "],
+        "items": [
+          "no paperwork",
+          " no lag",
+          "no batch thinking "
+        ],
         "lastOne": "Production becomes continuous optimization",
         "lastTwo": "not scheduled work."
       }
@@ -2149,7 +2136,6 @@
   "AutoIndustry": {
     "ourServicesOil": " AUTONOMOUS INDUSTRIAL SYSTEMS",
     "titeleServicesOil": "Robots today are motion with no intent.",
-
     "features": {
       "nitrogen": {
         "title": "Machines That Think.",
@@ -2196,7 +2182,6 @@
   "SubchIndustry": {
     "ourServicesOil": "SUPPLY CHAINS AS NEURAL NETWORKS",
     "titeleServicesOil": "Logistics That Think",
-
     "features": {
       "nitrogen": {
         "title": "Neural Supply Chains",
@@ -2244,11 +2229,9 @@
       }
     }
   },
-
   "IndustryDoctorin": {
     "ourServicesOil": "    Execution Doctrine  ",
     "titeleServicesOil": "We Do Not Modernize Plants. We Evolve Them.",
-
     "axioms": [
       {
         "title": "Factories Are Computers",
@@ -2275,10 +2258,8 @@
         "text": "  Humans design. Machines scale."
       }
     ],
-
     "result_title": "THE RESULT",
     "result_subtitle": "Civilization That Manufactures at Machine Speed.",
-
     "result1": [
       "factories that plan their own work",
       "machines that heal their own processes",
@@ -2288,7 +2269,6 @@
       "logistics that predict",
       "industrial policy powered by models"
     ],
-
     "result2": [
       "higher yield",
       "lower cost",
@@ -2297,7 +2277,6 @@
       "lower risk",
       "higher national autonomy"
     ],
-
     "footer": "This is not Industry 4.0, It is the industrialization of intelligence."
   },
   "HeroArgi": {
@@ -2309,7 +2288,6 @@
   "Agriculture": {
     "ourServicesOil": " THE FARM AS A DIGITAL MODEL",
     "titeleServicesOil": "Land Becomes Data.",
-
     "features": {
       "nitrogen": {
         "title": "Farm Intelligence",
@@ -2356,7 +2334,6 @@
   "Biological": {
     "ourServicesOil": " BIOLOGICAL INTELLIGENCE",
     "titeleServicesOil": "Plants as Computation.",
-
     "features": {
       "nitrogen": {
         "title": "Biology is programmable",
@@ -2389,7 +2366,6 @@
   "Predict": {
     "ourServicesOil": "PREDICTIVE AGRICULTURE ECONOMICS",
     "titeleServicesOil": "Food Supply as a Simulation.",
-
     "features": {
       "nitrogen": {
         "title": "National Food Intelligence",
@@ -2424,11 +2400,9 @@
       }
     }
   },
-
   "AgriDoctorin": {
     "ourServicesOil": "    Execution Doctrine  ",
     "titeleServicesOil": "We Do Not Grow Crops. We Grow Certainty.",
-
     "axioms": [
       {
         "title": "Land Is a Dataset",
@@ -2451,10 +2425,8 @@
         "text": "   The planet is a system, not a threat."
       }
     ],
-
     "result_title": "THE RESULT",
     "result_subtitle": "A World That Never Goes Hungry.",
-
     "result1": [
       "farms that anticipate weather",
       "crops optimized by digital twins",
@@ -2464,7 +2436,6 @@
       "livestock fed with precision",
       "supply chains that balance themselves"
     ],
-
     "result2": [
       "higher yield",
       "lower waste",
@@ -2474,7 +2445,6 @@
       "climate resilience",
       "food independence"
     ],
-
     "footer": "Food becomes a scientific certainty, not a biological gamble."
   },
   "HeroCommerce": {
@@ -2486,7 +2456,6 @@
   "Commerce": {
     "ourServicesOil": "THE MARKET AS A COMPUTATIONAL GRAPH",
     "titeleServicesOil": "Demand and Supply Become Signals.",
-
     "features": {
       "nitrogen": {
         "title": "Commerce Intelligence",
@@ -2530,7 +2499,6 @@
   "RetailComm": {
     "ourServicesOil": " RETAIL AS A NEURAL NETWORK",
     "titeleServicesOil": "Stores That Think.",
-
     "features": {
       "nitrogen": {
         "title": "The Intelligent Store",
@@ -2564,7 +2532,6 @@
   "LogisticsComm": {
     "ourServicesOil": "LOGISTICS AS AN AUTONOMOUS ENGINE",
     "titeleServicesOil": "Commerce collapses not on shelves but on roads.",
-
     "features": {
       "nitrogen": {
         "title": "Movement As Computation.",
@@ -2595,11 +2562,9 @@
       }
     }
   },
-
   "CommDoctorin": {
     "ourServicesOil": "    Execution Doctrine  ",
     "titeleServicesOil": "We Do Not Sell Products. We Sell Intelligence.",
-
     "axioms": [
       {
         "title": "Economy Is a Graph",
@@ -2622,10 +2587,8 @@
         "text": "  Trust must be portable."
       }
     ],
-
     "result_title": "THE RESULT",
     "result_subtitle": "A World That Transacts at Machine Speed.",
-
     "result1": [
       "stores that restock automatically",
       "logistics that reroute around storms",
@@ -2636,7 +2599,6 @@
       "global trade that optimizes itself",
       "taxation without friction"
     ],
-
     "result2": [
       "lower cost of goods",
       "faster delivery",
@@ -2646,10 +2608,8 @@
       "faster growth",
       "global access"
     ],
-
     "footer": "This is not e-commerce, This is the Economic OS."
   },
-
   "VisionSection": {
     "subheading": "Message from Our Founder",
     "heading": "Leading with Purpose",
@@ -2705,7 +2665,7 @@
       }
     }
   },
- "aboutinfo": {
+  "aboutinfo": {
     "sectionTitle": "Our Company",
     "sectionSubtitle": "Building solutions delivered with precision and care",
     "backgroundImage": "https://cdn.prod.website-files.com/683b2c2507268b0778db41c8/683eb83f646d959ffaf53e84_Features.avif",
@@ -2785,21 +2745,7 @@
     "sectors": {
       "subheading": "Where we work",
       "heading": "Find your sector",
-      "paragraph": "Choose a sector to see what we do there.",
-      "names": {
-        "oil": "Oil & Gas",
-        "technology": "Technology",
-        "finance": "Finance",
-        "government": "Government",
-        "energy": "Energy",
-        "fintech": "Fintech",
-        "medical": "Medical",
-        "infrastructure": "Infrastructure",
-        "defense": "Defense",
-        "industry": "Industry",
-        "agricultrue": "Agriculture",
-        "commerce": "Commerce"
-      }
+      "paragraph": "Choose a sector to see what we do there."
     },
     "process": {
       "subheading": "How it works",
@@ -2822,6 +2768,77 @@
           "description": "We carry out the project with you and support it once it is running."
         }
       ]
+    },
+    "companies": {
+      "subheading": "Our partners",
+      "heading": "Partner companies",
+      "visit": "Visit website"
+    }
+  },
+  "Common": {
+    "learnMore": "Learn more",
+    "letsTalk": "Let's talk"
+  },
+  "Meta": {
+    "title": "Endless Building | Driving Growth and Excellence Across Sectors",
+    "description": "Endless Building delivers tailored expertise and technology across construction, energy, finance and other sectors."
+  },
+  "SectorMenu": {
+    "heading": "Services & Solutions",
+    "intro": "Twelve sectors, one team. Choose where you want to build.",
+    "contact": "Contact us",
+    "language": "Language",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "items": {
+      "oil": {
+        "name": "Oil & Gas",
+        "description": "Pipelines, cleaning and commissioning"
+      },
+      "technology": {
+        "name": "Technology",
+        "description": "AI systems and research"
+      },
+      "finance": {
+        "name": "Finance",
+        "description": "Markets and investment"
+      },
+      "government": {
+        "name": "Government",
+        "description": "Digital public services"
+      },
+      "energy": {
+        "name": "Energy",
+        "description": "Generation, grids and storage"
+      },
+      "fintech": {
+        "name": "Fintech",
+        "description": "Payments and banking"
+      },
+      "medical": {
+        "name": "Medical",
+        "description": "Clinics and biotech"
+      },
+      "infrastructure": {
+        "name": "Infrastructure",
+        "description": "Telecom, water and utilities"
+      },
+      "defense": {
+        "name": "Defense",
+        "description": "Security and cyber defense"
+      },
+      "industry": {
+        "name": "Industry",
+        "description": "Factories and supply chains"
+      },
+      "agricultrue": {
+        "name": "Agriculture",
+        "description": "Smart farming and biology"
+      },
+      "commerce": {
+        "name": "Commerce",
+        "description": "Retail and logistics"
+      }
     }
   }
 }

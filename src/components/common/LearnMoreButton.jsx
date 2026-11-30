@@ -1,12 +1,11 @@
 "use client";
 
 import React from "react";
-import { usePathname } from "next/navigation";
+import { useLocale, useTranslations } from "next-intl";
 
 const LearnMoreButton = () => {
-  const pathname = usePathname();
-  const currentLocale = pathname.split("/")[1] || "en";
-  const isArabic = currentLocale === "ar";
+  const t = useTranslations("Common");
+  const isArabic = useLocale() === "ar";
 
   return (
     <button
@@ -30,7 +29,7 @@ const LearnMoreButton = () => {
 
       {/* Text & icon */}
       <span className="relative z-10 flex items-center justify-between gap-1">
-        {isArabic ? "اعرف المزيد" : "Learn more"}
+        {t("learnMore")}
         <svg
           xmlns="http://www.w3.org/2000/svg"
           viewBox="0 0 23 22"

@@ -1,3 +1,4 @@
+import PageMessages from "../../../components/common/PageMessages";
 
 import React from "react";
 import Hero from "../../../components/Infrastructure/HeroSection";
@@ -6,16 +7,9 @@ import Telecom from "../../../components/Infrastructure/Telecom";
 import Utilities from "../../../components/Infrastructure/InfroUtilitis";
 import InfraDoctorin from "../../../components/Infrastructure/InfraDoctorin";
 
-export const generateStaticParams = async () => {
-  return [
-    { locale: "en" },
-    { locale: "ar" },
- 
-  ];
-};
-
-export default function AboutPage() {
+export default async function AboutPage({ params }) {
   return (
+    <PageMessages params={params} namespaces={["HeroInfra", "Infrasturcture", "InfraTelecom", "InfroUtilitis", "InfraDoctorin"]}>
     <div>
 <Hero/>
 <Infra/>
@@ -23,5 +17,6 @@ export default function AboutPage() {
 <Utilities/>
 <InfraDoctorin/>
     </div>
+    </PageMessages>
   );
 }

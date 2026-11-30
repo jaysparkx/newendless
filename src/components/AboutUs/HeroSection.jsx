@@ -167,7 +167,7 @@ const HeroSection = () => {
         <motion.div
           className="col-span-12"
           custom={0}
-          initial="hidden"
+          initial={false}
           animate="visible"
           variants={fadeDown}
         >
@@ -180,7 +180,7 @@ const HeroSection = () => {
         <motion.div
           className="col-span-12 md:col-span-5 lg:col-span-10 2xl:col-span-7"
           custom={1}
-          initial="hidden"
+          initial={false}
           animate="visible"
           variants={fadeDown}
         >
@@ -192,7 +192,7 @@ const HeroSection = () => {
         <motion.div
           className="col-span-12 lg:col-span-10 2xl:col-start-8 2xl:col-span-5 flex flex-col justify-evenly space-y-4 2xl:space-y-6"
           custom={2}
-          initial="hidden"
+          initial={false}
           animate="visible"
           variants={fadeDown}
         >

@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import Image from "next/image";
+import { cldImage } from "../../lib/cloudinary";
 import { useTranslations, useLocale } from "next-intl";
 
 export default function TestimonialCarousel() {
@@ -157,7 +158,7 @@ export default function TestimonialCarousel() {
                                          md:h-[260px] md:w-full"
                             >
                               <Image
-                                src={slide.avatarSrc}
+                                src={cldImage(slide.avatarSrc, 640)}
                                 alt={slide.personName.replace("\n", " ")}
                                 fill
                                 className="object-cover"
