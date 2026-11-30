@@ -27,7 +27,7 @@ export default function Footer() {
       { label: t("servicesLink8"), href: `/${locale}/infrastructure` },
        { label: t("servicesLink9"), href: `/${locale}/defense`  },
         { label: t("servicesLink10"), href: `/${locale}/industry` },
-         { label: t("servicesLink11"),  href: `/${locale}/agricultrues`},
+         { label: t("servicesLink11"),  href: `/${locale}/agricultrue`},
          { label: t("servicesLink12"),  href: `/${locale}/commerce`},
  
 ];
