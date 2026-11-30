@@ -2743,5 +2743,85 @@
         "iconId": "services"
       }
     ]
+  },
+  "Partners": {
+    "meta": {
+      "title": "Partners | Endless Building",
+      "description": "Partner with Endless Building to invest, build and operate in Iraq. We work with investors, EPC contractors, technology providers and operators across twelve sectors."
+    },
+    "hero": {
+      "subheading": "Partners",
+      "heading1": "Build in Iraq",
+      "heading2": "with a local partner",
+      "paragraph": "Endless Building is a business development firm based in Iraq. We help international companies and investors enter the market, deliver projects and keep them running."
+    },
+    "models": {
+      "subheading": "Who we work with",
+      "heading": "Four ways to partner with us",
+      "paragraph": "You bring capital, engineering or technology. We bring local experts, project management and knowledge of the Iraqi market.",
+      "items": [
+        {
+          "id": "investors",
+          "title": "Investors",
+          "description": "We help foreign investors enter Iraq, understand the local market and structure projects to the required quality and compliance standards."
+        },
+        {
+          "id": "contractors",
+          "title": "EPC and EPCM contractors",
+          "description": "We join your project on engineering, procurement, construction and construction management, with teams on the ground."
+        },
+        {
+          "id": "technology",
+          "title": "Technology providers",
+          "description": "We bring your technology to clients in the sectors we serve, from energy and infrastructure to finance and healthcare."
+        },
+        {
+          "id": "operators",
+          "title": "Asset owners and operators",
+          "description": "We support running assets with facility management, quality assurance, safety management and staff training."
+        }
+      ]
+    },
+    "sectors": {
+      "subheading": "Where we work",
+      "heading": "Find your sector",
+      "paragraph": "Choose a sector to see what we do there.",
+      "names": {
+        "oil": "Oil & Gas",
+        "technology": "Technology",
+        "finance": "Finance",
+        "government": "Government",
+        "energy": "Energy",
+        "fintech": "Fintech",
+        "medical": "Medical",
+        "infrastructure": "Infrastructure",
+        "defense": "Defense",
+        "industry": "Industry",
+        "agricultrue": "Agriculture",
+        "commerce": "Commerce"
+      }
+    },
+    "process": {
+      "subheading": "How it works",
+      "heading": "From first call to working project",
+      "steps": [
+        {
+          "title": "Talk",
+          "description": "Tell us about your company, your goals and the project you have in mind."
+        },
+        {
+          "title": "Assess",
+          "description": "We review the market, the requirements and the local rules together."
+        },
+        {
+          "title": "Agree",
+          "description": "We set out scope, roles and responsibilities before work begins."
+        },
+        {
+          "title": "Deliver",
+          "description": "We carry out the project with you and support it once it is running."
+        }
+      ]
+    }
   }
 }

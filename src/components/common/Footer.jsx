@@ -12,7 +12,7 @@ export default function Footer() {
     const discoverLinks = [
   { label: t("discoverLink1"), href: "/" },
   { label: t("discoverLink2"), href: `/${locale}/about` },
-  { label: t("discoverLink3"), href: "/" },
+  { label: t("discoverLink3"), href: `/${locale}/partners` },
   { label: t("discoverLink4"), href: `/${locale}/contact` },
 ];
 
