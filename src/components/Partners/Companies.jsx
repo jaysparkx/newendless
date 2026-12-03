@@ -9,6 +9,8 @@ const COMPANIES = [
   { name: "CompanyOS" },
   { name: "EDITH AI" },
   { name: "Horizen" },
+  { name: "CS Arabia", url: "https://csarabia.co" },
+  { name: "Faisalco" },
 ];
 
 const CARD = "flex h-40 items-center justify-between gap-4 rounded-2xl border border-black/10 p-7";

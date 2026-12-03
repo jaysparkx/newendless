@@ -390,7 +390,7 @@
   "Herooil": {
     "subheading": "Innovating the Oil & Gas Industry",
     "heading": "Energizing Industry, Shaping the Future ",
-    "paragraph": "At CS Arabia, we go beyond delivering services we provide performance, reliability, and peace of mind. With cutting edge technology, mobile solutions, and highly skilled teams, we help energy and infrastructure projects run safer, faster, and more efficiently. From nitrogen generation and leak testing to pipeline pre commissioning, water based cleaning, and advanced chemical solutions, our expertise ensures your operations are always ready for success.",
+    "paragraph": "Endless Building, together with our partner CS Arabia, delivers more than services: performance, reliability and peace of mind. With modern technology, mobile units and skilled teams, we help energy and infrastructure projects run safer, faster and more efficiently. From nitrogen generation and leak testing to pipeline pre-commissioning, water-based cleaning and chemical solutions, we keep your operations ready.",
     "button": "Learn More"
   },
   "OilServces": {
@@ -2839,6 +2839,258 @@
         "name": "Commerce",
         "description": "Retail and logistics"
       }
+    }
+  },
+  "Nitrogen": {
+    "eyebrow": "Oil & Gas · Nitrogen services",
+    "heading": "Nitrogen and industrial gas services for Iraq's oil & gas sector",
+    "intro": "Purging, pressure and leak testing, liquid nitrogen supply and high-pressure pumping, delivered by an Iraqi company with a specialised fleet ready in Basra.",
+    "partner": "In partnership with CNSA – Continuous Nitrogen Services Arabia, a CS Arabia company",
+    "about": {
+      "eyebrow": "Who we are",
+      "heading": "A registered Iraqi company with regional nitrogen expertise",
+      "text": "Endless Building is an officially registered Iraqi company based in Baghdad. Through our partnership with CNSA, a specialised nitrogen services company of the CS Arabia group, we bring proven nitrogen technology, equipment and trained crews to oil fields, gas plants, refineries and pipelines across Iraq.",
+      "points": [
+        "Local registration, presence and support in Iraq",
+        "Specialised nitrogen fleet stationed at the partner yard in Basra",
+        "Experienced crews and procedures used on major regional projects",
+        "Transparent day-rate and unit-rate pricing"
+      ]
+    },
+    "services": {
+      "eyebrow": "What we do",
+      "heading": "Nitrogen services",
+      "text": "From short shutdown jobs to long pre-commissioning campaigns, we size the right nitrogen solution for each job.",
+      "items": {
+        "purging": {
+          "title": "Nitrogen purging & inerting",
+          "text": "Removal of oxygen and hydrocarbons from vessels, piping and plants before start-up, shutdown or maintenance, verified by gas measurement."
+        },
+        "testing": {
+          "title": "Pressure & leak testing",
+          "text": "Pneumatic pressure tests and nitrogen/helium leak testing of flanges, joints and systems, with calibrated gauges and recorded results."
+        },
+        "pipeline": {
+          "title": "Pipeline pre-commissioning",
+          "text": "Drying, purging, nitrogen packing and preservation of new pipelines and flowlines, plus displacement during decommissioning."
+        },
+        "supply": {
+          "title": "Liquid nitrogen supply",
+          "text": "LN₂ delivered in ISO tanks and road tankers from our supply partner's plant to the site, with planned logistics to keep work running."
+        },
+        "pumping": {
+          "title": "High-pressure nitrogen pumping",
+          "text": "Liquid nitrogen pumping and vaporising units for high-flow, high-pressure work in plants and well services."
+        },
+        "transport": {
+          "title": "Gas transport",
+          "text": "Transport of nitrogen and other industrial gases from the plant to operators and EPC contractors by ISO tank and road tanker."
+        }
+      }
+    },
+    "tech": {
+      "eyebrow": "The technology",
+      "heading": "Choosing the right nitrogen source",
+      "text": "Every nitrogen job is defined by three numbers together: flow, pressure at that flow and purity at that flow. We use them to choose between liquid nitrogen and on-site generation, or a combination of both.",
+      "ln2": "Liquid nitrogen (LN₂)",
+      "membrane": "On-site membrane generation",
+      "rows": [
+        {
+          "label": "How it works",
+          "ln2": "Liquid at −196 °C is pumped and vaporised. 1 litre of liquid gives about 700 litres of gas.",
+          "membrane": "Compressed air passes through hollow fibres. Oxygen and water vapour permeate out and nitrogen remains."
+        },
+        {
+          "label": "Purity",
+          "ln2": "Very high (99.99 %+)",
+          "membrane": "Typically 95 – 99.5 %"
+        },
+        {
+          "label": "Best for",
+          "ln2": "High flow and pressure in a short time: purging, pressure testing, well services",
+          "membrane": "Long, continuous duty: blanketing, inerting, continuous purging"
+        },
+        {
+          "label": "Logistics",
+          "ln2": "Tanker supply planning and boil-off management",
+          "membrane": "No tankers. Needs compressors, fuel and space."
+        }
+      ],
+      "stats": [
+        {
+          "value": "−196 °C",
+          "label": "LN₂ boiling point"
+        },
+        {
+          "value": "≈ 700×",
+          "label": "liquid-to-gas expansion"
+        },
+        {
+          "value": "≈ 800 Nm³",
+          "label": "gas per tonne of LN₂"
+        },
+        {
+          "value": "< 1 % O₂",
+          "label": "typical purge target"
+        }
+      ]
+    },
+    "fleet": {
+      "eyebrow": "Equipment",
+      "heading": "A specialised fleet, ready in Basra",
+      "text": "Equipment based in Iraq can reach site in days rather than the weeks needed to import it. The partner fleet includes:",
+      "points": [
+        "Liquid nitrogen pumping and vaporising units",
+        "Membrane nitrogen generation units",
+        "High-pressure air compressors and gas boosters",
+        "Cryogenic ISO tanks and liquid nitrogen road tankers",
+        "Hoses, manifolds, overpressure protection and calibrated recorders"
+      ],
+      "specsTitle": "Main ratings from the CNSA fleet catalogue",
+      "specs": [
+        {
+          "value": "10,000 psi",
+          "label": "180K LN₂ pumping units, 3,000 scfm"
+        },
+        {
+          "value": "500–2,000 scfm",
+          "label": "Membrane generators, 95–99.5 % N₂"
+        },
+        {
+          "value": "25 bar",
+          "label": "Air compressors, up to 1,350 scfm"
+        },
+        {
+          "value": "Up to 10,000 psi",
+          "label": "Air and nitrogen boosters"
+        },
+        {
+          "value": "2,000–5,000 gal",
+          "label": "Cryogenic LN₂ ISO tanks"
+        }
+      ],
+      "captions": {
+        "pumpUnit": "Liquid nitrogen pumping unit",
+        "ngu": "Nitrogen generation unit",
+        "isoTank": "Cryogenic ISO tank",
+        "yard": "Equipment ready for mobilisation",
+        "spread": "Nitrogen spread on a process plant",
+        "booster": "Compressor and booster skid"
+      }
+    },
+    "industries": {
+      "heading": "Where we work",
+      "items": [
+        "Oil fields & wells",
+        "Gas plants",
+        "Refineries",
+        "Oil & gas pipelines",
+        "Power plants",
+        "Petrochemicals",
+        "EPC contractors",
+        "Shutdowns & turnarounds"
+      ]
+    },
+    "safety": {
+      "eyebrow": "Safety first",
+      "heading": "Nitrogen is safe only when it is handled correctly",
+      "text": "Nitrogen has no colour or smell and can cause asphyxiation without warning. Liquid nitrogen also brings cryogenic and pressure hazards. Every job follows written procedures:",
+      "points": [
+        "Permit to work, job safety analysis and toolbox talk before every job",
+        "Continuous oxygen monitoring and controlled venting away from people",
+        "Certified hoses, relief valves and overpressure protection on every set-up",
+        "Trained, certified crews and calibrated instruments"
+      ]
+    },
+    "quote": {
+      "heading": "Planning a shutdown, commissioning or pipeline project?",
+      "text": "Send us the flow, pressure, purity and duration you need, and we will propose the right nitrogen solution and a clear day-rate quotation.",
+      "button": "Request a quotation"
+    }
+  },
+  "Pipeline": {
+    "eyebrow": "Oil & Gas · Pipeline services",
+    "heading": "Pipeline services, from first clean to first flow",
+    "text": "With our partners at CS Arabia we support pipelines through pre-commissioning, inspection and maintenance.",
+    "steps": {
+      "heading": "Pre-commissioning sequence",
+      "items": [
+        "Mechanical cleaning",
+        "Gauge plate running",
+        "Water filling",
+        "Hydrotest",
+        "Dewatering",
+        "Drying",
+        "Swabbing",
+        "Nitrogen purging",
+        "Nitrogen lay-up"
+      ]
+    },
+    "groups": [
+      {
+        "title": "Inspection & integrity",
+        "items": [
+          "Inline inspection (ILI) and smart pigging",
+          "Electronic caliper and magnetic flux leakage (MFL) runs",
+          "Pipeline condition assessment"
+        ]
+      },
+      {
+        "title": "Testing & maintenance",
+        "items": [
+          "Hydrotesting of pipelines, valves and spools",
+          "Live-line valve maintenance",
+          "Bolt torquing and tightening"
+        ]
+      },
+      {
+        "title": "Cleaning & chemicals",
+        "items": [
+          "Chemical cleaning and flushing",
+          "Oilfield and industrial chemicals supply",
+          "Industrial water treatment"
+        ]
+      }
+    ],
+    "psc": {
+      "eyebrow": "Faisalco · PSC™ technology",
+      "heading": "Pipelines without welding",
+      "text": "Positive Seal Coupling™ (PSC) from Faisal Abdulla Fouad Co. (Faisalco) is a patented mechanical pipe connection, used since 1978 as a safe, fast and cost-effective alternative to welded joints. It suits bare and internally coated pipe, onshore and offshore.",
+      "stats": [
+        {
+          "value": "≈ 10 sec",
+          "label": "per connection"
+        },
+        {
+          "value": "Up to 84",
+          "label": "joints a day, vs 8–10 welded"
+        },
+        {
+          "value": "6 people",
+          "label": "installation crew, vs 20 for welding"
+        },
+        {
+          "value": "2″ – 12″",
+          "label": "pipe sizes, API 5L X42 – X76"
+        }
+      ],
+      "benefits": [
+        "No welding, so internal coating stays intact and HSE exposure is lower",
+        "Supports pigging, internal inspection and cathodic protection",
+        "Suited to ASME B31.4, ASME B31.8 and API 5L pipelines, including CRA, duplex and 13Cr/22Cr steels",
+        "For oil, condensate, sour gas, CO₂, water and disposal lines"
+      ],
+      "captions": {
+        "install": "PSC™ joint being installed",
+        "pipeline": "PSC™ installation along a pipeline route",
+        "fju": "Field Joining Unit (FJU)",
+        "hpu": "Hydraulic Power Unit (HPU)"
+      }
+    },
+    "captions": {
+      "ili": "Inline inspection tool",
+      "launcher": "Pig launcher on a pipeline",
+      "crew": "Pipeline crew on site"
     }
   }
 }
