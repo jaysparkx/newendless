@@ -160,10 +160,10 @@ export default function Navbar() {
             </div>
 
             <ul className="grid grid-cols-3 gap-x-4 gap-y-1">
-              {SECTORS.map(({ route, Icon }) => {
+              {SECTORS.map(({ route, Icon, sections }) => {
                 const active = pathname === sectorHref(route);
                 return (
-                  <li key={route}>
+                  <li key={route} className={sections ? "row-span-2" : undefined}>
                     <Link
                       href={sectorHref(route)}
                       onClick={() => setSectorsOpen(false)}
@@ -186,6 +186,21 @@ export default function Navbar() {
                         </span>
                       </span>
                     </Link>
+                    {sections && (
+                      <ul className="ms-[68px] mt-1 space-y-0.5 border-s border-white/10 ps-3">
+                        {sections.map((id) => (
+                          <li key={id}>
+                            <Link
+                              href={`${sectorHref(route)}#${id}`}
+                              onClick={() => setSectorsOpen(false)}
+                              className="block rounded-md py-1.5 text-[13px] font-normal text-white/70 transition-colors hover:text-main"
+                            >
+                              {menu(`sections.${id}`)}
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
                   </li>
                 );
               })}
@@ -213,8 +228,8 @@ export default function Navbar() {
               </button>
               {sectorsOpen && (
                 <ul className="grid grid-cols-1 gap-1 pb-4 xsmall:grid-cols-2">
-                  {SECTORS.map(({ route, Icon }) => (
-                    <li key={route}>
+                  {SECTORS.map(({ route, Icon, sections }) => (
+                    <li key={route} className={sections ? "xsmall:col-span-2" : undefined}>
                       <Link
                         href={sectorHref(route)}
                         onClick={() => setMobileOpen(false)}
@@ -225,6 +240,21 @@ export default function Navbar() {
                         <Icon className="h-5 w-5 shrink-0 text-main" aria-hidden="true" />
                         {menu(`items.${route}.name`)}
                       </Link>
+                      {sections && (
+                        <ul className="mb-2 ms-2.5 space-y-1 border-s border-white/15 ps-5">
+                          {sections.map((id) => (
+                            <li key={id}>
+                              <Link
+                                href={`${sectorHref(route)}#${id}`}
+                                onClick={() => setMobileOpen(false)}
+                                className="block py-1.5 text-[15px] text-white/75"
+                              >
+                                {menu(`sections.${id}`)}
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
                     </li>
                   ))}
                 </ul>

@@ -15,7 +15,7 @@ import {
 
 // "agricultrue" is the live route's spelling.
 export const SECTORS = [
-  { route: "oil", Icon: FireIcon },
+  { route: "oil", Icon: FireIcon, sections: ["nitrogen", "pipeline", "psc"] },
   { route: "energy", Icon: BoltIcon },
   { route: "infrastructure", Icon: BuildingOffice2Icon },
   { route: "industry", Icon: CogIcon },

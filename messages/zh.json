@@ -2727,6 +2727,11 @@
         "name": "商贸",
         "description": "零售与物流"
       }
+    },
+    "sections": {
+      "nitrogen": "氮气服务",
+      "pipeline": "管道服务",
+      "psc": "PSC™ 免焊接头"
     }
   },
   "Nitrogen": {

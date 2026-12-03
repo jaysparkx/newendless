@@ -2839,6 +2839,11 @@
         "name": "Commerce",
         "description": "Retail and logistics"
       }
+    },
+    "sections": {
+      "nitrogen": "Nitrogen services",
+      "pipeline": "Pipeline services",
+      "psc": "Weld-free PSC™ joints"
     }
   },
   "Nitrogen": {

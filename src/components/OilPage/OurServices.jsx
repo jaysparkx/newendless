@@ -6,6 +6,9 @@ import { useTranslations } from "next-intl";
 
 const featuresKeys = ["nitrogen", "pipeline", "water", "chemical"];
 
+// Water and chemical work is covered in the pipeline section.
+const SECTION_FOR = { nitrogen: "#nitrogen", pipeline: "#pipeline", water: "#pipeline", chemical: "#pipeline" };
+
 const containerVariants = {
   hidden: {},
   show: {
@@ -45,9 +48,10 @@ const OurServices = () => {
         {featuresKeys.map((key, idx) => {
           const item = t.raw(`features.${key}`);
           return (
-            <motion.div
+            <motion.a
               key={idx}
-              className="bg-white/70 rounded-[16px] flex flex-col gap-6 justify-start p-8 h-[346px]"
+              href={SECTION_FOR[key]}
+              className="group bg-white/70 rounded-[16px] flex flex-col gap-6 justify-start p-8 h-[346px] transition-colors hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary"
               variants={cardVariants}
             >
               {/* Image */}
@@ -68,7 +72,11 @@ const OurServices = () => {
               <p className="text-primary font-semibold text-sm text-center">
                 {item.supdescription}
               </p>
-            </motion.div>
+
+              <span className="mt-auto flex items-center justify-center gap-1 text-sm font-medium text-secondary">
+                <span aria-hidden="true" className="transition-transform group-hover:translate-y-0.5">↓</span>
+              </span>
+            </motion.a>
           );
         })}
       </motion.div>
